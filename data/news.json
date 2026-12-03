@@ -1,6 +1,18 @@
 {
   "articles": [
     {
+      "title": "Zcash Pumps as Bitcoin Crashes, With a Quantum-Safe Upgrade Due in Weeks",
+      "url": "https://decrypt.co/384534/zcash-pumps-bitcoin-crashes-quantum-safe-upgrade",
+      "source": "Decrypt",
+      "published_at": "Thu, 03 Dec 2026 20:36:28 +0000"
+    },
+    {
+      "title": "Bitcoin Nears $1 Trillion Market Cap as Quantum Panic Grips Investors",
+      "url": "https://news.bitcoin.com/market-updates/bitcoin-nears-1-trillion-market-cap-as-quantum-panic-grips-investors/",
+      "source": "Bitcoin.com",
+      "published_at": "Thu, 03 Dec 2026 20:32:32 +0000"
+    },
+    {
       "title": "Babylon’s Bitcoin stake plunges 85% as Aave risk adviser proposes a 20 BTC collateral cap",
       "url": "https://cryptoslate.com/babylons-bitcoin-stake-plunges-85-as-aave-risk-adviser-proposes-a-20-btc-collateral-cap/",
       "source": "CryptoSlate",
@@ -37,18 +49,6 @@
       "published_at": "Thu, 03 Dec 2026 19:50:45 +0000"
     },
     {
-      "title": "Anza maps out post-quantum backup keys for Solana wallets",
-      "url": "https://crypto.news/solana-post-quantum-asset-protection-march-2027/",
-      "source": "BTCManager",
-      "published_at": "Thu, 03 Dec 2026 19:49:42 +0000"
-    },
-    {
-      "title": "Anza maps out post-quantum backup keys for Solana wallets",
-      "url": "https://crypto.news/solana-post-quantum-asset-protection-march-2027/",
-      "source": "CryptoNews",
-      "published_at": "Thu, 03 Dec 2026 19:49:42 +0000"
-    },
-    {
       "title": "Elon Musk Says Bitcoin Is 'Safe for Now': What Does That Mean Exactly?",
       "url": "https://decrypt.co/384526/elon-musk-bitcoin-safe-for-now-what-does-that-mean-exactly",
       "source": "Decrypt",
@@ -73,30 +73,6 @@
       "published_at": "Thu, 03 Dec 2026 19:22:54 +0000"
     },
     {
-      "title": "Axelar vote could cut support for Celestia, Scroll and 21 more chains",
-      "url": "https://crypto.news/axelar-23-chain-integrations-governance-proposal/",
-      "source": "BTCManager",
-      "published_at": "Thu, 03 Dec 2026 19:21:18 +0000"
-    },
-    {
-      "title": "Axelar vote could cut support for Celestia, Scroll and 21 more chains",
-      "url": "https://crypto.news/axelar-23-chain-integrations-governance-proposal/",
-      "source": "CryptoNews",
-      "published_at": "Thu, 03 Dec 2026 19:21:18 +0000"
-    },
-    {
-      "title": "Coinbase calls ‘Code Red’ to speed up quantum defenses",
-      "url": "https://crypto.news/coinbase-code-red-post-quantum-security/",
-      "source": "BTCManager",
-      "published_at": "Thu, 03 Dec 2026 19:05:20 +0000"
-    },
-    {
-      "title": "Coinbase calls ‘Code Red’ to speed up quantum defenses",
-      "url": "https://crypto.news/coinbase-code-red-post-quantum-security/",
-      "source": "CryptoNews",
-      "published_at": "Thu, 03 Dec 2026 19:05:20 +0000"
-    },
-    {
       "title": "AI is exposing embarrassing mistakes in the tests designed to measure its intelligence",
       "url": "https://cryptoslate.com/ai-is-exposing-embarrassing-mistakes-in-the-tests-designed-to-measure-its-intelligence/",
       "source": "CryptoSlate",
@@ -115,18 +91,6 @@
       "published_at": "Thu, 03 Dec 2026 18:45:31 +0000"
     },
     {
-      "title": "Russia drafts amendments to scrap 22% VAT on USDT trades",
-      "url": "https://crypto.news/russia-usdt-vat-exemption/",
-      "source": "BTCManager",
-      "published_at": "Thu, 03 Dec 2026 18:43:11 +0000"
-    },
-    {
-      "title": "Russia drafts amendments to scrap 22% VAT on USDT trades",
-      "url": "https://crypto.news/russia-usdt-vat-exemption/",
-      "source": "CryptoNews",
-      "published_at": "Thu, 03 Dec 2026 18:43:11 +0000"
-    },
-    {
       "title": "Coinbase CEO Declares ‘Code Red’ as Bitcoin Industry Battles Quantum Fears",
       "url": "https://news.bitcoin.com/featured/coinbase-ceo-declares-code-red-bitcoin-industry-battles-quantum-fears/",
       "source": "Bitcoin.com",
@@ -139,18 +103,6 @@
       "published_at": "Thu, 03 Dec 2026 18:36:02 +0000"
     },
     {
-      "title": "Bitcoin dormancy record falls as $47M in BTC moves after nearly 17 years",
-      "url": "https://crypto.news/bitcoin-dormancy-record-800-btc/",
-      "source": "BTCManager",
-      "published_at": "Thu, 03 Dec 2026 18:29:01 +0000"
-    },
-    {
-      "title": "Bitcoin dormancy record falls as $47M in BTC moves after nearly 17 years",
-      "url": "https://crypto.news/bitcoin-dormancy-record-800-btc/",
-      "source": "CryptoNews",
-      "published_at": "Thu, 03 Dec 2026 18:29:01 +0000"
-    },
-    {
       "title": "Zcash Jumps 13% as Bitcoin Sinks to Two-Year Low Amid AI and Quantum Warnings",
       "url": "https://cryptopotato.com/zcash-jumps-13-as-bitcoin-sinks-to-two-year-low-amid-ai-and-quantum-warnings/",
       "source": "CryptoPotato",
@@ -161,18 +113,6 @@
       "url": "https://www.coindesk.com/policy/2026/12/03/cftc-proposes-new-protections-for-retail-investors-as-it-embraces-prediction-markets",
       "source": "Coindesk",
       "published_at": "Thu, 03 Dec 2026 18:27:37 +0000"
-    },
-    {
-      "title": "StarkWare targets Q1 2027 for Starknet L1 launch",
-      "url": "https://crypto.news/starkware-starknet-l1-launch-ethereum-settlement/",
-      "source": "BTCManager",
-      "published_at": "Thu, 03 Dec 2026 18:12:39 +0000"
-    },
-    {
-      "title": "StarkWare targets Q1 2027 for Starknet L1 launch",
-      "url": "https://crypto.news/starkware-starknet-l1-launch-ethereum-settlement/",
-      "source": "CryptoNews",
-      "published_at": "Thu, 03 Dec 2026 18:12:39 +0000"
     },
     {
       "title": "Trump Media reveals Bitcoin loan terms as sell-off pressures collateral",
@@ -197,18 +137,6 @@
       "url": "https://news.bitcoin.com/crypto-news/bitcoin-ancient-whale-strikes-again-another-450-btc-2009-awakens/",
       "source": "Bitcoin.com",
       "published_at": "Thu, 03 Dec 2026 17:56:47 +0000"
-    },
-    {
-      "title": "Solana rebounds from $62 as $75 looms over recovery",
-      "url": "https://crypto.news/solana-price-rebounds-62-75-resistance/",
-      "source": "BTCManager",
-      "published_at": "Thu, 03 Dec 2026 17:54:50 +0000"
-    },
-    {
-      "title": "Solana rebounds from $62 as $75 looms over recovery",
-      "url": "https://crypto.news/solana-price-rebounds-62-75-resistance/",
-      "source": "CryptoNews",
-      "published_at": "Thu, 03 Dec 2026 17:54:50 +0000"
     },
     {
       "title": "Kalshi and Polymarket Face New US Rules: Here's What Could Be Banned",
@@ -271,18 +199,6 @@
       "published_at": "Thu, 03 Dec 2026 16:53:10 +0000"
     },
     {
-      "title": "Bitcoin quantum debate widens as Jihan Wu urges 18-month migration",
-      "url": "https://crypto.news/bitcoin-quantum-migration-jihan-wu/",
-      "source": "BTCManager",
-      "published_at": "Thu, 03 Dec 2026 16:52:21 +0000"
-    },
-    {
-      "title": "Bitcoin quantum debate widens as Jihan Wu urges 18-month migration",
-      "url": "https://crypto.news/bitcoin-quantum-migration-jihan-wu/",
-      "source": "CryptoNews",
-      "published_at": "Thu, 03 Dec 2026 16:52:21 +0000"
-    },
-    {
       "title": "Strategy Shares Revisit Early 2024 Lows as Saylor Addresses Bitcoin Quantum Risks",
       "url": "https://news.bitcoin.com/finance/strategy-shares-revisit-early-2024-lows-saylor-bitcoin-quantum-risks/",
       "source": "Bitcoin.com",
@@ -301,34 +217,10 @@
       "published_at": "Thu, 03 Dec 2026 16:30:33 +0000"
     },
     {
-      "title": "Bitcoin faces no imminent cryptography threat, Galaxy’s Thorn says",
-      "url": "https://crypto.news/bitcoin-quantum-risk-alex-thorn/",
-      "source": "BTCManager",
-      "published_at": "Thu, 03 Dec 2026 16:26:25 +0000"
-    },
-    {
-      "title": "Bitcoin faces no imminent cryptography threat, Galaxy’s Thorn says",
-      "url": "https://crypto.news/bitcoin-quantum-risk-alex-thorn/",
-      "source": "CryptoNews",
-      "published_at": "Thu, 03 Dec 2026 16:26:25 +0000"
-    },
-    {
       "title": "Is Bitcoin at Risk? Binance Addresses New Cryptography Concerns",
       "url": "https://cryptopotato.com/is-bitcoin-at-risk-binance-addresses-new-cryptography-concerns/",
       "source": "CryptoPotato",
       "published_at": "Thu, 03 Dec 2026 16:25:01 +0000"
-    },
-    {
-      "title": "Hoskinson lays out Cardano’s plan for quantum security",
-      "url": "https://crypto.news/cardano-post-quantum-migration-roadmap/",
-      "source": "BTCManager",
-      "published_at": "Thu, 03 Dec 2026 16:05:11 +0000"
-    },
-    {
-      "title": "Hoskinson lays out Cardano’s plan for quantum security",
-      "url": "https://crypto.news/cardano-post-quantum-migration-roadmap/",
-      "source": "CryptoNews",
-      "published_at": "Thu, 03 Dec 2026 16:05:11 +0000"
     },
     {
       "title": "ApeCoin price crashes 21% to record low – What’s next for APE?",
@@ -343,30 +235,6 @@
       "published_at": "Thu, 03 Dec 2026 16:00:00 +0000"
     },
     {
-      "title": "Ethereum wallet sends $11.43M to Coinbase after eight years",
-      "url": "https://crypto.news/dormant-ethereum-wallet-coinbase-deposit/",
-      "source": "BTCManager",
-      "published_at": "Thu, 03 Dec 2026 15:50:06 +0000"
-    },
-    {
-      "title": "Ethereum wallet sends $11.43M to Coinbase after eight years",
-      "url": "https://crypto.news/dormant-ethereum-wallet-coinbase-deposit/",
-      "source": "CryptoNews",
-      "published_at": "Thu, 03 Dec 2026 15:50:06 +0000"
-    },
-    {
-      "title": "Binance says it sees no evidence Bitcoin cryptography has been broken",
-      "url": "https://crypto.news/binance-bitcoin-post-quantum-security/",
-      "source": "BTCManager",
-      "published_at": "Thu, 03 Dec 2026 15:38:22 +0000"
-    },
-    {
-      "title": "Binance says it sees no evidence Bitcoin cryptography has been broken",
-      "url": "https://crypto.news/binance-bitcoin-post-quantum-security/",
-      "source": "CryptoNews",
-      "published_at": "Thu, 03 Dec 2026 15:38:22 +0000"
-    },
-    {
       "title": "Quantum-Resistant Cryptos Explode Higher as Bitcoin Takes a Beating",
       "url": "https://news.bitcoin.com/market-updates/quantum-resistant-cryptos-explode-higher-as-bitcoin-takes-a-beating/",
       "source": "Bitcoin.com",
@@ -377,18 +245,6 @@
       "url": "https://bitcoinist.com/zcash-quantum-resistant-payments/",
       "source": "Bitcoinist",
       "published_at": "Thu, 03 Dec 2026 15:29:54 +0000"
-    },
-    {
-      "title": "Bitcoin drops to $50,855 after record ETF outflows",
-      "url": "https://crypto.news/bitcoin-price-50000-selloff-december-3/",
-      "source": "BTCManager",
-      "published_at": "Thu, 03 Dec 2026 15:27:22 +0000"
-    },
-    {
-      "title": "Bitcoin drops to $50,855 after record ETF outflows",
-      "url": "https://crypto.news/bitcoin-price-50000-selloff-december-3/",
-      "source": "CryptoNews",
-      "published_at": "Thu, 03 Dec 2026 15:27:22 +0000"
     },
     {
       "title": "Bitcoin's quantum fears are getting ahead of the evidence: Longtime cypherpunk Jameson Lopp",
@@ -415,18 +271,6 @@
       "published_at": "Thu, 03 Dec 2026 14:55:17 +0000"
     },
     {
-      "title": "Michael Saylor says Bitcoin can withstand AI and quantum computing threats",
-      "url": "https://crypto.news/michael-saylor-says-bitcoin-can-withstand-ai-and-quantum-computing-threats/",
-      "source": "BTCManager",
-      "published_at": "Thu, 03 Dec 2026 14:50:28 +0000"
-    },
-    {
-      "title": "Michael Saylor says Bitcoin can withstand AI and quantum computing threats",
-      "url": "https://crypto.news/michael-saylor-says-bitcoin-can-withstand-ai-and-quantum-computing-threats/",
-      "source": "CryptoNews",
-      "published_at": "Thu, 03 Dec 2026 14:50:28 +0000"
-    },
-    {
       "title": "ApeCoin Crashes 24% After Hacker Exploits ApeChain Bug",
       "url": "https://cryptopotato.com/apecoin-crashes-24-after-hacker-exploits-apechain-bug/",
       "source": "CryptoPotato",
@@ -451,18 +295,6 @@
       "published_at": "Thu, 03 Dec 2026 14:32:11 +0000"
     },
     {
-      "title": "Crypto firms must prepare for quantum threats before 2029, Zumo CEO warns",
-      "url": "https://crypto.news/crypto-firms-must-prepare-for-quantum-threats-before-2029-zumo-ceo-warns/",
-      "source": "BTCManager",
-      "published_at": "Thu, 03 Dec 2026 14:23:40 +0000"
-    },
-    {
-      "title": "Crypto firms must prepare for quantum threats before 2029, Zumo CEO warns",
-      "url": "https://crypto.news/crypto-firms-must-prepare-for-quantum-threats-before-2029-zumo-ceo-warns/",
-      "source": "CryptoNews",
-      "published_at": "Thu, 03 Dec 2026 14:23:40 +0000"
-    },
-    {
       "title": "Sky co-founder resigns as foundation director after liquidity crunch",
       "url": "https://cointelegraph.com/news/sky-co-founder-steps-down-foundation-director-liquidity-crisis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
@@ -473,18 +305,6 @@
       "url": "https://cryptopotato.com/ethereum-price-analysis-whats-next-for-eth-after-massive-crash-to-1-5k/",
       "source": "CryptoPotato",
       "published_at": "Thu, 03 Dec 2026 14:14:13 +0000"
-    },
-    {
-      "title": "How Bonsai protects Zcash transactions",
-      "url": "https://crypto.news/how-bonsai-protects-zcash-transactions/",
-      "source": "BTCManager",
-      "published_at": "Thu, 03 Dec 2026 14:13:33 +0000"
-    },
-    {
-      "title": "How Bonsai protects Zcash transactions",
-      "url": "https://crypto.news/how-bonsai-protects-zcash-transactions/",
-      "source": "CryptoNews",
-      "published_at": "Thu, 03 Dec 2026 14:13:33 +0000"
     },
     {
       "title": "CME Bitcoin futures open interest hit a three-year low as offshore positions swelled",
@@ -521,18 +341,6 @@
       "url": "https://decrypt.co/384472/apecoin-drops-to-record-low-after-apechain-exploit-conjures-268m-ape",
       "source": "Decrypt",
       "published_at": "Thu, 03 Dec 2026 13:52:44 +0000"
-    },
-    {
-      "title": "Strategy’s Bitcoin treasury losses approach $20 billion as BTC tumbles",
-      "url": "https://crypto.news/strategys-bitcoin-treasury-losses-approach-20-billion-as-btc-tumbles/",
-      "source": "BTCManager",
-      "published_at": "Thu, 03 Dec 2026 13:50:46 +0000"
-    },
-    {
-      "title": "Strategy’s Bitcoin treasury losses approach $20 billion as BTC tumbles",
-      "url": "https://crypto.news/strategys-bitcoin-treasury-losses-approach-20-billion-as-btc-tumbles/",
-      "source": "CryptoNews",
-      "published_at": "Thu, 03 Dec 2026 13:50:46 +0000"
     },
     {
       "title": "Crypto teams set timelines for quantum defenses after NSA warning",
@@ -595,40 +403,10 @@
       "published_at": "Thu, 03 Dec 2026 13:07:31 +0000"
     },
     {
-      "title": "Zcash developers target quantum-resistant upgrade within weeks as Bonsai cuts wallet signing time to 24 seconds",
-      "url": "https://crypto.news/zcash-bonsai-quantum-resistant-signature-upgrade/",
-      "source": "BTCManager",
-      "published_at": "Thu, 03 Dec 2026 13:06:11 +0000"
-    },
-    {
-      "title": "Zcash developers target quantum-resistant upgrade within weeks as Bonsai cuts wallet signing time to 24 seconds",
-      "url": "https://crypto.news/zcash-bonsai-quantum-resistant-signature-upgrade/",
-      "source": "CryptoNews",
-      "published_at": "Thu, 03 Dec 2026 13:06:11 +0000"
-    },
-    {
-      "title": "Cardano Founder Ties Cyberattacks to Leaked Crypto Breakthrough",
-      "url": "https://news.bitcoin.com/security/cardano-founder-ties-cyberattacks-to-leaked-crypto-breakthrough/",
-      "source": "Bitcoin.com",
-      "published_at": "Thu, 03 Dec 2026 13:00:21 +0000"
-    },
-    {
       "title": "Bitcoin Tanks Below $51K as Liquidations Top $2.2B – Is $38K Inevitable Now?",
       "url": "https://cryptopotato.com/bitcoin-tanks-below-51k-as-liquidations-top-2-2b-is-38k-inevitable-now/",
       "source": "CryptoPotato",
       "published_at": "Thu, 03 Dec 2026 12:59:00 +0000"
-    },
-    {
-      "title": "First crypto deposit? A step-by-step Guide from VAVADA for complete beginners",
-      "url": "https://crypto.news/a-step-by-step-guide-from-vavada-for-beginners/",
-      "source": "BTCManager",
-      "published_at": "Thu, 03 Dec 2026 12:52:28 +0000"
-    },
-    {
-      "title": "First crypto deposit? A step-by-step Guide from VAVADA for complete beginners",
-      "url": "https://crypto.news/a-step-by-step-guide-from-vavada-for-beginners/",
-      "source": "CryptoNews",
-      "published_at": "Thu, 03 Dec 2026 12:52:28 +0000"
     },
     {
       "title": "Solana’s Quantum Security Plan Targets March 2027: The Wallet Test",
@@ -679,18 +457,6 @@
       "published_at": "Thu, 03 Dec 2026 12:19:02 +0000"
     },
     {
-      "title": "Aave price prediction: Is $80 next as founder addresses AI and quantum fears?",
-      "url": "https://crypto.news/aave-founder-quantum-security-fears-aave-price-decline/",
-      "source": "BTCManager",
-      "published_at": "Thu, 03 Dec 2026 12:12:46 +0000"
-    },
-    {
-      "title": "Aave price prediction: Is $80 next as founder addresses AI and quantum fears?",
-      "url": "https://crypto.news/aave-founder-quantum-security-fears-aave-price-decline/",
-      "source": "CryptoNews",
-      "published_at": "Thu, 03 Dec 2026 12:12:46 +0000"
-    },
-    {
       "title": "Zcash moves closer to quantum-safe transactions with new upgrade targeted in weeks",
       "url": "https://www.coindesk.com/tech/2026/12/03/zcash-developers-line-up-quantum-resistant-upgrades-as-nsa-urges-faster-shift",
       "source": "Coindesk",
@@ -733,18 +499,6 @@
       "published_at": "Thu, 03 Dec 2026 11:48:26 +0000"
     },
     {
-      "title": "Circle partners with Nairobi Securities Exchange to explore USDC and Arc for Kenya’s capital markets",
-      "url": "https://crypto.news/circle-nairobi-securities-exchange-usdc-arc-kenya/",
-      "source": "BTCManager",
-      "published_at": "Thu, 03 Dec 2026 11:38:19 +0000"
-    },
-    {
-      "title": "Circle partners with Nairobi Securities Exchange to explore USDC and Arc for Kenya’s capital markets",
-      "url": "https://crypto.news/circle-nairobi-securities-exchange-usdc-arc-kenya/",
-      "source": "CryptoNews",
-      "published_at": "Thu, 03 Dec 2026 11:38:19 +0000"
-    },
-    {
       "title": "Dormant Bitcoin Miners Wake Up After 17 Years as AI, Quantum Fears Rattle Crypto",
       "url": "https://cryptopotato.com/dormant-bitcoin-miners-wake-up-after-17-years-as-ai-quantum-fears-rattle-crypto/",
       "source": "CryptoPotato",
@@ -755,18 +509,6 @@
       "url": "https://decrypt.co/384466/vitalik-buterin-criticizes-vagueposting-over-ai-threats-to-cryptography",
       "source": "Decrypt",
       "published_at": "Thu, 03 Dec 2026 11:28:20 +0000"
-    },
-    {
-      "title": "Pi Network’s 420,000 nodes face a test beyond the blockchain",
-      "url": "https://crypto.news/pi-networks-420000-nodes-face-a-test-beyond-the-blockchain/",
-      "source": "BTCManager",
-      "published_at": "Thu, 03 Dec 2026 11:28:05 +0000"
-    },
-    {
-      "title": "Pi Network’s 420,000 nodes face a test beyond the blockchain",
-      "url": "https://crypto.news/pi-networks-420000-nodes-face-a-test-beyond-the-blockchain/",
-      "source": "CryptoNews",
-      "published_at": "Thu, 03 Dec 2026 11:28:05 +0000"
     },
     {
       "title": "Quantum fears flare as 800 BTC moves after nearly 17 years of dormancy",
@@ -781,34 +523,10 @@
       "published_at": "Thu, 03 Dec 2026 11:18:48 +0000"
     },
     {
-      "title": "The AI scare puts Bitcoin’s wallet upgrade plans to the test",
-      "url": "https://crypto.news/the-ai-scare-puts-bitcoins-wallet-upgrade-plans-to-the-test/",
-      "source": "BTCManager",
-      "published_at": "Thu, 03 Dec 2026 11:14:04 +0000"
-    },
-    {
-      "title": "The AI scare puts Bitcoin’s wallet upgrade plans to the test",
-      "url": "https://crypto.news/the-ai-scare-puts-bitcoins-wallet-upgrade-plans-to-the-test/",
-      "source": "CryptoNews",
-      "published_at": "Thu, 03 Dec 2026 11:14:04 +0000"
-    },
-    {
       "title": "Algorand Rallies Double-Digits as Fears of AI Threat to Encryption Rattle Crypto",
       "url": "https://decrypt.co/384463/algorand-rallies-double-digits-as-fears-of-ai-threat-to-encryption-rattle-crypto",
       "source": "Decrypt",
       "published_at": "Thu, 03 Dec 2026 11:11:40 +0000"
-    },
-    {
-      "title": "Tether’s USDT goes live on Morpho Midnight for fixed-rate fintech lending",
-      "url": "https://crypto.news/tether-usdt-morpho-midnight-fixed-rate-lending/",
-      "source": "BTCManager",
-      "published_at": "Thu, 03 Dec 2026 11:08:51 +0000"
-    },
-    {
-      "title": "Tether’s USDT goes live on Morpho Midnight for fixed-rate fintech lending",
-      "url": "https://crypto.news/tether-usdt-morpho-midnight-fixed-rate-lending/",
-      "source": "CryptoNews",
-      "published_at": "Thu, 03 Dec 2026 11:08:51 +0000"
     },
     {
       "title": "LBank Labs VP Karen Highlights AI Innovation and Security Strategy at Blockchain Life 2026",
@@ -823,18 +541,6 @@
       "published_at": "Thu, 03 Dec 2026 11:03:23 +0000"
     },
     {
-      "title": "Where does XRP fit when Ripple can move dollars with RLUSD?",
-      "url": "https://crypto.news/where-does-xrp-fit-when-ripple-can-move-dollars-with-rlusd/",
-      "source": "BTCManager",
-      "published_at": "Thu, 03 Dec 2026 11:00:39 +0000"
-    },
-    {
-      "title": "Where does XRP fit when Ripple can move dollars with RLUSD?",
-      "url": "https://crypto.news/where-does-xrp-fit-when-ripple-can-move-dollars-with-rlusd/",
-      "source": "CryptoNews",
-      "published_at": "Thu, 03 Dec 2026 11:00:39 +0000"
-    },
-    {
       "title": "Bitcoin Crashes 10% After Tech Giants Urge Quantum-Resistant Cryptography Shift",
       "url": "https://crypto-economy.com/bitcoin-crashes-on-quantum-crypto-shift/",
       "source": "CryptoEconomy",
@@ -845,30 +551,6 @@
       "url": "https://beincrypto.com/xrp-falls-quantum-fud-march-2020-crash/",
       "source": "BeinCrypto",
       "published_at": "Thu, 03 Dec 2026 10:53:19 +0000"
-    },
-    {
-      "title": "The CLARITY Act would change how failed crypto firms repay customers",
-      "url": "https://crypto.news/the-clarity-act-would-change-how-failed-crypto-firms-repay-customers/",
-      "source": "BTCManager",
-      "published_at": "Thu, 03 Dec 2026 10:39:21 +0000"
-    },
-    {
-      "title": "The CLARITY Act would change how failed crypto firms repay customers",
-      "url": "https://crypto.news/the-clarity-act-would-change-how-failed-crypto-firms-repay-customers/",
-      "source": "CryptoNews",
-      "published_at": "Thu, 03 Dec 2026 10:39:21 +0000"
-    },
-    {
-      "title": "Binance’s He Yi says Bitcoin, Ethereum face no immediate quantum threat amid $100B crypto crash",
-      "url": "https://crypto.news/he-yi-bitcoin-ethereum-quantum-threat-crypto-crash/",
-      "source": "BTCManager",
-      "published_at": "Thu, 03 Dec 2026 10:31:44 +0000"
-    },
-    {
-      "title": "Binance’s He Yi says Bitcoin, Ethereum face no immediate quantum threat amid $100B crypto crash",
-      "url": "https://crypto.news/he-yi-bitcoin-ethereum-quantum-threat-crypto-crash/",
-      "source": "CryptoNews",
-      "published_at": "Thu, 03 Dec 2026 10:31:44 +0000"
     },
     {
       "title": "U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000",
@@ -887,18 +569,6 @@
       "url": "https://decrypt.co/384455/bitcoin-plunges-double-digits-as-big-tech-urges-switch-to-post-quantum-cryptography",
       "source": "Decrypt",
       "published_at": "Thu, 03 Dec 2026 10:12:22 +0000"
-    },
-    {
-      "title": "Bitcoin developer behind BIP-360 sells BTC as AI and quantum security fears deepen market sell-off",
-      "url": "https://crypto.news/bitcoin-bip-360-developer-sells-btc-ai-quantum-fears/",
-      "source": "BTCManager",
-      "published_at": "Thu, 03 Dec 2026 10:04:52 +0000"
-    },
-    {
-      "title": "Bitcoin developer behind BIP-360 sells BTC as AI and quantum security fears deepen market sell-off",
-      "url": "https://crypto.news/bitcoin-bip-360-developer-sells-btc-ai-quantum-fears/",
-      "source": "CryptoNews",
-      "published_at": "Thu, 03 Dec 2026 10:04:52 +0000"
     },
     {
       "title": "$960M Liquidated in an Hour as Bitcoin (BTC) Plummets to $52K",
@@ -931,46 +601,10 @@
       "published_at": "Thu, 03 Dec 2026 09:52:39 +0000"
     },
     {
-      "title": "6 best Pearl and TensorCash crypto wallets in 2026",
-      "url": "https://crypto.news/6-best-pearl-and-tensorcash-crypto-wallets-in-2026/",
-      "source": "BTCManager",
-      "published_at": "Thu, 03 Dec 2026 09:46:13 +0000"
-    },
-    {
-      "title": "6 best Pearl and TensorCash crypto wallets in 2026",
-      "url": "https://crypto.news/6-best-pearl-and-tensorcash-crypto-wallets-in-2026/",
-      "source": "CryptoNews",
-      "published_at": "Thu, 03 Dec 2026 09:46:13 +0000"
-    },
-    {
       "title": "Bitcoin Crashes Below $54,000 as Satoshi-Era Wallets Wake Up: Who Really Sold?",
       "url": "https://beincrypto.com/bitcoin-2026-low-satoshi-era-wallets/",
       "source": "BeinCrypto",
       "published_at": "Thu, 03 Dec 2026 09:45:48 +0000"
-    },
-    {
-      "title": "Elon Musk says Bitcoin is safe “for now” as he explains SpaceX’s quantum statement omission",
-      "url": "https://crypto.news/elon-musk-spacex-quantum-statement-bitcoin-security/",
-      "source": "BTCManager",
-      "published_at": "Thu, 03 Dec 2026 09:32:20 +0000"
-    },
-    {
-      "title": "Elon Musk says Bitcoin is safe “for now” as he explains SpaceX’s quantum statement omission",
-      "url": "https://crypto.news/elon-musk-spacex-quantum-statement-bitcoin-security/",
-      "source": "CryptoNews",
-      "published_at": "Thu, 03 Dec 2026 09:32:20 +0000"
-    },
-    {
-      "title": "Satoshi-era Bitcoin wallets awaken after 17 years as BTC plunges 7%",
-      "url": "https://crypto.news/satoshi-era-bitcoin-wallets-awaken-after-17-years-as-btc-plunges-7/",
-      "source": "BTCManager",
-      "published_at": "Thu, 03 Dec 2026 09:26:56 +0000"
-    },
-    {
-      "title": "Satoshi-era Bitcoin wallets awaken after 17 years as BTC plunges 7%",
-      "url": "https://crypto.news/satoshi-era-bitcoin-wallets-awaken-after-17-years-as-btc-plunges-7/",
-      "source": "CryptoNews",
-      "published_at": "Thu, 03 Dec 2026 09:26:56 +0000"
     },
     {
       "title": "Bitcoin Breaks Below $57,000: Quantum Fears and a Possible 50bps Fed Hike",
@@ -1003,18 +637,6 @@
       "published_at": "Thu, 03 Dec 2026 09:05:01 +0000"
     },
     {
-      "title": "Bitwise CEO calls for action on crypto security as NSA warning raises concerns over AI, quantum threats",
-      "url": "https://crypto.news/bitwise-ceo-crypto-security-nsa-quantum-warning/",
-      "source": "BTCManager",
-      "published_at": "Thu, 03 Dec 2026 09:05:00 +0000"
-    },
-    {
-      "title": "Bitwise CEO calls for action on crypto security as NSA warning raises concerns over AI, quantum threats",
-      "url": "https://crypto.news/bitwise-ceo-crypto-security-nsa-quantum-warning/",
-      "source": "CryptoNews",
-      "published_at": "Thu, 03 Dec 2026 09:05:00 +0000"
-    },
-    {
       "title": "Musk says Bitcoin Security Holds “for now” as Cloudflare Warns",
       "url": "https://blockonomi.com/musk-says-bitcoin-security-holds-for-now-as-cloudflare-warns/",
       "source": "Blockonomi",
@@ -1039,18 +661,6 @@
       "published_at": "Thu, 03 Dec 2026 08:52:23 +0000"
     },
     {
-      "title": "Can Bitcoin survive quantum computing? Satoshi’s 2010 security proposals resurface",
-      "url": "https://crypto.news/bitcoin-quantum-fears-satoshi-nakamoto-security-plan/",
-      "source": "BTCManager",
-      "published_at": "Thu, 03 Dec 2026 08:37:14 +0000"
-    },
-    {
-      "title": "Can Bitcoin survive quantum computing? Satoshi’s 2010 security proposals resurface",
-      "url": "https://crypto.news/bitcoin-quantum-fears-satoshi-nakamoto-security-plan/",
-      "source": "CryptoNews",
-      "published_at": "Thu, 03 Dec 2026 08:37:14 +0000"
-    },
-    {
       "title": "BlackRock Puts Hyperliquid Revenue at About 3.6 Times Ethereum’s But There’s a Catch",
       "url": "https://cryptopotato.com/blackrock-puts-hyperliquid-revenue-at-about-3-6-times-ethereums-but-theres-a-catch/",
       "source": "CryptoPotato",
@@ -1069,46 +679,10 @@
       "published_at": "Thu, 03 Dec 2026 08:21:03 +0000"
     },
     {
-      "title": "XRP price prediction: Can Ripple’s quantum security push help XRP reclaim $1?",
-      "url": "https://crypto.news/xrp-price-prediction-ripple-quantum-security-upgrades/",
-      "source": "BTCManager",
-      "published_at": "Thu, 03 Dec 2026 08:12:12 +0000"
-    },
-    {
-      "title": "XRP price prediction: Can Ripple’s quantum security push help XRP reclaim $1?",
-      "url": "https://crypto.news/xrp-price-prediction-ripple-quantum-security-upgrades/",
-      "source": "CryptoNews",
-      "published_at": "Thu, 03 Dec 2026 08:12:12 +0000"
-    },
-    {
-      "title": "Smarter Web CEO buys more Bitcoin amid cryptography security fears",
-      "url": "https://crypto.news/smarter-web-ceo-buys-more-bitcoin-amid-cryptography-security-fears/",
-      "source": "BTCManager",
-      "published_at": "Thu, 03 Dec 2026 08:06:46 +0000"
-    },
-    {
-      "title": "Smarter Web CEO buys more Bitcoin amid cryptography security fears",
-      "url": "https://crypto.news/smarter-web-ceo-buys-more-bitcoin-amid-cryptography-security-fears/",
-      "source": "CryptoNews",
-      "published_at": "Thu, 03 Dec 2026 08:06:46 +0000"
-    },
-    {
       "title": "The Internet of Agents needs addresses, record of what it did",
       "url": "https://coingeek.com/the-internet-of-agents-needs-addresses-record-of-what-it-did/",
       "source": "CoinGeek",
       "published_at": "Thu, 03 Dec 2026 08:00:00 +0000"
-    },
-    {
-      "title": "Solana accelerates quantum security upgrade for March 2027 rollout",
-      "url": "https://crypto.news/solana-accelerates-quantum-security-upgrade-for-march-2027-rollout/",
-      "source": "BTCManager",
-      "published_at": "Thu, 03 Dec 2026 07:54:51 +0000"
-    },
-    {
-      "title": "Solana accelerates quantum security upgrade for March 2027 rollout",
-      "url": "https://crypto.news/solana-accelerates-quantum-security-upgrade-for-march-2027-rollout/",
-      "source": "CryptoNews",
-      "published_at": "Thu, 03 Dec 2026 07:54:51 +0000"
     },
     {
       "title": "Hoskinson Posts ‘Welcome to Gibbon’ After Teasing a New Cardano Era",
@@ -1117,34 +691,10 @@
       "published_at": "Thu, 03 Dec 2026 07:48:14 +0000"
     },
     {
-      "title": "Crypto market loses $20B as Bitcoin price crashes to $56K amid AI security fears",
-      "url": "https://crypto.news/crypto-market-crash-bitcoin-ai-quantum-security-fears/",
-      "source": "BTCManager",
-      "published_at": "Thu, 03 Dec 2026 07:37:43 +0000"
-    },
-    {
-      "title": "Crypto market loses $20B as Bitcoin price crashes to $56K amid AI security fears",
-      "url": "https://crypto.news/crypto-market-crash-bitcoin-ai-quantum-security-fears/",
-      "source": "CryptoNews",
-      "published_at": "Thu, 03 Dec 2026 07:37:43 +0000"
-    },
-    {
       "title": "The U.S. just issued a quantum security warning that could put bitcoin’s math to the test",
       "url": "https://www.coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk",
       "source": "Coindesk",
       "published_at": "Thu, 03 Dec 2026 07:28:07 +0000"
-    },
-    {
-      "title": "Is Bitcoin at risk as AI breakthroughs trigger urgent US cryptography warnings?",
-      "url": "https://crypto.news/is-bitcoin-at-risk-as-ai-breakthroughs-trigger-urgent-us-cryptography-warnings/",
-      "source": "BTCManager",
-      "published_at": "Thu, 03 Dec 2026 07:27:47 +0000"
-    },
-    {
-      "title": "Is Bitcoin at risk as AI breakthroughs trigger urgent US cryptography warnings?",
-      "url": "https://crypto.news/is-bitcoin-at-risk-as-ai-breakthroughs-trigger-urgent-us-cryptography-warnings/",
-      "source": "CryptoNews",
-      "published_at": "Thu, 03 Dec 2026 07:27:47 +0000"
     },
     {
       "title": "PI is down 40% since November, but can 20M tokens come to the rescue?",
@@ -1153,34 +703,10 @@
       "published_at": "Thu, 03 Dec 2026 07:00:29 +0000"
     },
     {
-      "title": "ApeChain halts operations after $9.87 million ApeCoin exploit",
-      "url": "https://crypto.news/apechain-halts-operations-after-9-87-million-apecoin-exploit/",
-      "source": "BTCManager",
-      "published_at": "Thu, 03 Dec 2026 06:55:13 +0000"
-    },
-    {
-      "title": "ApeChain halts operations after $9.87 million ApeCoin exploit",
-      "url": "https://crypto.news/apechain-halts-operations-after-9-87-million-apecoin-exploit/",
-      "source": "CryptoNews",
-      "published_at": "Thu, 03 Dec 2026 06:55:13 +0000"
-    },
-    {
       "title": "Japan's Next Technology has sold 1,300 bitcoin in eight days to pay for AI work",
       "url": "https://www.coindesk.com/markets/2026/12/03/japan-s-next-technology-has-sold-1-300-bitcoin-in-eight-days-to-pay-for-ai-work",
       "source": "Coindesk",
       "published_at": "Thu, 03 Dec 2026 06:46:21 +0000"
-    },
-    {
-      "title": "Russia’s central bank proposes mandatory crypto holdings reports for large companies from 2028",
-      "url": "https://crypto.news/russia-central-bank-corporate-crypto-reporting-2028/",
-      "source": "BTCManager",
-      "published_at": "Thu, 03 Dec 2026 06:44:50 +0000"
-    },
-    {
-      "title": "Russia’s central bank proposes mandatory crypto holdings reports for large companies from 2028",
-      "url": "https://crypto.news/russia-central-bank-corporate-crypto-reporting-2028/",
-      "source": "CryptoNews",
-      "published_at": "Thu, 03 Dec 2026 06:44:50 +0000"
     },
     {
       "title": "Bitcoin Crashes to $56K as US Agencies Warn of New Cryptography Threat: Is BTC Actually Safe?",
@@ -1189,46 +715,10 @@
       "published_at": "Thu, 03 Dec 2026 06:44:00 +0000"
     },
     {
-      "title": "Blockchain.com partners with Singapore Gulf Bank to enable instant 24/7 USD settlement for crypto institutions",
-      "url": "https://crypto.news/blockchain-com-singapore-gulf-bank-usd-settlement/",
-      "source": "BTCManager",
-      "published_at": "Thu, 03 Dec 2026 06:16:16 +0000"
-    },
-    {
-      "title": "Blockchain.com partners with Singapore Gulf Bank to enable instant 24/7 USD settlement for crypto institutions",
-      "url": "https://crypto.news/blockchain-com-singapore-gulf-bank-usd-settlement/",
-      "source": "CryptoNews",
-      "published_at": "Thu, 03 Dec 2026 06:16:16 +0000"
-    },
-    {
       "title": "Asian central banks open door to tokenization but keep the keys",
       "url": "https://coingeek.com/asian-central-banks-open-door-to-tokenization-but-keep-the-keys/",
       "source": "CoinGeek",
       "published_at": "Thu, 03 Dec 2026 06:00:00 +0000"
-    },
-    {
-      "title": "BlackRock’s first Solana research highlights its lead in blockchain activity",
-      "url": "https://crypto.news/blackrocks-first-solana-research-highlights-its-lead-in-blockchain-activity/",
-      "source": "BTCManager",
-      "published_at": "Thu, 03 Dec 2026 05:59:43 +0000"
-    },
-    {
-      "title": "BlackRock’s first Solana research highlights its lead in blockchain activity",
-      "url": "https://crypto.news/blackrocks-first-solana-research-highlights-its-lead-in-blockchain-activity/",
-      "source": "CryptoNews",
-      "published_at": "Thu, 03 Dec 2026 05:59:43 +0000"
-    },
-    {
-      "title": "Why is Bitcoin price down today despite $190M in ETF inflows?",
-      "url": "https://crypto.news/why-bitcoin-price-down-today-etf-inflows-whale-selling/",
-      "source": "BTCManager",
-      "published_at": "Thu, 03 Dec 2026 05:54:36 +0000"
-    },
-    {
-      "title": "Why is Bitcoin price down today despite $190M in ETF inflows?",
-      "url": "https://crypto.news/why-bitcoin-price-down-today-etf-inflows-whale-selling/",
-      "source": "CryptoNews",
-      "published_at": "Thu, 03 Dec 2026 05:54:36 +0000"
     },
     {
       "title": "Ex-White House crypto adviser leaves door open to partial CLARITY revival",
@@ -1241,18 +731,6 @@
       "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces",
       "source": "Coindesk",
       "published_at": "Thu, 03 Dec 2026 05:45:09 +0000"
-    },
-    {
-      "title": "OpenAI restricts cryptography research as AI raises concerns over crypto security",
-      "url": "https://crypto.news/openai-restricts-cryptography-research-as-ai-raises-concerns-over-crypto-security/",
-      "source": "BTCManager",
-      "published_at": "Thu, 03 Dec 2026 05:37:40 +0000"
-    },
-    {
-      "title": "OpenAI restricts cryptography research as AI raises concerns over crypto security",
-      "url": "https://crypto.news/openai-restricts-cryptography-research-as-ai-raises-concerns-over-crypto-security/",
-      "source": "CryptoNews",
-      "published_at": "Thu, 03 Dec 2026 05:37:40 +0000"
     },
     {
       "title": "Trump Media gave its bitcoin lender the right to sell coins backing a $200 million loan",
@@ -1411,52 +889,16 @@
       "published_at": "Wed, 02 Dec 2026 20:36:04 +0000"
     },
     {
-      "title": "Charles Hoskinson teases “a new era for Cardano”",
-      "url": "https://crypto.news/hoskinson-teases-new-era-for-cardano/",
-      "source": "BTCManager",
-      "published_at": "Wed, 02 Dec 2026 20:30:00 +0000"
-    },
-    {
-      "title": "Charles Hoskinson teases “a new era for Cardano”",
-      "url": "https://crypto.news/hoskinson-teases-new-era-for-cardano/",
-      "source": "CryptoNews",
-      "published_at": "Wed, 02 Dec 2026 20:30:00 +0000"
-    },
-    {
       "title": "Why Coinbase took its stablecoin rewards case to the Fed",
       "url": "https://cointelegraph.com/news/why-coinbase-stablecoin-rewards-case-fed?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "published_at": "Wed, 02 Dec 2026 20:18:37 +0000"
     },
     {
-      "title": "Shielded Labs names Vitalik Buterin and Grayscale as Zcash donors",
-      "url": "https://crypto.news/shielded-labs-zcash-donors-vitalik-buterin-grayscale/",
-      "source": "BTCManager",
-      "published_at": "Wed, 02 Dec 2026 20:06:18 +0000"
-    },
-    {
-      "title": "Shielded Labs names Vitalik Buterin and Grayscale as Zcash donors",
-      "url": "https://crypto.news/shielded-labs-zcash-donors-vitalik-buterin-grayscale/",
-      "source": "CryptoNews",
-      "published_at": "Wed, 02 Dec 2026 20:06:18 +0000"
-    },
-    {
       "title": "RIP Warren Buffett: His Timeless Rules Investors Should Remember",
       "url": "https://cryptopotato.com/rip-warren-buffett-his-timeless-rules-investors-should-remember/",
       "source": "CryptoPotato",
       "published_at": "Wed, 02 Dec 2026 20:00:30 +0000"
-    },
-    {
-      "title": "Bank groups urge Fed to ease stablecoin capital rules",
-      "url": "https://crypto.news/bank-groups-fed-stablecoin-capital-rules/",
-      "source": "BTCManager",
-      "published_at": "Wed, 02 Dec 2026 19:56:29 +0000"
-    },
-    {
-      "title": "Bank groups urge Fed to ease stablecoin capital rules",
-      "url": "https://crypto.news/bank-groups-fed-stablecoin-capital-rules/",
-      "source": "CryptoNews",
-      "published_at": "Wed, 02 Dec 2026 19:56:29 +0000"
     },
     {
       "title": "Metaplanet expands into US as Bitcoin treasury firms face growing pressure",
@@ -1489,18 +931,6 @@
       "published_at": "Wed, 02 Dec 2026 19:13:27 +0000"
     },
     {
-      "title": "ApeCoin staking released $9.87 million in APE after exploit",
-      "url": "https://crypto.news/apecoin-staking-released-in-ape-after-exploit/",
-      "source": "BTCManager",
-      "published_at": "Wed, 02 Dec 2026 19:08:27 +0000"
-    },
-    {
-      "title": "ApeCoin staking released $9.87 million in APE after exploit",
-      "url": "https://crypto.news/apecoin-staking-released-in-ape-after-exploit/",
-      "source": "CryptoNews",
-      "published_at": "Wed, 02 Dec 2026 19:08:27 +0000"
-    },
-    {
       "title": "Shiba Inu and PEPE Join Coinbase 50 ETP: Just $48 per $10,000",
       "url": "https://bitcoinist.com/shiba-inu-pepe-coinbase-50-etp/",
       "source": "Bitcoinist",
@@ -1519,18 +949,6 @@
       "published_at": "Wed, 02 Dec 2026 19:00:18 +0000"
     },
     {
-      "title": "BNB Chain overtakes Ethereum in tokenized government debt",
-      "url": "https://crypto.news/bnb-chain-overtakes-ethereum-tokenized-government-debt/",
-      "source": "BTCManager",
-      "published_at": "Wed, 02 Dec 2026 18:52:59 +0000"
-    },
-    {
-      "title": "BNB Chain overtakes Ethereum in tokenized government debt",
-      "url": "https://crypto.news/bnb-chain-overtakes-ethereum-tokenized-government-debt/",
-      "source": "CryptoNews",
-      "published_at": "Wed, 02 Dec 2026 18:52:59 +0000"
-    },
-    {
       "title": "Gaming Giant Trades 79.5 Million Shares for Bitcoin Mining Power",
       "url": "https://www.newsbtc.com/bitcoin-mining/nip-group-bitcoin-mining-79-million-shares/",
       "source": "NewsBTC",
@@ -1547,18 +965,6 @@
       "url": "https://decrypt.co/384439/clock-ticking-trump-sec-picks-cement-crypto-rules",
       "source": "Decrypt",
       "published_at": "Wed, 02 Dec 2026 18:36:03 +0000"
-    },
-    {
-      "title": "USDC holds 95% of the EU’s tracked MiCA stablecoin market",
-      "url": "https://crypto.news/usdc-eu-mica-stablecoin-market-eba/",
-      "source": "BTCManager",
-      "published_at": "Wed, 02 Dec 2026 18:13:04 +0000"
-    },
-    {
-      "title": "USDC holds 95% of the EU’s tracked MiCA stablecoin market",
-      "url": "https://crypto.news/usdc-eu-mica-stablecoin-market-eba/",
-      "source": "CryptoNews",
-      "published_at": "Wed, 02 Dec 2026 18:13:04 +0000"
     },
     {
       "title": "SBI-backed B2C2 wins New York crypto license as it expands on Wall Street",
@@ -1967,12 +1373,6 @@
       "url": "https://coingeek.com/tether-significant-russian-investor-watchdog-seeks-bo-hines/",
       "source": "CoinGeek",
       "published_at": "Tue, 01 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "Bitcoin 'Looks Like a Market Near a Bottom' as It Reclaims $61K",
-      "url": "https://decrypt.co/384297/bitcoin-looks-like-a-market-near-a-bottom-as-it-reclaims-61k",
-      "source": "Decrypt",
-      "published_at": "Tue, 01 Dec 2026 11:50:50 +0000"
     },
     {
       "title": "Ripple’s RLUSD Ranks Third Among Fiat-Backed Dollar Stablecoins as Lending Nears",
