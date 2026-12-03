@@ -1,6 +1,42 @@
 {
   "articles": [
     {
+      "title": "Crypto stocks plunge as cybersecurity shares rally on AI security fears",
+      "url": "https://cointelegraph.com/news/crypto-stocks-plunge-cybersecurity-shares-rally-ai-security-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "Thu, 03 Dec 2026 18:49:01 +0000"
+    },
+    {
+      "title": "Vitalik Buterin Calls for Better Disclosure of Cryptographic Advances",
+      "url": "https://cryptopotato.com/vitalik-buterin-calls-for-better-disclosure-of-cryptographic-advances/",
+      "source": "CryptoPotato",
+      "published_at": "Thu, 03 Dec 2026 18:45:31 +0000"
+    },
+    {
+      "title": "Russia drafts amendments to scrap 22% VAT on USDT trades",
+      "url": "https://crypto.news/russia-usdt-vat-exemption/",
+      "source": "BTCManager",
+      "published_at": "Thu, 03 Dec 2026 18:43:11 +0000"
+    },
+    {
+      "title": "Russia drafts amendments to scrap 22% VAT on USDT trades",
+      "url": "https://crypto.news/russia-usdt-vat-exemption/",
+      "source": "CryptoNews",
+      "published_at": "Thu, 03 Dec 2026 18:43:11 +0000"
+    },
+    {
+      "title": "Coinbase CEO Declares ‘Code Red’ as Bitcoin Industry Battles Quantum Fears",
+      "url": "https://news.bitcoin.com/featured/coinbase-ceo-declares-code-red-bitcoin-industry-battles-quantum-fears/",
+      "source": "Bitcoin.com",
+      "published_at": "Thu, 03 Dec 2026 18:40:07 +0000"
+    },
+    {
+      "title": "What Is Lattice-Based Cryptography? Inside Post-Quantum Security",
+      "url": "https://decrypt.co/resources/what-is-lattice-based-cryptography-inside-post-quantum-security",
+      "source": "Decrypt",
+      "published_at": "Thu, 03 Dec 2026 18:36:02 +0000"
+    },
+    {
       "title": "Bitcoin dormancy record falls as $47M in BTC moves after nearly 17 years",
       "url": "https://crypto.news/bitcoin-dormancy-record-800-btc/",
       "source": "BTCManager",
@@ -11,6 +47,12 @@
       "url": "https://crypto.news/bitcoin-dormancy-record-800-btc/",
       "source": "CryptoNews",
       "published_at": "Thu, 03 Dec 2026 18:29:01 +0000"
+    },
+    {
+      "title": "Zcash Jumps 13% as Bitcoin Sinks to Two-Year Low Amid AI and Quantum Warnings",
+      "url": "https://cryptopotato.com/zcash-jumps-13-as-bitcoin-sinks-to-two-year-low-amid-ai-and-quantum-warnings/",
+      "source": "CryptoPotato",
+      "published_at": "Thu, 03 Dec 2026 18:28:24 +0000"
     },
     {
       "title": "CFTC proposes new protections for retail investors as it embraces prediction markets",
@@ -949,12 +991,6 @@
       "published_at": "Thu, 03 Dec 2026 08:35:18 +0000"
     },
     {
-      "title": "Blackrock Leads Bitcoin ETF Flow Reversal as Price Tanks Below $57K",
-      "url": "https://news.bitcoin.com/bitcoin-etf/blackrock-leads-bitcoin-etf-flow-reversal-as-price-tanks-below-57k/",
-      "source": "Bitcoin.com",
-      "published_at": "Thu, 03 Dec 2026 08:30:29 +0000"
-    },
-    {
       "title": "Bitcoin breaks below $56K after NSA urges quantum security upgrade",
       "url": "https://cointelegraph.com/markets/bitcoin-price-drops-56-us-fuels-crypto-quantum-security-nerves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
@@ -1549,18 +1585,6 @@
       "published_at": "Wed, 02 Dec 2026 16:35:29 +0000"
     },
     {
-      "title": "CTC Chain attack mints 1 billion unbacked USD1",
-      "url": "https://crypto.news/ctc-chain-attack-unbacked-usd1-penguinswap/",
-      "source": "BTCManager",
-      "published_at": "Wed, 02 Dec 2026 16:16:33 +0000"
-    },
-    {
-      "title": "CTC Chain attack mints 1 billion unbacked USD1",
-      "url": "https://crypto.news/ctc-chain-attack-unbacked-usd1-penguinswap/",
-      "source": "CryptoNews",
-      "published_at": "Wed, 02 Dec 2026 16:16:33 +0000"
-    },
-    {
       "title": "Bitcoin (BTC) Bull Trap Alert: Is a Major Crash Next?",
       "url": "https://cryptopotato.com/bitcoin-btc-bull-trap-alert-is-a-major-crash-next/",
       "source": "CryptoPotato",
@@ -1807,12 +1831,6 @@
       "published_at": "Wed, 02 Dec 2026 05:06:18 +0000"
     },
     {
-      "title": "New York judge bars Kalshi from offering sports contracts to under-21s",
-      "url": "https://cointelegraph.com/news/new-york-judge-bars-kalshi-from-offering-sports-contracts-to-under-21s?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "Wed, 02 Dec 2026 04:57:34 +0000"
-    },
-    {
       "title": "Strategy spends $227M pulling its 12% STRC preferred back from $93",
       "url": "https://insidebitcoins.com/news/strategy-1195-btc-strc-buyback-msci-removal",
       "source": "InsideBitcoin",
@@ -1889,18 +1907,6 @@
       "url": "https://decrypt.co/384364/nvidia-frontier-ai-race-nemotron-4-open-models",
       "source": "Decrypt",
       "published_at": "Tue, 01 Dec 2026 18:06:51 +0000"
-    },
-    {
-      "title": "NEAR Protocol (NEAR) Jumps 10% Daily: Further Gains Ahead?",
-      "url": "https://cryptopotato.com/near-protocol-near-jumps-10-daily-further-gains-ahead/",
-      "source": "CryptoPotato",
-      "published_at": "Tue, 01 Dec 2026 17:37:21 +0000"
-    },
-    {
-      "title": "The Sandbox Studio Launches, Enabling Creators to Turn Prototypes Into Published Monetizable Multiplayer Games",
-      "url": "https://cryptopotato.com/the-sandbox-studio-launches-enabling-creators-to-turn-prototypes-into-published-monetizable-multiplayer-games/",
-      "source": "CryptoPotato",
-      "published_at": "Tue, 01 Dec 2026 17:21:38 +0000"
     },
     {
       "title": "Anthropic’s Cryptography Breakthrough Turns Out to Be More Theory Than Real Life",
@@ -2003,12 +2009,6 @@
       "url": "https://insidebitcoins.com/news/layerzero-hash-based-jolt-pro-post-quantum",
       "source": "InsideBitcoin",
       "published_at": "Tue, 01 Dec 2026 03:30:30 +0000"
-    },
-    {
-      "title": "Bitcoin Researchers Propose Quantum-Resistant Signatures That Preserve Wallet Features",
-      "url": "https://decrypt.co/384286/bitcoin-researchers-propose-quantum-resistant-signatures",
-      "source": "Decrypt",
-      "published_at": "Mon, 30 Nov 2026 23:26:02 +0000"
     },
     {
       "title": "Index Funds Expected to Sell Strategy Shares as It Buys $71.5 Million in Bitcoin",
