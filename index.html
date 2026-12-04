@@ -28,6 +28,9 @@
     <meta name="description" content="Bitcoin Wire: a live feed of the last 24 hours of Bitcoin news with a real-time BTC/USD price ticker.">
     <link rel="canonical" href="https://fiatdenier.com/">
     <meta name="theme-color" content="#1a1a1a">
+    <!-- Page is already dark: tell Chrome not to auto-darken it, and Dark Reader to skip it -->
+    <meta name="color-scheme" content="dark">
+    <meta name="darkreader-lock">
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='50' fill='%23f7931a'/%3E%3Ctext x='50' y='70' font-size='62' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'%3E%E2%82%BF%3C/text%3E%3C/svg%3E">
 
     <meta property="og:type" content="website">
@@ -49,6 +52,7 @@
 
     <style>
         :root {
+            color-scheme: dark;
             --btc-orange: #f7931a;
             --dark-bg: #1a1a1a;
             --win-green: #22c55e;
