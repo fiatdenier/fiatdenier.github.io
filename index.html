@@ -670,6 +670,223 @@
         .modal-overlay { animation: modal-fade 0.2s ease; }
         .modal-content { animation: modal-rise 0.25s ease; box-shadow: 0 0 60px rgba(247, 147, 26, 0.2); }
 
+        /* ==============================
+           ARTICLE READER (modal + iframe)
+           ============================== */
+        .modal-overlay {
+            background: rgba(8, 8, 8, 0.78);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+
+        .modal-content {
+            background:
+                radial-gradient(60% 50% at 12% 0%, rgba(247, 147, 26, 0.20), transparent 70%),
+                radial-gradient(50% 40% at 92% 100%, rgba(247, 147, 26, 0.10), transparent 70%),
+                #121212;
+            border: 1px solid rgba(247, 147, 26, 0.45);
+            border-radius: 16px;
+            box-shadow: 0 0 80px rgba(247, 147, 26, 0.22), 0 24px 60px rgba(0, 0, 0, 0.6);
+        }
+
+        /* Same dot grid as the page background */
+        .modal-content::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+            background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1.6px);
+            background-size: 28px 28px;
+            -webkit-mask-image: linear-gradient(to bottom, #000 0%, transparent 80%);
+            mask-image: linear-gradient(to bottom, #000 0%, transparent 80%);
+        }
+
+        .modal-header,
+        #bridge-msg,
+        #articleFrame { position: relative; }
+
+        .modal-header {
+            background: rgba(10, 10, 10, 0.8);
+            border-bottom: 1px solid rgba(247, 147, 26, 0.25);
+            padding: 12px 14px;
+        }
+
+        .modal-header > div:first-child {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+            min-width: 0;
+        }
+
+        /* Buttons: pill shapes matching the page */
+        .modal-btn {
+            border-radius: 999px;
+            padding: 9px 20px;
+            font-size: 0.8rem;
+            letter-spacing: 0.06em;
+            color: #111 !important;
+            transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+        }
+
+        .modal-btn:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 6px 22px rgba(247, 147, 26, 0.4);
+        }
+
+        .modal-btn.secondary {
+            background: transparent;
+            border: 1px solid rgba(247, 147, 26, 0.5);
+            color: var(--btc-orange) !important;
+        }
+
+        .modal-btn.secondary:hover {
+            background: var(--btc-orange);
+            color: #111 !important;
+        }
+
+        .modal-btn.ghost {
+            background: transparent;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            color: #ccc !important;
+        }
+
+        .modal-btn.ghost:hover {
+            border-color: var(--btc-orange);
+            color: #fff !important;
+            box-shadow: none;
+        }
+
+        /* Status chip with a state dot: loading / ok / issue */
+        #load-status {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            margin-left: 6px;
+            padding: 4px 12px;
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.05);
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.68rem;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            color: #aaa;
+        }
+
+        #load-status:empty { display: none; }
+
+        #load-status::before {
+            content: "";
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background: #777;
+        }
+
+        #articleModal[data-state="loading"] #load-status::before {
+            background: var(--btc-orange);
+            animation: ticker-pulse 1s infinite;
+        }
+
+        #articleModal[data-state="ok"] #load-status::before { background: var(--win-green); }
+        #articleModal[data-state="issue"] #load-status::before { background: var(--loss-red); }
+
+        .reader-host {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.72rem;
+            color: #777;
+            max-width: 28ch;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+
+        /* "Direct Access Required" panel */
+        #bridge-msg { padding: 16vh 20px 70px; }
+
+        .bridge-icon {
+            font-size: 3.2rem;
+            line-height: 1;
+            margin-bottom: 14px;
+            color: var(--btc-orange);
+            text-shadow: 0 0 28px rgba(247, 147, 26, 0.7);
+        }
+
+        #bridge-msg h2 {
+            font-family: 'Space Grotesk', 'Roboto', sans-serif;
+            font-size: 1.9rem;
+            letter-spacing: 0.06em;
+            margin: 0 0 12px;
+            text-shadow: 0 0 24px rgba(247, 147, 26, 0.35);
+        }
+
+        #bridge-msg p {
+            max-width: 46ch;
+            margin: 0 auto;
+            line-height: 1.5;
+            color: #aaa;
+        }
+
+        #bridge-msg .modal-btn {
+            padding: 14px 32px;
+            font-size: 0.95rem;
+            box-shadow: 0 4px 20px rgba(247, 147, 26, 0.3);
+        }
+
+        /* The article itself: framed, rounded, and dark until it loads */
+        #articleFrame {
+            width: calc(100% - 24px);
+            margin: 12px;
+            border-radius: 10px;
+            border: 1px solid rgba(247, 147, 26, 0.25);
+            box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+            transition: opacity 0.3s ease;
+        }
+
+        #articleModal[data-state="loading"] #articleFrame { opacity: 0; }
+
+        .reader-loading {
+            display: none;
+            position: absolute;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            top: 64px;
+            z-index: 1;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 14px;
+            pointer-events: none;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.75rem;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: #888;
+        }
+
+        #articleModal[data-state="loading"] .reader-loading { display: flex; }
+
+        .spinner {
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            border: 3px solid rgba(247, 147, 26, 0.2);
+            border-top-color: var(--btc-orange);
+            animation: reader-spin 0.8s linear infinite;
+        }
+
+        @keyframes reader-spin { to { transform: rotate(360deg); } }
+
+        @media (max-width: 600px) {
+            .modal-content { width: 96%; height: 94vh; margin: 3vh auto; border-radius: 12px; }
+            .modal-header { flex-wrap: nowrap; padding: 10px; }
+            .modal-btn { padding: 7px 11px; font-size: 0.68rem; letter-spacing: 0.03em; white-space: nowrap; }
+            #load-status, .reader-host { display: none; }
+            #articleFrame { width: calc(100% - 16px); margin: 8px; }
+            #bridge-msg { padding: 50px 16px; }
+        }
+
         @media (max-width: 900px) {
             .btc-ticker { padding: 14px 20px; }
             main.grid .col:not(:first-child) { border-left: none; }
@@ -679,6 +896,7 @@
             .live-badge i,
             body::before,
             .strip-track,
+            .spinner,
             .modal-overlay,
             .modal-content { animation: none; }
             .headline-strip { overflow-x: auto; }
@@ -738,16 +956,19 @@
             <div class="modal-header">
                 <div>
                     <button class="modal-btn" onclick="postToNostr()">POST TO NOSTR</button>
-                    <button class="modal-btn" style="background:#444;" onclick="openExternal()">OPEN EXTERNAL ↗</button>
+                    <button class="modal-btn secondary" onclick="openExternal()">OPEN EXTERNAL ↗</button>
                     <span id="load-status" role="status"></span>
+                    <span id="reader-host" class="reader-host"></span>
                 </div>
-                <button class="modal-btn" onclick="closeArticle()" style="background:#555;" aria-label="Close article">CLOSE [X]</button>
+                <button class="modal-btn ghost" onclick="closeArticle()" aria-label="Close article">CLOSE [X]</button>
             </div>
             <div id="bridge-msg">
+                <div class="bridge-icon" aria-hidden="true">₿</div>
                 <h2>Direct Access Required</h2>
                 <p>This publisher blocks embedded readers to protect their content or advertising.</p>
                 <button class="modal-btn" onclick="openExternal()" style="margin-top:20px;">OPEN ARTICLE IN NEW TAB</button>
             </div>
+            <div class="reader-loading" aria-hidden="true"><span class="spinner"></span><span>Loading article...</span></div>
             <iframe id="articleFrame" src="" title="Article" referrerpolicy="no-referrer"
                 sandbox="allow-scripts allow-same-origin allow-popups allow-forms"></iframe>
         </div>
@@ -956,6 +1177,8 @@
             document.body.style.overflow = 'hidden';
             clearTimeout(bridgeTimer);
             status.innerText = 'Connecting...';
+            modal.dataset.state = 'loading';
+            try { document.getElementById('reader-host').textContent = new URL(currentUrl).hostname.replace(/^www\./, ''); } catch (e) { }
             if (isKnownBreaker) {
                 showBridge();
             } else {
@@ -963,7 +1186,13 @@
                 frame.style.display = 'block';
                 frame.src = currentUrl;
                 bridgeTimer = setTimeout(showBridge, 4000);
-                frame.onload = function () { clearTimeout(bridgeTimer); status.innerText = 'Secure Reader Active'; };
+                frame.onload = function () {
+                    // Ignore the load event from clearing src (about:blank)
+                    if (!frame.getAttribute('src')) return;
+                    clearTimeout(bridgeTimer);
+                    status.innerText = 'Secure Reader Active';
+                    modal.dataset.state = 'ok';
+                };
             }
         };
 
@@ -972,11 +1201,15 @@
             document.getElementById('articleFrame').style.display = 'none';
             document.getElementById('articleFrame').src = '';
             document.getElementById('load-status').innerText = 'Compatibility Issue';
+            document.getElementById('articleModal').dataset.state = 'issue';
         }
 
         window.closeArticle = function () {
             clearTimeout(bridgeTimer);
-            document.getElementById('articleModal').style.display = 'none';
+            const modal = document.getElementById('articleModal');
+            modal.style.display = 'none';
+            modal.dataset.state = '';
+            document.getElementById('reader-host').textContent = '';
             document.getElementById('articleFrame').src = '';
             document.body.style.overflow = 'auto';
         };
