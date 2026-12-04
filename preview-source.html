@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Bitcoin Wire social preview - LED ticker board (1200x630)</title>
+<!-- Online, these load the exact site fonts; offline the fallbacks below are used. -->
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1200px; height: 630px; overflow: hidden; background: #0c0c0c; }
+
+  :root {
+    --orange: #f7931a;
+    --display: 'Space Grotesk', 'Montserrat', 'DM Sans', sans-serif;
+    --mono: 'JetBrains Mono', 'DejaVu Sans Mono', monospace;
+  }
+
+  .card { position: relative; width: 1200px; height: 630px; overflow: hidden; background: #0c0c0c; color: #fff; }
+
+  .aurora {
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(42% 50% at 12% 4%, rgba(247,147,26,.40), transparent 70%),
+      radial-gradient(38% 45% at 92% 0%, rgba(255,176,77,.22), transparent 70%),
+      radial-gradient(60% 50% at 55% 108%, rgba(247,147,26,.22), transparent 70%);
+  }
+  .dots {
+    position: absolute; inset: 0;
+    background-image: radial-gradient(rgba(255,255,255,.09) 1px, transparent 1.6px);
+    background-size: 28px 28px;
+    -webkit-mask-image: linear-gradient(to bottom, #000 0%, transparent 60%);
+    mask-image: linear-gradient(to bottom, #000 0%, transparent 60%);
+  }
+
+  /* Brand block */
+  .brand-wrap { position: absolute; left: 64px; right: 64px; top: 42px; z-index: 5; }
+  .top { display: flex; align-items: center; justify-content: space-between; }
+  .brand { display: flex; align-items: center; gap: 20px; }
+  .logo {
+    font-family: var(--display); font-weight: 700; font-size: 58px; letter-spacing: .14em;
+    color: var(--orange); text-shadow: 0 0 34px rgba(247,147,26,.55); line-height: 1;
+  }
+  .live {
+    display: inline-flex; align-items: center; gap: 9px;
+    font-family: var(--mono); font-weight: 700; font-size: 18px; letter-spacing: .15em;
+    color: #ef4444; border: 1.5px solid rgba(239,68,68,.55); background: rgba(239,68,68,.12);
+    padding: 7px 16px; border-radius: 999px;
+  }
+  .live i { width: 10px; height: 10px; border-radius: 50%; background: #ef4444; box-shadow: 0 0 10px #ef4444; }
+  .domain { font-family: var(--mono); font-size: 22px; color: #8a8a8a; letter-spacing: .04em; }
+  .tagline { margin-top: 14px; font-size: 27px; color: #b5b5b5; letter-spacing: .03em; font-family: 'Roboto','Inter',sans-serif; }
+
+  /* Tilted LED board stack (wider than the card so the edges bleed off like a building facade) */
+  .board {
+    position: absolute;
+    left: -170px; top: 196px; width: 1540px;
+    transform: rotate(-5.5deg);
+    transform-origin: 50% 0;
+    z-index: 3;
+  }
+  .band {
+    display: block;
+    margin-bottom: 11px;
+    padding: 7px 0 7px 0;
+    background: linear-gradient(#111, #050505);
+    border-top: 2px solid rgba(255,255,255,.10);
+    border-bottom: 3px solid #000;
+    box-shadow: 0 10px 30px rgba(0,0,0,.65), 0 0 0 1px rgba(247,147,26,.10);
+  }
+  .band canvas { display: block; }
+
+  /* Fade the lower edge into the page */
+  .fade {
+    position: absolute; left: 0; right: 0; bottom: 0; height: 90px; z-index: 4;
+    background: linear-gradient(to top, #0c0c0c 0%, rgba(12,12,12,0) 100%);
+  }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="aurora"></div>
+  <div class="dots"></div>
+
+  <div class="brand-wrap">
+    <div class="top">
+      <div class="brand">
+        <div class="logo">BITCOIN WIRE</div>
+        <div class="live"><i></i>LIVE</div>
+      </div>
+      <div class="domain">fiatdenier.com</div>
+    </div>
+    <div class="tagline">The last 24 hours of Bitcoin news, live.</div>
+  </div>
+
+  <div class="board" id="board"></div>
+  <div class="fade"></div>
+</div>
+
+<script>
+/*
+ * LED dot-matrix renderer.
+ * Text is drawn at 1 pixel = 1 LED onto a tiny offscreen canvas (Unifont is a true bitmap font),
+ * then every lit pixel becomes a glowing dot and every unlit pixel a dim socket.
+ *
+ * EDIT THE ROWS BELOW to change what the board says.
+ * Each row: cell = LED pitch in px, x = start offset in LED columns,
+ * segs = pieces of text with a color: 'hot' | 'amber' | 'dim'.
+ */
+const ROWS = [
+  { cell: 5, x: 50, segs: [{t:'BITCOIN BREAKS $50,000 AS',c:'hot'},{t:'  ***  ',c:'dim'},{t:'CFTC DRAWS THE LINE',c:'hot'}] },
+  { cell: 5, x: 48, segs: [{t:'BTC/USD',c:'amber'},{t:'  48,378.68',c:'hot'},{t:'  \u25BC9.79%',c:'hot'},{t:'  LIVE',c:'amber'},{t:'  BTC/USD',c:'amber'}] },
+  { cell: 4, x: 66, segs: [{t:'COINTELEGRAPH',c:'amber'},{t:'   DECRYPT',c:'amber'},{t:'   COINDESK',c:'amber'},{t:'   BITCOIN MAGAZINE',c:'amber'},{t:'   CRYPTOSLATE',c:'amber'},{t:'   BEINCRYPTO',c:'amber'}] },
+  { cell: 5, x: 44, segs: [{t:'ZCASH PUMPS AS DEVS EYE QUANTUM-RESISTANT SIGNATURES',c:'hot'},{t:'  ***  ',c:'dim'},{t:'BINANCE WARNS',c:'hot'}] },
+];
+
+const COLORS = {
+  hot:   { core: '#ffe2b0', mid: '#ff8a1f', glow: 'rgba(255,120,20,0.55)' },
+  amber: { core: '#ffd9a0', mid: '#f7931a', glow: 'rgba(247,147,26,0.45)' },
+  dim:   { core: '#a8662a', mid: '#7a4416', glow: 'rgba(120,70,20,0.25)' },
+};
+
+const BOARD_W = 1540;
+const ROWS_PX = 16;           // Unifont is 16 px tall
+const FONT = '16px "Unifont", "Unifont Upper", monospace';
+
+function drawRow(row) {
+  const cols = Math.floor(BOARD_W / row.cell);
+  // 1) rasterize text to a cols x 16 pixel grid, one LED per pixel
+  const off = document.createElement('canvas');
+  off.width = cols; off.height = ROWS_PX;
+  const octx = off.getContext('2d', { willReadFrequently: true });
+  octx.font = FONT; octx.textBaseline = 'alphabetic';
+  const grid = new Uint8Array(cols * ROWS_PX);   // 0 = off, else 1..3 for color index
+  const names = ['hot', 'amber', 'dim'];
+
+  let cursor = row.x;
+  row.segs.forEach(seg => {
+    octx.clearRect(0, 0, cols, ROWS_PX);
+    octx.fillStyle = '#fff';
+    // double-strike 1 px apart for a bolder LED stroke
+    octx.fillText(seg.t, cursor, 13);
+    octx.fillText(seg.t, cursor + 1, 13);
+    const data = octx.getImageData(0, 0, cols, ROWS_PX).data;
+    const ci = names.indexOf(seg.c) + 1;
+    for (let i = 0; i < cols * ROWS_PX; i++) if (data[i * 4 + 3] > 120) grid[i] = ci;
+    cursor += Math.ceil(octx.measureText(seg.t).width);
+  });
+
+  // 2) paint the dots
+  const c = document.createElement('canvas');
+  c.width = BOARD_W; c.height = ROWS_PX * row.cell;
+  const ctx = c.getContext('2d');
+  ctx.fillStyle = '#060606'; ctx.fillRect(0, 0, c.width, c.height);
+  const r = row.cell * 0.36;
+
+  // sockets
+  ctx.fillStyle = '#17110b';
+  for (let y = 0; y < ROWS_PX; y++) for (let x = 0; x < cols; x++) {
+    ctx.beginPath(); ctx.arc(x * row.cell + row.cell / 2, y * row.cell + row.cell / 2, r * 0.8, 0, 6.2832); ctx.fill();
+  }
+  // glow pass
+  for (let y = 0; y < ROWS_PX; y++) for (let x = 0; x < cols; x++) {
+    const v = grid[y * cols + x]; if (!v) continue;
+    const col = COLORS[names[v - 1]];
+    const cx = x * row.cell + row.cell / 2, cy = y * row.cell + row.cell / 2;
+    const g = ctx.createRadialGradient(cx, cy, 0, cx, cy, row.cell * 1.5);
+    g.addColorStop(0, col.glow); g.addColorStop(1, 'rgba(0,0,0,0)');
+    ctx.fillStyle = g;
+    ctx.fillRect(cx - row.cell * 1.5, cy - row.cell * 1.5, row.cell * 3, row.cell * 3);
+  }
+  // lit LEDs
+  for (let y = 0; y < ROWS_PX; y++) for (let x = 0; x < cols; x++) {
+    const v = grid[y * cols + x]; if (!v) continue;
+    const col = COLORS[names[v - 1]];
+    const cx = x * row.cell + row.cell / 2, cy = y * row.cell + row.cell / 2;
+    const g = ctx.createRadialGradient(cx, cy, 0, cx, cy, r);
+    g.addColorStop(0, col.core); g.addColorStop(0.55, col.mid); g.addColorStop(1, col.mid);
+    ctx.fillStyle = g;
+    ctx.beginPath(); ctx.arc(cx, cy, r, 0, 6.2832); ctx.fill();
+  }
+  return c;
+}
+
+function build() {
+  const board = document.getElementById('board');
+  ROWS.forEach(row => {
+    const band = document.createElement('div');
+    band.className = 'band';
+    band.appendChild(drawRow(row));
+    board.appendChild(band);
+  });
+  document.body.dataset.ready = '1';
+}
+
+(document.fonts && document.fonts.load ? document.fonts.load(FONT, 'ABC') : Promise.resolve())
+  .catch(() => {}).then(build);
+</script>
+</body>
+</html>
