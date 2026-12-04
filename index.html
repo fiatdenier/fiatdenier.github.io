@@ -372,12 +372,107 @@
         ::selection { background: var(--btc-orange); color: #111; }
 
         body {
-            background:
-                radial-gradient(ellipse 80% 45% at 50% 0%, rgba(247, 147, 26, 0.16), transparent 70%),
-                var(--dark-bg);
-            background-repeat: no-repeat;
-            background-attachment: fixed;
+            background: #101010;
             min-height: 100vh;
+        }
+
+        /* Layer 1: slow-drifting orange aurora. The third glow follows the 24h price
+           direction (green up / red down) via --mood-rgb, set by the ticker script. */
+        body::before {
+            content: "";
+            position: fixed;
+            inset: -20%;
+            z-index: -2;
+            pointer-events: none;
+            background:
+                radial-gradient(40% 35% at 18% 14%, rgba(247, 147, 26, 0.34), transparent 70%),
+                radial-gradient(34% 30% at 86% 8%, rgba(255, 176, 77, 0.20), transparent 70%),
+                radial-gradient(46% 40% at 62% 100%, rgba(var(--mood-rgb, 247, 147, 26), 0.18), transparent 70%);
+            animation: aurora 26s ease-in-out infinite alternate;
+            will-change: transform;
+        }
+
+        /* Layer 2: faint dot grid that fades out toward the bottom */
+        body::after {
+            content: "";
+            position: fixed;
+            inset: 0;
+            z-index: -1;
+            pointer-events: none;
+            background-image: radial-gradient(rgba(255, 255, 255, 0.09) 1px, transparent 1.6px);
+            background-size: 28px 28px;
+            -webkit-mask-image: linear-gradient(to bottom, #000 0%, transparent 80%);
+            mask-image: linear-gradient(to bottom, #000 0%, transparent 80%);
+        }
+
+        @keyframes aurora {
+            from { transform: translate3d(0, 0, 0) scale(1); }
+            to { transform: translate3d(4%, 5%, 0) scale(1.14); }
+        }
+
+        /* Headline tape */
+        .headline-strip {
+            width: 100%;
+            overflow: hidden;
+            white-space: nowrap;
+            border-top: 1px solid rgba(247, 147, 26, 0.2);
+            border-bottom: 1px solid rgba(247, 147, 26, 0.2);
+            background: rgba(10, 10, 10, 0.55);
+            -webkit-mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent);
+            mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent);
+        }
+
+        .headline-strip[hidden] { display: none; }
+
+        .strip-track {
+            display: inline-flex;
+            padding: 11px 0;
+            animation: strip-scroll 110s linear infinite;
+        }
+
+        .headline-strip:hover .strip-track { animation-play-state: paused; }
+
+        .strip-track a {
+            color: #ccc;
+            font-size: 0.85rem;
+            padding-right: 56px;
+            text-decoration: none;
+        }
+
+        .strip-track a:hover { color: #fff; text-decoration: none; }
+
+        .strip-track a b {
+            color: var(--btc-orange);
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.7rem;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            margin-right: 10px;
+        }
+
+        @keyframes strip-scroll { to { transform: translateX(-50%); } }
+
+        .stats {
+            margin: 10px 0 0;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.78rem;
+            color: #999;
+            letter-spacing: 0.04em;
+        }
+
+        .stats:empty { display: none; }
+
+        .badge-new {
+            display: inline-block;
+            margin-left: 6px;
+            padding: 1px 7px;
+            border-radius: 999px;
+            background: var(--btc-orange);
+            color: #111;
+            font-size: 0.62rem;
+            font-weight: 700;
+            letter-spacing: 0.1em;
+            vertical-align: 1px;
         }
 
         /* Header + logo */
@@ -518,16 +613,14 @@
 
         #app a:hover .headline { color: #ffb04d !important; }
 
-        /* Lead story: explicit .big, or the first story if none is marked */
-        #app a.big,
-        main.grid .col:first-child a:first-child {
+        /* Lead story: newest article on page 1 (class set in paginate_news.js) */
+        #app a.big {
             padding: 20px 22px;
             border-left: 4px solid var(--btc-orange);
             background: linear-gradient(135deg, rgba(247, 147, 26, 0.16), #222 65%);
         }
 
-        #app a.big .headline,
-        main.grid .col:first-child a:first-child .headline { font-size: 1.3rem; line-height: 1.3; }
+        #app a.big .headline { font-size: 1.3rem; line-height: 1.3; }
 
         #app a .meta {
             font-family: 'JetBrains Mono', monospace;
@@ -584,8 +677,11 @@
 
         @media (prefers-reduced-motion: reduce) {
             .live-badge i,
+            body::before,
+            .strip-track,
             .modal-overlay,
             .modal-content { animation: none; }
+            .headline-strip { overflow-x: auto; }
             #app a, .cta, #pagination button { transition: none; }
             #app a:hover, .cta:hover { transform: none; }
         }
@@ -624,9 +720,14 @@
             </div>
         </div>
 
+        <p id="stats" class="stats"></p>
         <p id="updated">Checking for updates...</p>
         <a class="cta" href="https://podcasts.apple.com/us/podcast/fiatdenier-podcast/id1896881723" target="_blank" rel="noopener">&#127897; Listen to the Podcast</a>
     </header>
+
+    <div id="headline-strip" class="headline-strip" hidden aria-label="Latest headlines">
+        <div class="strip-track" id="strip-track"></div>
+    </div>
 
     <main id="app" class="grid" style="padding: 20px;">
         <noscript>Bitcoin Wire needs JavaScript to load the live news feed.</noscript>
@@ -683,6 +784,7 @@
             let usingFallback = false;
             let fallbackTimer = null;
             let wsConnected = false;
+            let lastMood = null;
 
             function setStatus(live, label) {
                 dotEl.className = 'ticker-dot' + (live ? ' live' : '');
@@ -710,6 +812,11 @@
                     const pct = (diff / openPrice) * 100;
                     const dir = diff >= 0 ? 'up' : 'down';
                     const arrow = diff >= 0 ? '▲' : '▼';
+                    const mood = diff >= 0 ? '34, 197, 94' : '239, 68, 68';
+                    if (mood !== lastMood) {
+                        document.documentElement.style.setProperty('--mood-rgb', mood);
+                        lastMood = mood;
+                    }
                     changeEl.style.display = '';
                     changeEl.className = 'ticker-change ' + dir;
                     changeEl.textContent = `${arrow} ${Math.abs(pct).toFixed(2)}% (${diff >= 0 ? '+' : ''}${formatPrice(diff)})`;
@@ -826,7 +933,10 @@
                 appElemId: 'app',
                 prevBtnId: 'prev-btn',
                 nextBtnId: 'next-btn',
-                pageInfoId: 'page-info'
+                pageInfoId: 'page-info',
+                statsElemId: 'stats',
+                stripElemId: 'headline-strip',
+                stripTrackId: 'strip-track'
             });
         });
 
@@ -882,13 +992,15 @@
         });
 
         // Open articles in the reader, but let ctrl/cmd/shift/middle-click behave normally
-        document.getElementById('app').addEventListener('click', e => {
-            if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
-            const link = e.target.closest('a');
-            if (link && link.href) {
-                e.preventDefault();
-                window.openArticle(link.href);
-            }
+        ['app', 'headline-strip'].forEach(id => {
+            document.getElementById(id).addEventListener('click', e => {
+                if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
+                const link = e.target.closest('a');
+                if (link && link.href) {
+                    e.preventDefault();
+                    window.openArticle(link.href);
+                }
+            });
         });
     </script>
 
