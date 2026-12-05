@@ -45,6 +45,9 @@ jobs:
           # 3. Add the generated files (all paths relative to /scripts)
           git add ../data/news.json ../index.html ../rss.xml ../sitemap.xml
 
+          # Stage removal of the old tracked scripts/news.json (it was moved above)
+          git rm --cached --ignore-unmatch -q news.json
+
           git commit -m "chore: automated news and RSS update" || echo "No changes"
-          git pull --rebase
+          git pull --rebase --autostash
           git push
