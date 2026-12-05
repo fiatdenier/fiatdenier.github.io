@@ -1,7 +1,8 @@
 // scripts/prerender.mjs
 // Runs after fetch_news.mjs. Writes static files so crawlers and link-preview
 // bots see real content without running JavaScript:
-//   - index.html        first page of headlines, JSON-LD, recent-days links
+//   - index.html        built from index.template.html (edit the TEMPLATE, never index.html):
+//                       first page of headlines, JSON-LD, recent-days links
 //   - archive/YYYY-MM-DD/index.html   one page per day (UTC) of headlines
 //   - archive/index.html              list of all days
 //   - sitemap.xml                     homepage + archive index + every day
@@ -17,11 +18,12 @@ import { fileURLToPath } from "url";
 // ---- CONFIG -------------------------------------------------------------
 const SITE_URL = "https://fiatdenier.com";
 const SITE_NAME = "Bitcoin Wire";
-const OG_IMAGE = `${SITE_URL}/fiatdenier-preview-wire.png`;
+const OG_IMAGE = `${SITE_URL}/fiatdenier-preview.png`;
 const INDEXNOW_KEY = "ec4e9fb3a1d84b7c9d02e5f1a6b83c47"; // must match /<key>.txt in repo root
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const NEWS_JSON = process.argv[2] ? path.resolve(process.argv[2]) : path.join(ROOT, "data", "news.json");
-const INDEX_HTML = path.join(ROOT, "index.html");
+const INDEX_HTML = path.join(ROOT, "index.html");                 // generated output (served by GitHub Pages)
+const INDEX_TEMPLATE = path.join(ROOT, "index.template.html");    // the file YOU edit (falls back to index.html if absent)
 const SITEMAP = path.join(ROOT, "sitemap.xml");
 const ARCHIVE_DIR = path.join(ROOT, "archive");
 const MANIFEST = path.join(ROOT, "data", "archive_index.json");
@@ -424,7 +426,7 @@ function main() {
   writeIfChanged(MANIFEST, JSON.stringify(manifest, null, 2) + "\n");
 
   // Homepage
-  let html = fs.readFileSync(INDEX_HTML, "utf8");
+  let html = fs.readFileSync(fs.existsSync(INDEX_TEMPLATE) ? INDEX_TEMPLATE : INDEX_HTML, "utf8");
   html = swap(html, "NEWS", buildColumns(articles));
   html = swap(html, "JSONLD", buildHomeJsonLd(articles));
   html = swap(html, "ARCHIVE_NAV", buildArchiveNav(keysDesc));

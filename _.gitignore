@@ -1,0 +1,13 @@
+# secrets - never publish (GitHub Pages serves everything in this repo)
+*.env
+.env*
+.primal.env
+nsec*
+
+# local junk / backups
+old_index/
+node_modules/
+Thumbs.db
+*.bak
+scripts/indexnow_urls.json
+.nostr_recap_state.json
