@@ -1,11 +1,11 @@
 {
   "2026-12-05": {
-    "count": 30,
+    "count": 32,
     "sources": 9,
     "topSources": [
       [
         "BTCManager",
-        7
+        9
       ],
       [
         "CryptoSlate",
@@ -27,7 +27,7 @@
     "topics": [
       [
         "Quantum",
-        7
+        8
       ],
       [
         "Price action",
@@ -35,7 +35,7 @@
       ],
       [
         "ETFs",
-        3
+        4
       ],
       [
         "Ethereum",
@@ -46,15 +46,15 @@
         2
       ]
     ],
-    "lastmod": "2026-12-05T08:40:41.000Z"
+    "lastmod": "2026-12-05T09:16:08.000Z"
   },
   "2026-12-04": {
-    "count": 160,
+    "count": 158,
     "sources": 15,
     "topSources": [
       [
         "BTCManager",
-        43
+        41
       ],
       [
         "CryptoPotato",
@@ -76,15 +76,15 @@
     "topics": [
       [
         "Quantum",
-        50
+        48
       ],
       [
         "Price action",
-        30
+        29
       ],
       [
         "Ethereum",
-        12
+        11
       ],
       [
         "Solana",
@@ -92,7 +92,7 @@
       ],
       [
         "XRP",
-        6
+        5
       ]
     ],
     "lastmod": "2026-12-04T23:54:34.000Z"
