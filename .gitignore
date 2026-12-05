@@ -3,6 +3,8 @@
 .env*
 .primal.env
 nsec*
+*.pem
+*.key
 
 # local junk / backups
 old_index/
