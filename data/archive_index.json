@@ -1,97 +1,101 @@
 {
   "2026-12-05": {
-    "count": 12,
-    "sources": 5,
-    "topSources": [
-      [
-        "CryptoSlate",
-        4
-      ],
-      [
-        "Ambcrypto",
-        3
-      ],
-      [
-        "Bitcoin.com",
-        3
-      ],
-      [
-        "InsideBitcoin",
-        1
-      ],
-      [
-        "CryptoPotato",
-        1
-      ]
-    ],
-    "topics": [
-      [
-        "Quantum",
-        4
-      ],
-      [
-        "Price action",
-        4
-      ],
-      [
-        "ETFs",
-        2
-      ],
-      [
-        "XRP",
-        2
-      ]
-    ],
-    "lastmod": "2026-12-05T05:00:45.000Z"
-  },
-  "2026-12-04": {
-    "count": 170,
-    "sources": 15,
+    "count": 56,
+    "sources": 10,
     "topSources": [
       [
         "BTCManager",
-        47
+        14
       ],
       [
-        "CryptoPotato",
-        21
+        "Bitcoin.com",
+        10
       ],
       [
-        "Cointelegraph",
-        20
+        "CryptoSlate",
+        10
       ],
       [
         "Ambcrypto",
-        12
+        6
       ],
       [
         "BeinCrypto",
-        12
+        5
       ]
     ],
     "topics": [
       [
         "Quantum",
-        51
+        11
       ],
       [
         "Price action",
-        32
+        10
       ],
       [
-        "Ethereum",
-        12
+        "ETFs",
+        4
       ],
       [
         "XRP",
-        7
+        3
+      ],
+      [
+        "Trump",
+        3
+      ]
+    ],
+    "lastmod": "2026-12-05T21:15:26.000Z"
+  },
+  "2026-12-04": {
+    "count": 117,
+    "sources": 12,
+    "topSources": [
+      [
+        "BTCManager",
+        36
+      ],
+      [
+        "Cointelegraph",
+        19
+      ],
+      [
+        "Decrypt",
+        11
+      ],
+      [
+        "Ambcrypto",
+        10
+      ],
+      [
+        "CryptoEconomy",
+        10
+      ]
+    ],
+    "topics": [
+      [
+        "Quantum",
+        33
+      ],
+      [
+        "Price action",
+        22
+      ],
+      [
+        "Ethereum",
+        5
       ],
       [
         "Solana",
-        6
+        5
+      ],
+      [
+        "Coinbase",
+        4
       ]
     ],
-    "lastmod": "2026-12-04T23:54:34.000Z"
+    "lastmod": "2026-12-04T23:00:38.000Z"
   },
   "2026-12-03": {
     "count": 64,
