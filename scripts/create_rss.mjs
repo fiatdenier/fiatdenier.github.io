@@ -3,10 +3,11 @@ import fs from 'fs/promises';
 
 // --- ⚙️ CONFIGURATION: CUSTOMIZE THESE DETAILS ⚙️ ---
 const NEWS_JSON_PATH = './news.json';
-const RSS_XML_PATH = '../rss.xml'; // The file name your users will subscribe to
-const CHANNEL_TITLE = "Your Website News Aggregator";
-const CHANNEL_LINK = "https://yourwebsite.com/"; 
-const CHANNEL_DESCRIPTION = "The latest aggregated news from your curated sources.";
+const RSS_XML_PATH = '../rss.xml';
+const MAX_ITEMS = 50; // The file name your users will subscribe to
+const CHANNEL_TITLE = "Bitcoin Wire";
+const CHANNEL_LINK = "https://fiatdenier.com/";
+const CHANNEL_DESCRIPTION = "A live feed of the last 24 hours of Bitcoin news from 20 publishers.";
 // ----------------------------------------------------
 
 /**
@@ -35,17 +36,18 @@ function generateRss(articles, buildDate) {
             <title>${escapeXml(article.title)}</title>
             <link>${escapeXml(article.url)}</link>
             <description>${escapeXml('Source: ' + article.source)}</description>
-            <pubDate>${article.published_at}</pubDate>
+            <pubDate>${new Date(article.published_at).toUTCString()}</pubDate>
             <guid isPermaLink="true">${escapeXml(article.url)}</guid>
         </item>
     `).join('');
 
     // 2. Wrap all items in the main <channel> and <rss> tags
     return `<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
     <channel>
         <title>${escapeXml(CHANNEL_TITLE)}</title>
         <link>${escapeXml(CHANNEL_LINK)}</link>
+        <atom:link href="${escapeXml(CHANNEL_LINK)}rss.xml" rel="self" type="application/rss+xml"/>
         <description>${escapeXml(CHANNEL_DESCRIPTION)}</description>
         <language>en-us</language>
         <lastBuildDate>${buildDate}</lastBuildDate>
@@ -61,7 +63,9 @@ async function createRssFeed() {
         const newsData = JSON.parse(data);
 
         // Your news.json structure is an object with an 'articles' key
-        const articles = newsData.articles || [];
+        const articles = (newsData.articles || [])
+            .sort((a, b) => new Date(b.published_at) - new Date(a.published_at))
+            .slice(0, MAX_ITEMS);
 
         if (articles.length === 0) {
             console.log("⚠️ No articles found in news.json. Skipping RSS generation.");
