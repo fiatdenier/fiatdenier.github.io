@@ -1,8 +1,12 @@
 {
   "2026-12-05": {
-    "count": 12,
-    "sources": 5,
+    "count": 15,
+    "sources": 6,
     "topSources": [
+      [
+        "Bitcoin.com",
+        4
+      ],
       [
         "CryptoSlate",
         4
@@ -12,15 +16,11 @@
         3
       ],
       [
-        "Bitcoin.com",
-        3
+        "BTCManager",
+        2
       ],
       [
         "InsideBitcoin",
-        1
-      ],
-      [
-        "CryptoPotato",
         1
       ]
     ],
@@ -42,10 +42,10 @@
         2
       ]
     ],
-    "lastmod": "2026-12-05T05:00:45.000Z"
+    "lastmod": "2026-12-05T05:52:00.000Z"
   },
   "2026-12-04": {
-    "count": 170,
+    "count": 169,
     "sources": 15,
     "topSources": [
       [
