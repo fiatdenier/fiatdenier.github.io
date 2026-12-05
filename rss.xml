@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Sat, 05 Dec 2026 13:25:48 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 05 Dec 2026 13:41:17 GMT</lastBuildDate>
         
+        <item>
+            <title>Trump Media&apos;s Bitcoin Loan Faces a $200 Million Risk</title>
+            <link>https://beincrypto.com/trump-media-margin-call-not-enough/</link>
+            <description>Source: BeinCrypto</description>
+            <pubDate>Sat, 05 Dec 2026 13:41:17 GMT</pubDate>
+            <guid isPermaLink="true">https://beincrypto.com/trump-media-margin-call-not-enough/</guid>
+        </item>
+    
         <item>
             <title>Ancient Bitcoin Whale Moves 9,000 BTC Worth $385M as Awakening Expands</title>
             <link>https://news.bitcoin.com/crypto-news/ancient-bitcoin-whale-moves-9000-btc-worth-385m-as-awakening-expands/</link>
@@ -398,14 +406,6 @@
             <description>Source: CryptoSlate</description>
             <pubDate>Sat, 05 Dec 2026 06:30:07 GMT</pubDate>
             <guid isPermaLink="true">https://cryptoslate.com/ethereums-anti-censorship-upgrade-loses-support-from-two-of-its-own-authors-as-quantum-concerns-mount/</guid>
-        </item>
-    
-        <item>
-            <title>Should dormant Bitcoin be frozen? Strive pushes back</title>
-            <link>https://crypto.news/strive-dormant-bitcoin-freeze/</link>
-            <description>Source: BTCManager</description>
-            <pubDate>Sat, 05 Dec 2026 06:09:44 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/strive-dormant-bitcoin-freeze/</guid>
         </item>
     
     </channel>
