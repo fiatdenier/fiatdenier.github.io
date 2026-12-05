@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Sat, 05 Dec 2026 22:29:52 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 05 Dec 2026 22:50:49 GMT</lastBuildDate>
         
+        <item>
+            <title>“Not Satoshi” – Bitcoin wallet moves 50 BTC mined in 2009</title>
+            <link>https://cryptoslate.com/not-satoshi-bitcoin-wallet-moves-50-btc-mined-in-2009/</link>
+            <description>Source: CryptoSlate</description>
+            <pubDate>Sat, 05 Dec 2026 22:50:49 GMT</pubDate>
+            <guid isPermaLink="true">https://cryptoslate.com/not-satoshi-bitcoin-wallet-moves-50-btc-mined-in-2009/</guid>
+        </item>
+    
         <item>
             <title>Bitcoin Enters Its Longest Bear Market Ever as Losses Hit 67%</title>
             <link>https://blockonomi.com/bitcoin-enters-its-longest-bear-market-ever-as-losses-hit-67/</link>
@@ -398,14 +406,6 @@
             <description>Source: CryptoPotato</description>
             <pubDate>Sat, 05 Dec 2026 10:05:34 GMT</pubDate>
             <guid isPermaLink="true">https://cryptopotato.com/cardano-ada-price-predictions-for-this-week-december-5th/</guid>
-        </item>
-    
-        <item>
-            <title>Satoshi’s 1.1M BTC could be quantum computing’s first target — Here’s why!</title>
-            <link>https://ambcrypto.com/satoshis-1-1m-btc-could-be-quantum-computings-first-target-heres-why/</link>
-            <description>Source: Ambcrypto</description>
-            <pubDate>Sat, 05 Dec 2026 10:00:55 GMT</pubDate>
-            <guid isPermaLink="true">https://ambcrypto.com/satoshis-1-1m-btc-could-be-quantum-computings-first-target-heres-why/</guid>
         </item>
     
     </channel>
