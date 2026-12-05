@@ -6,8 +6,24 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Sat, 05 Dec 2026 11:55:11 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 05 Dec 2026 12:00:52 GMT</lastBuildDate>
         
+        <item>
+            <title>Peter Schiff Eyes $19K Bitcoin as Polymarket Favors a $40K Dip</title>
+            <link>https://news.bitcoin.com/price-predictions/peter-schiff-19k-bitcoin-polymarket-40k-dip-odds/</link>
+            <description>Source: Bitcoin.com</description>
+            <pubDate>Sat, 05 Dec 2026 12:00:52 GMT</pubDate>
+            <guid isPermaLink="true">https://news.bitcoin.com/price-predictions/peter-schiff-19k-bitcoin-polymarket-40k-dip-odds/</guid>
+        </item>
+    
+        <item>
+            <title>Metaplanet could sell thousands of Bitcoin just as it stops letting investors track its wallets</title>
+            <link>https://cryptoslate.com/metaplanet-could-sell-thousands-of-bitcoin-just-as-it-stops-letting-investors-track-its-wallets/</link>
+            <description>Source: CryptoSlate</description>
+            <pubDate>Sat, 05 Dec 2026 12:00:11 GMT</pubDate>
+            <guid isPermaLink="true">https://cryptoslate.com/metaplanet-could-sell-thousands-of-bitcoin-just-as-it-stops-letting-investors-track-its-wallets/</guid>
+        </item>
+    
         <item>
             <title>Can Bitcoin slow quantum theft without freezing old coins?</title>
             <link>https://crypto.news/samson-mow-bitcoin-hourglass-quantum-theft/</link>
@@ -390,22 +406,6 @@
             <description>Source: BTCManager</description>
             <pubDate>Sat, 05 Dec 2026 05:42:43 GMT</pubDate>
             <guid isPermaLink="true">https://crypto.news/bitcoin-winklevoss-quantum-rebound/</guid>
-        </item>
-    
-        <item>
-            <title>What Winklevoss thinks could reverse Bitcoin’s 40% slide</title>
-            <link>https://crypto.news/bitcoin-winklevoss-quantum-rebound/</link>
-            <description>Source: CryptoNews</description>
-            <pubDate>Sat, 05 Dec 2026 05:42:43 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/bitcoin-winklevoss-quantum-rebound/</guid>
-        </item>
-    
-        <item>
-            <title>Feds Charge Bronx Man Over $6M Coinbase Impersonation Crypto Fraud</title>
-            <link>https://news.bitcoin.com/regulation-and-legal/feds-charge-bronx-man-6m-coinbase-impersonation-crypto-fraud/</link>
-            <description>Source: Bitcoin.com</description>
-            <pubDate>Sat, 05 Dec 2026 05:30:23 GMT</pubDate>
-            <guid isPermaLink="true">https://news.bitcoin.com/regulation-and-legal/feds-charge-bronx-man-6m-coinbase-impersonation-crypto-fraud/</guid>
         </item>
     
     </channel>
