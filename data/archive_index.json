@@ -1,19 +1,19 @@
 {
   "2026-12-05": {
-    "count": 28,
+    "count": 30,
     "sources": 9,
     "topSources": [
       [
         "BTCManager",
+        7
+      ],
+      [
+        "CryptoSlate",
         6
       ],
       [
         "Bitcoin.com",
         6
-      ],
-      [
-        "CryptoSlate",
-        5
       ],
       [
         "Ambcrypto",
@@ -46,15 +46,15 @@
         2
       ]
     ],
-    "lastmod": "2026-12-05T08:14:59.000Z"
+    "lastmod": "2026-12-05T08:40:41.000Z"
   },
   "2026-12-04": {
-    "count": 162,
+    "count": 160,
     "sources": 15,
     "topSources": [
       [
         "BTCManager",
-        44
+        43
       ],
       [
         "CryptoPotato",
@@ -76,7 +76,7 @@
     "topics": [
       [
         "Quantum",
-        51
+        50
       ],
       [
         "Price action",
