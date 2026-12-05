@@ -17,7 +17,7 @@ import { fileURLToPath } from "url";
 // ---- CONFIG -------------------------------------------------------------
 const SITE_URL = "https://fiatdenier.com";
 const SITE_NAME = "Bitcoin Wire";
-const OG_IMAGE = `${SITE_URL}/fiatdenier-preview.png`;
+const OG_IMAGE = `${SITE_URL}/fiatdenier-preview-wire.png`;
 const INDEXNOW_KEY = "ec4e9fb3a1d84b7c9d02e5f1a6b83c47"; // must match /<key>.txt in repo root
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const NEWS_JSON = process.argv[2] ? path.resolve(process.argv[2]) : path.join(ROOT, "data", "news.json");
@@ -158,24 +158,45 @@ function buildArchiveNav(keysDesc) {
 }
 
 // ---------- archive pages ----------
-const CSS = `:root{--o:#f7931a;--bg:#101010;--card:#222;--line:#2f2f2f;--mut:#888}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#eee;font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+const CSS = `:root{--o:#f7931a;--bg:#101010;--card:#222;--line:#2f2f2f;--mut:#888;--red:#ef4444}
+*{box-sizing:border-box}
+html{background:var(--bg)}
+body{margin:0;color:#eee;font:16px/1.5 'Roboto',system-ui,-apple-system,Segoe UI,sans-serif;min-height:100vh;position:relative;
+background:radial-gradient(40% 35% at 18% 6%,rgba(247,147,26,.30),transparent 70%),radial-gradient(34% 30% at 88% 4%,rgba(255,176,77,.16),transparent 70%),var(--bg)}
+body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background-image:radial-gradient(rgba(255,255,255,.08) 1px,transparent 1.6px);background-size:28px 28px;-webkit-mask-image:linear-gradient(to bottom,#000,transparent 80%);mask-image:linear-gradient(to bottom,#000,transparent 80%)}
+::selection{background:var(--o);color:#111}
 a{color:var(--o);text-decoration:none}a:hover{text-decoration:underline}
-.wrap{max-width:860px;margin:0 auto;padding:20px}
-.top{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;padding:12px 0 20px;border-bottom:1px solid #2a2a2a}
-.brand{font-weight:700;letter-spacing:.14em;font-size:1.1rem}
-h1{font-size:clamp(1.5rem,5vw,2.1rem);margin:24px 0 8px;line-height:1.2}
+a:focus-visible{outline:2px solid var(--o);outline-offset:2px}
+.wrap{max-width:900px;margin:0 auto;padding:20px}
+.top{display:flex;flex-direction:column;align-items:center;text-align:center;padding:26px 0 18px}
+.top .logo{margin:0;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:12px;font-size:inherit}
+.brand{font-family:'Space Grotesk','Roboto',sans-serif;font-weight:700;letter-spacing:.14em;font-size:clamp(1.8rem,6vw,2.6rem);text-shadow:0 0 28px rgba(247,147,26,.45)}
+.brand:hover{text-decoration:none}
+.live-badge{display:inline-flex;align-items:center;gap:6px;font-family:'JetBrains Mono',monospace;font-size:.7rem;font-weight:700;letter-spacing:.15em;color:var(--red);border:1px solid rgba(239,68,68,.5);background:rgba(239,68,68,.1);padding:3px 10px;border-radius:999px}
+.live-badge i{width:7px;height:7px;border-radius:50%;background:var(--red);animation:pulse 1.5s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+.tag{margin:6px 0 14px;color:#888;letter-spacing:.04em}
+.cta{display:inline-block;padding:10px 24px;background:var(--o);color:#111!important;font-weight:700;border-radius:999px;box-shadow:0 4px 20px rgba(247,147,26,.3);transition:transform .15s ease,box-shadow .15s ease}
+.cta:hover{transform:translateY(-2px);box-shadow:0 8px 28px rgba(247,147,26,.5);text-decoration:none}
+.rule{height:1px;width:min(640px,80%);margin:22px auto 0;background:linear-gradient(90deg,transparent,rgba(247,147,26,.6),transparent)}
+h1.page{font-family:'Space Grotesk','Roboto',sans-serif;font-size:clamp(1.5rem,5vw,2.2rem);margin:26px 0 8px;line-height:1.2}
 .lede{color:#bbb;margin:0 0 6px}.topics{color:var(--mut);font-size:.9rem;margin:0 0 20px}
-.crumbs{color:var(--mut);font-size:.85rem}
+.crumbs{color:var(--mut);font-size:.85rem;margin-top:18px}
 ul.list{list-style:none;margin:20px 0;padding:0}
-ul.list li{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:10px;padding:12px 16px}
+ul.list li{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:12px;padding:14px 16px;transition:transform .15s ease,border-color .15s ease,box-shadow .15s ease}
+ul.list li:hover{transform:translateY(-2px);border-color:var(--o);box-shadow:0 8px 26px rgba(247,147,26,.18)}
 ul.list li a{font-weight:700;display:block}
-.meta{display:block;color:var(--mut);font-size:.78rem;margin-top:2px;text-transform:uppercase;letter-spacing:.05em}
+ul.list li a:hover{color:#ffb04d;text-decoration:none}
+.meta{display:block;color:var(--mut);font-family:'JetBrains Mono',monospace;font-size:.72rem;margin-top:4px;text-transform:uppercase;letter-spacing:.06em}
 .pager{display:flex;justify-content:space-between;gap:12px;margin:24px 0;flex-wrap:wrap}
-.pager a{border:1px solid rgba(247,147,26,.4);border-radius:999px;padding:8px 18px;font-weight:700}
-h2{font-size:1.1rem;margin:28px 0 8px;color:#ccc}
-footer{border-top:1px solid #2a2a2a;margin-top:30px;padding:20px 0 40px;color:#777;font-size:.85rem}
-footer a{margin-right:16px}`;
+.pager a{border:1px solid rgba(247,147,26,.4);border-radius:999px;padding:8px 20px;font-weight:700;transition:background .15s ease,color .15s ease}
+.pager a:hover{background:var(--o);color:#111;text-decoration:none}
+h2{font-family:'Space Grotesk','Roboto',sans-serif;font-size:1.15rem;margin:30px 0 8px;color:#ccc}
+footer{border-top:1px solid #2a2a2a;margin-top:34px;padding:22px 0 50px;color:#666;font-size:.85rem;text-align:center}
+footer nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 16px;margin-bottom:12px}
+footer nav a{padding:8px 20px;border:1px solid rgba(247,147,26,.4);border-radius:999px;font-weight:700;transition:background .15s ease,color .15s ease}
+footer nav a:hover{background:var(--o);color:#111;text-decoration:none}
+@media (prefers-reduced-motion:reduce){.live-badge i{animation:none}ul.list li,.cta,.pager a,footer nav a{transition:none}ul.list li:hover,.cta:hover{transform:none}}`;
 
 function shell({ title, desc, canonical, jsonld, body }) {
   return `<!doctype html>
@@ -204,14 +225,22 @@ function shell({ title, desc, canonical, jsonld, body }) {
 <meta name="twitter:description" content="${esc(desc)}">
 <meta name="twitter:image" content="${OG_IMAGE}">
 ${jsonld}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Space+Grotesk:wght@700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
 <style>${CSS}</style>
 </head>
 <body>
 <div class="wrap">
-<div class="top"><a class="brand" href="/">BITCOIN WIRE</a><a href="/archive/">Archive</a></div>
+<header class="top">
+<div class="logo"><a class="brand" href="/">BITCOIN WIRE</a><span class="live-badge"><i></i>LIVE</span></div>
+<p class="tag">The last 24 hours of Bitcoin news, live.</p>
+<a class="cta" href="/">See the live feed &amp; BTC price →</a>
+<div class="rule"></div>
+</header>
 ${body}
-<footer><a href="/">Live feed</a><a href="/archive/">All days</a><a href="/rss.xml">RSS</a>
-<p>Headlines link to their original publishers. Not financial advice.</p></footer>
+<footer><nav aria-label="Links"><a href="/">Live feed</a><a href="/archive/">All days</a><a href="/rss.xml">RSS</a></nav>
+<div>Headlines link to their original publishers. Not financial advice.</div></footer>
 </div>
 </body>
 </html>
@@ -258,7 +287,7 @@ function buildDayPage(key, list, stat, prevKey, nextKey) {
   const srcLine = stat.topSources.map(([s, n]) => `${esc(s)} (${n})`).join(", ");
   const body = `
 <div class="crumbs"><a href="/">Home</a> › <a href="/archive/">Archive</a> › ${esc(mediumDate(key))}</div>
-<h1>Bitcoin News: ${esc(date)}</h1>
+<h1 class="page">Bitcoin News: ${esc(date)}</h1>
 <p class="lede">${stat.count} Bitcoin headlines from ${stat.sources} publishers were published on ${esc(date)} (UTC). Most active sources: ${srcLine}.</p>
 ${stat.topics.length ? `<p class="topics">Topics in the headlines: ${esc(topicText(stat.topics))}.</p>` : ""}
 <nav class="pager" aria-label="Day navigation">
@@ -321,7 +350,7 @@ function buildArchiveIndex(keysDesc, manifest) {
 
   const body = `
 <div class="crumbs"><a href="/">Home</a> › Archive</div>
-<h1>Bitcoin News Archive</h1>
+<h1 class="page">Bitcoin News Archive</h1>
 <p class="lede">Every day's Bitcoin headlines from ${SITE_NAME}, collected from crypto news publishers and listed newest first. Pick a day to see what was in the news.</p>
 ${html}`;
   return shell({ title, desc, canonical, jsonld, body });
