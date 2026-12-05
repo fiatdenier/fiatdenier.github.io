@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Sat, 05 Dec 2026 17:04:36 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 05 Dec 2026 17:30:33 GMT</lastBuildDate>
         
+        <item>
+            <title>OpenAI Denies Martin Shkreli Claim of Bitcoin-Breaking Math</title>
+            <link>https://news.bitcoin.com/security/openai-denies-martin-shkreli-claim-of-bitcoin-breaking-math/</link>
+            <description>Source: Bitcoin.com</description>
+            <pubDate>Sat, 05 Dec 2026 17:30:33 GMT</pubDate>
+            <guid isPermaLink="true">https://news.bitcoin.com/security/openai-denies-martin-shkreli-claim-of-bitcoin-breaking-math/</guid>
+        </item>
+    
         <item>
             <title>Trump Media Reportedly Moves $25 Million to Cover Margin Call After Bitcoin Plunge</title>
             <link>https://cryptocoin.news/news/bitcoin/trump-media-reportedly-moves-25-million-to-cover-margin-call-after-bitcoin-plunge-215630/</link>
@@ -398,14 +406,6 @@
             <description>Source: CryptoNews</description>
             <pubDate>Sat, 05 Dec 2026 09:01:07 GMT</pubDate>
             <guid isPermaLink="true">https://crypto.news/binance-post-quantum-plan/</guid>
-        </item>
-    
-        <item>
-            <title>AI spending boom breaks dot-com bubble record with a familiar risk hiding in corporate balance sheets</title>
-            <link>https://cryptoslate.com/ai-boom-dot-com-lessons/</link>
-            <description>Source: CryptoSlate</description>
-            <pubDate>Sat, 05 Dec 2026 08:40:41 GMT</pubDate>
-            <guid isPermaLink="true">https://cryptoslate.com/ai-boom-dot-com-lessons/</guid>
         </item>
     
     </channel>
