@@ -6,10 +6,18 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Sat, 05 Dec 2026 10:57:54 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 05 Dec 2026 11:00:46 GMT</lastBuildDate>
         
         <item>
-            <title>Satoshi Nakamoto and the 50 BTC claim: What did the post show?</title>
+            <title>Bitcoin drops below $42,000 as two days of crypto liquidations top $7 billion</title>
+            <link>https://cryptoslate.com/bitcoin-drops-below-42000-as-two-days-of-crypto-liquidations-top-7-billion/</link>
+            <description>Source: CryptoSlate</description>
+            <pubDate>Sat, 05 Dec 2026 11:00:46 GMT</pubDate>
+            <guid isPermaLink="true">https://cryptoslate.com/bitcoin-drops-below-42000-as-two-days-of-crypto-liquidations-top-7-billion/</guid>
+        </item>
+    
+        <item>
+            <title>Satoshi’s 50 BTC wallet claim draws scrutiny after Arkham response</title>
             <link>https://crypto.news/satoshi-nakamoto-50-btc-wallet-claim/</link>
             <description>Source: BTCManager</description>
             <pubDate>Sat, 05 Dec 2026 10:57:54 GMT</pubDate>
@@ -17,7 +25,7 @@
         </item>
     
         <item>
-            <title>Satoshi Nakamoto and the 50 BTC claim: What did the post show?</title>
+            <title>Satoshi’s 50 BTC wallet claim draws scrutiny after Arkham response</title>
             <link>https://crypto.news/satoshi-nakamoto-50-btc-wallet-claim/</link>
             <description>Source: CryptoNews</description>
             <pubDate>Sat, 05 Dec 2026 10:57:54 GMT</pubDate>
@@ -398,14 +406,6 @@
             <description>Source: CryptoSlate</description>
             <pubDate>Sat, 05 Dec 2026 03:30:42 GMT</pubDate>
             <guid isPermaLink="true">https://cryptoslate.com/bitcoin-developers-identify-three-changes-needed-to-enable-quantum-resistant-transactions/</guid>
-        </item>
-    
-        <item>
-            <title>How Bitwise plans to handle redemptions with 99.99% of its Solana ETF assets staked</title>
-            <link>https://cryptoslate.com/how-bitwise-plans-to-handle-redemptions-with-99-99-of-its-solana-etf-assets-staked/</link>
-            <description>Source: CryptoSlate</description>
-            <pubDate>Sat, 05 Dec 2026 02:10:22 GMT</pubDate>
-            <guid isPermaLink="true">https://cryptoslate.com/how-bitwise-plans-to-handle-redemptions-with-99-99-of-its-solana-etf-assets-staked/</guid>
         </item>
     
     </channel>
