@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Sat, 05 Dec 2026 16:10:13 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 05 Dec 2026 16:30:59 GMT</lastBuildDate>
         
+        <item>
+            <title>Strategy Is Sitting on $26.8B Bitcoin Loss as MSTR Sinks Below $65</title>
+            <link>https://news.bitcoin.com/featured/saylor-strategy-26-8b-bitcoin-loss-mstr-below-70/</link>
+            <description>Source: Bitcoin.com</description>
+            <pubDate>Sat, 05 Dec 2026 16:30:59 GMT</pubDate>
+            <guid isPermaLink="true">https://news.bitcoin.com/featured/saylor-strategy-26-8b-bitcoin-loss-mstr-below-70/</guid>
+        </item>
+    
         <item>
             <title>AI data centers are reserving electricity years in advance, and households could end up paying for forecasting mistakes</title>
             <link>https://cryptoslate.com/ohio-data-center-power-costs/</link>
@@ -398,14 +406,6 @@
             <description>Source: CryptoNews</description>
             <pubDate>Sat, 05 Dec 2026 08:37:24 GMT</pubDate>
             <guid isPermaLink="true">https://crypto.news/twenty-one-capital-bitcoin-treasury/</guid>
-        </item>
-    
-        <item>
-            <title>Bitcoin ETF Outflows Hit $536M as BTC Price Falls 24.75% in a Week</title>
-            <link>https://blockonomi.com/bitcoin-etf-outflows-hit-536m-as-btc-price-falls-24-75-in-a-week/</link>
-            <description>Source: Blockonomi</description>
-            <pubDate>Sat, 05 Dec 2026 08:14:59 GMT</pubDate>
-            <guid isPermaLink="true">https://blockonomi.com/bitcoin-etf-outflows-hit-536m-as-btc-price-falls-24-75-in-a-week/</guid>
         </item>
     
     </channel>
