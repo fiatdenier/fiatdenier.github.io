@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Sun, 06 Dec 2026 16:55:03 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 06 Dec 2026 17:10:14 GMT</lastBuildDate>
         
+        <item>
+            <title>Long-term Bitcoin holders accounted for nearly a third of Saturday’s on-chain losses</title>
+            <link>https://cryptoslate.com/long-term-bitcoin-holders-accounted-for-nearly-a-third-of-saturdays-on-chain-losses/</link>
+            <description>Source: CryptoSlate</description>
+            <pubDate>Sun, 06 Dec 2026 17:10:14 GMT</pubDate>
+            <guid isPermaLink="true">https://cryptoslate.com/long-term-bitcoin-holders-accounted-for-nearly-a-third-of-saturdays-on-chain-losses/</guid>
+        </item>
+    
         <item>
             <title>Bitcoin’s Mayer Multiple Revisits 2022 Terra-Luna Crisis Levels</title>
             <link>https://news.bitcoin.com/featured/bitcoins-mayer-multiple-revisits-2022-terra-luna-crisis-levels/</link>
@@ -398,14 +406,6 @@
             <description>Source: CryptoNews</description>
             <pubDate>Sun, 06 Dec 2026 10:00:00 GMT</pubDate>
             <guid isPermaLink="true">https://crypto.news/bitcoin-wallet-migration-dormant-btc-quantum-security/</guid>
-        </item>
-    
-        <item>
-            <title>Bitcoin Is Still Extremely Secure Despite Growing Quantum Fears, Elon Musk Agrees</title>
-            <link>https://cryptopotato.com/bitcoin-is-still-extremely-secure-despite-growing-quantum-fears-elon-musk-agrees/</link>
-            <description>Source: CryptoPotato</description>
-            <pubDate>Sun, 06 Dec 2026 09:57:51 GMT</pubDate>
-            <guid isPermaLink="true">https://cryptopotato.com/bitcoin-is-still-extremely-secure-despite-growing-quantum-fears-elon-musk-agrees/</guid>
         </item>
     
     </channel>
