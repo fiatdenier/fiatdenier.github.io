@@ -1,6 +1,6 @@
 {
   "2026-12-05": {
-    "count": 69,
+    "count": 68,
     "sources": 11,
     "topSources": [
       [
@@ -13,7 +13,7 @@
       ],
       [
         "CryptoSlate",
-        8
+        7
       ],
       [
         "Ambcrypto",
@@ -26,11 +26,11 @@
     ],
     "topics": [
       [
-        "Price action",
-        13
+        "Quantum",
+        12
       ],
       [
-        "Quantum",
+        "Price action",
         12
       ],
       [
@@ -184,7 +184,7 @@
     "lastmod": "2026-12-02T22:46:05.000Z"
   },
   "2026-12-06": {
-    "count": 14,
+    "count": 18,
     "sources": 8,
     "topSources": [
       [
@@ -192,20 +192,20 @@
         4
       ],
       [
+        "CryptoSlate",
+        3
+      ],
+      [
         "BeinCrypto",
         3
       ],
       [
-        "CryptoSlate",
+        "CryptoPotato",
         2
       ],
       [
-        "CryptoPotato",
-        1
-      ],
-      [
         "Bitcoinist",
-        1
+        2
       ]
     ],
     "topics": [
@@ -218,6 +218,6 @@
         2
       ]
     ],
-    "lastmod": "2026-12-06T06:01:29.000Z"
+    "lastmod": "2026-12-06T06:43:37.000Z"
   }
 }
