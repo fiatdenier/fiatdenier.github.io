@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Sun, 06 Dec 2026 20:15:20 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 06 Dec 2026 20:40:07 GMT</lastBuildDate>
         
+        <item>
+            <title>Bitcoin miners confirmed a quantum-resistant test payment without a network upgrade</title>
+            <link>https://cryptoslate.com/bitcoin-miners-confirmed-a-quantum-resistant-test-payment-without-a-network-upgrade/</link>
+            <description>Source: CryptoSlate</description>
+            <pubDate>Sun, 06 Dec 2026 20:40:07 GMT</pubDate>
+            <guid isPermaLink="true">https://cryptoslate.com/bitcoin-miners-confirmed-a-quantum-resistant-test-payment-without-a-network-upgrade/</guid>
+        </item>
+    
         <item>
             <title>Crypto Market Sheds 20% in a Week Despite Bitcoin’s Sunday Rebound</title>
             <link>https://news.bitcoin.com/market-updates/crypto-market-sheds-20-in-a-week-despite-bitcoins-sunday-rebound/</link>
@@ -22,6 +30,22 @@
             <description>Source: CryptoSlate</description>
             <pubDate>Sun, 06 Dec 2026 20:10:56 GMT</pubDate>
             <guid isPermaLink="true">https://cryptoslate.com/bitgo-ceo-says-he-found-no-evidence-of-a-us-government-cryptography-briefing/</guid>
+        </item>
+    
+        <item>
+            <title>Tether’s Safety Buffer Has Shrunk 68%. Is USDT Now at Risk?</title>
+            <link>https://beincrypto.com/tether-safety-buffer-drops-68-percent-usdt-risk/</link>
+            <description>Source: BeinCrypto</description>
+            <pubDate>Sun, 06 Dec 2026 20:06:00 GMT</pubDate>
+            <guid isPermaLink="true">https://beincrypto.com/tether-safety-buffer-drops-68-percent-usdt-risk/</guid>
+        </item>
+    
+        <item>
+            <title>Bitcoin Climbs 8% as Trump Calls for a “Giant” Rate Cut: Will the Fed Comply?</title>
+            <link>https://beincrypto.com/trump-giant-rate-cut-fed-hike/</link>
+            <description>Source: BeinCrypto</description>
+            <pubDate>Sun, 06 Dec 2026 20:00:00 GMT</pubDate>
+            <guid isPermaLink="true">https://beincrypto.com/trump-giant-rate-cut-fed-hike/</guid>
         </item>
     
         <item>
@@ -382,30 +406,6 @@
             <description>Source: Decrypt</description>
             <pubDate>Sun, 06 Dec 2026 11:37:58 GMT</pubDate>
             <guid isPermaLink="true">https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai</guid>
-        </item>
-    
-        <item>
-            <title>Bitcoin’s Liquidation Wave, Coinbase’s Code Red, and More – Weekly Recap</title>
-            <link>https://news.bitcoin.com/featured/bitcoins-liquidation-wave-coinbases-code-red-and-more-weekly-recap/</link>
-            <description>Source: Bitcoin.com</description>
-            <pubDate>Sun, 06 Dec 2026 11:30:45 GMT</pubDate>
-            <guid isPermaLink="true">https://news.bitcoin.com/featured/bitcoins-liquidation-wave-coinbases-code-red-and-more-weekly-recap/</guid>
-        </item>
-    
-        <item>
-            <title>Bitcoin could crash another 55% to $20K by Q3 2027, CoinEx founder warns</title>
-            <link>https://crypto.news/bitcoin-price-prediction-20k-30k-2027-coinex-founder/</link>
-            <description>Source: BTCManager</description>
-            <pubDate>Sun, 06 Dec 2026 11:30:00 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/bitcoin-price-prediction-20k-30k-2027-coinex-founder/</guid>
-        </item>
-    
-        <item>
-            <title>Bitcoin could crash another 55% to $20K by Q3 2027, CoinEx founder warns</title>
-            <link>https://crypto.news/bitcoin-price-prediction-20k-30k-2027-coinex-founder/</link>
-            <description>Source: CryptoNews</description>
-            <pubDate>Sun, 06 Dec 2026 11:30:00 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/bitcoin-price-prediction-20k-30k-2027-coinex-founder/</guid>
         </item>
     
     </channel>
