@@ -1,6 +1,6 @@
 {
   "2026-12-05": {
-    "count": 61,
+    "count": 60,
     "sources": 11,
     "topSources": [
       [
@@ -184,38 +184,38 @@
     "lastmod": "2026-12-02T22:46:05.000Z"
   },
   "2026-12-06": {
-    "count": 52,
+    "count": 56,
     "sources": 12,
     "topSources": [
       [
         "BTCManager",
-        11
+        12
       ],
       [
         "Bitcoin.com",
         8
       ],
       [
+        "CryptoSlate",
+        7
+      ],
+      [
         "CryptoPotato",
         7
       ],
       [
-        "CryptoSlate",
-        6
-      ],
-      [
-        "NewsBTC",
+        "BeinCrypto",
         5
       ]
     ],
     "topics": [
       [
         "Quantum",
-        9
+        11
       ],
       [
         "Price action",
-        7
+        8
       ],
       [
         "Mining",
@@ -230,6 +230,6 @@
         2
       ]
     ],
-    "lastmod": "2026-12-06T11:59:00.000Z"
+    "lastmod": "2026-12-06T12:30:00.000Z"
   }
 }
