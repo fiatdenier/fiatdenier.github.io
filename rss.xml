@@ -6,8 +6,24 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Sun, 06 Dec 2026 12:30:00 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 06 Dec 2026 12:45:06 GMT</lastBuildDate>
         
+        <item>
+            <title>Martin Shkreli Claims Hackers Can Crack ECC Keys for $25 Million</title>
+            <link>https://news.bitcoin.com/security/martin-shkreli-claims-hackers-can-crack-ecc-keys-for-25-million/</link>
+            <description>Source: Bitcoin.com</description>
+            <pubDate>Sun, 06 Dec 2026 12:45:06 GMT</pubDate>
+            <guid isPermaLink="true">https://news.bitcoin.com/security/martin-shkreli-claims-hackers-can-crack-ecc-keys-for-25-million/</guid>
+        </item>
+    
+        <item>
+            <title>8,600 BTC Untouched Since 2011 Moves in Five Days, Most Since July 2025</title>
+            <link>https://cryptopotato.com/8600-btc-untouched-since-2011-moves-in-five-days-most-since-july-2025/</link>
+            <description>Source: CryptoPotato</description>
+            <pubDate>Sun, 06 Dec 2026 12:38:17 GMT</pubDate>
+            <guid isPermaLink="true">https://cryptopotato.com/8600-btc-untouched-since-2011-moves-in-five-days-most-since-july-2025/</guid>
+        </item>
+    
         <item>
             <title>Solana and TRON target Q1 2027 for quantum security upgrades as major blockchains race to adapt</title>
             <link>https://crypto.news/solana-tron-post-quantum-security-upgrade-2027/</link>
@@ -390,22 +406,6 @@
             <description>Source: CryptoSlate</description>
             <pubDate>Sun, 06 Dec 2026 07:30:39 GMT</pubDate>
             <guid isPermaLink="true">https://cryptoslate.com/trump-media-sent-25-million-to-cover-a-margin-call-on-its-bitcoin-backed-loan-reuters-reports/</guid>
-        </item>
-    
-        <item>
-            <title>Crypto OTC Agreements: Protecting Yourself Before Sending Funds or Tokens</title>
-            <link>https://news.bitcoin.com/regulation-and-legal/crypto-otc-agreements-protecting-yourself-before-sending-funds-or-tokens/</link>
-            <description>Source: Bitcoin.com</description>
-            <pubDate>Sun, 06 Dec 2026 07:30:29 GMT</pubDate>
-            <guid isPermaLink="true">https://news.bitcoin.com/regulation-and-legal/crypto-otc-agreements-protecting-yourself-before-sending-funds-or-tokens/</guid>
-        </item>
-    
-        <item>
-            <title>Bitcoin Faces $30K Bottom Forecast as Kiyosaki Exits Crypto Over AI Fears</title>
-            <link>https://blockonomi.com/bitcoin-faces-30k-bottom-forecast-as-kiyosaki-exits-crypto-over-ai-fears/</link>
-            <description>Source: Blockonomi</description>
-            <pubDate>Sun, 06 Dec 2026 07:21:21 GMT</pubDate>
-            <guid isPermaLink="true">https://blockonomi.com/bitcoin-faces-30k-bottom-forecast-as-kiyosaki-exits-crypto-over-ai-fears/</guid>
         </item>
     
     </channel>
