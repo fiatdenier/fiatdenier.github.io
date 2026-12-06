@@ -184,12 +184,16 @@
     "lastmod": "2026-12-02T22:46:05.000Z"
   },
   "2026-12-06": {
-    "count": 10,
+    "count": 11,
     "sources": 7,
     "topSources": [
       [
         "Bitcoin.com",
         3
+      ],
+      [
+        "BeinCrypto",
+        2
       ],
       [
         "CryptoSlate",
@@ -202,10 +206,6 @@
       [
         "NewsBTC",
         1
-      ],
-      [
-        "BeinCrypto",
-        1
       ]
     ],
     "topics": [
@@ -214,6 +214,6 @@
         2
       ]
     ],
-    "lastmod": "2026-12-06T04:30:35.000Z"
+    "lastmod": "2026-12-06T04:55:19.000Z"
   }
 }
