@@ -1,6 +1,6 @@
 {
   "2026-12-05": {
-    "count": 53,
+    "count": 52,
     "sources": 9,
     "topSources": [
       [
@@ -20,8 +20,8 @@
         5
       ],
       [
-        "BeinCrypto",
-        4
+        "Decrypt",
+        3
       ]
     ],
     "topics": [
@@ -31,7 +31,7 @@
       ],
       [
         "Price action",
-        12
+        11
       ],
       [
         "XRP",
@@ -184,12 +184,16 @@
     "lastmod": "2026-12-02T22:46:05.000Z"
   },
   "2026-12-06": {
-    "count": 78,
+    "count": 80,
     "sources": 12,
     "topSources": [
       [
         "BTCManager",
         16
+      ],
+      [
+        "CryptoPotato",
+        10
       ],
       [
         "CryptoSlate",
@@ -200,22 +204,18 @@
         10
       ],
       [
-        "CryptoPotato",
-        9
-      ],
-      [
         "BeinCrypto",
-        8
+        9
       ]
     ],
     "topics": [
       [
         "Quantum",
-        15
+        16
       ],
       [
         "Price action",
-        11
+        12
       ],
       [
         "Mining",
@@ -230,6 +230,6 @@
         3
       ]
     ],
-    "lastmod": "2026-12-06T18:17:18.000Z"
+    "lastmod": "2026-12-06T18:39:04.000Z"
   }
 }
