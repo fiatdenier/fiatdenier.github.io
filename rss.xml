@@ -6,8 +6,24 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Sun, 06 Dec 2026 19:10:17 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 06 Dec 2026 20:15:20 GMT</lastBuildDate>
         
+        <item>
+            <title>Crypto Market Sheds 20% in a Week Despite Bitcoin’s Sunday Rebound</title>
+            <link>https://news.bitcoin.com/market-updates/crypto-market-sheds-20-in-a-week-despite-bitcoins-sunday-rebound/</link>
+            <description>Source: Bitcoin.com</description>
+            <pubDate>Sun, 06 Dec 2026 20:15:20 GMT</pubDate>
+            <guid isPermaLink="true">https://news.bitcoin.com/market-updates/crypto-market-sheds-20-in-a-week-despite-bitcoins-sunday-rebound/</guid>
+        </item>
+    
+        <item>
+            <title>BitGo CEO says he found no evidence of a US government cryptography briefing</title>
+            <link>https://cryptoslate.com/bitgo-ceo-says-he-found-no-evidence-of-a-us-government-cryptography-briefing/</link>
+            <description>Source: CryptoSlate</description>
+            <pubDate>Sun, 06 Dec 2026 20:10:56 GMT</pubDate>
+            <guid isPermaLink="true">https://cryptoslate.com/bitgo-ceo-says-he-found-no-evidence-of-a-us-government-cryptography-briefing/</guid>
+        </item>
+    
         <item>
             <title>Rocket Pool’s staked Ether hit a 7% discount as Aave liquidators ran short of exits</title>
             <link>https://cryptoslate.com/rocket-pools-staked-ether-hit-a-7-discount-as-aave-liquidators-ran-short-of-exits/</link>
@@ -390,22 +406,6 @@
             <description>Source: CryptoNews</description>
             <pubDate>Sun, 06 Dec 2026 11:30:00 GMT</pubDate>
             <guid isPermaLink="true">https://crypto.news/bitcoin-price-prediction-20k-30k-2027-coinex-founder/</guid>
-        </item>
-    
-        <item>
-            <title>Buy at $0.65, Sell at $18: Dream Ripple (XRP) Trade or Real Possibility?</title>
-            <link>https://cryptopotato.com/buy-at-0-65-sell-at-18-dream-ripple-xrp-trade-or-real-possibility/</link>
-            <description>Source: CryptoPotato</description>
-            <pubDate>Sun, 06 Dec 2026 11:15:41 GMT</pubDate>
-            <guid isPermaLink="true">https://cryptopotato.com/buy-at-0-65-sell-at-18-dream-ripple-xrp-trade-or-real-possibility/</guid>
-        </item>
-    
-        <item>
-            <title>Tether’s equity may have fallen to $2–3B but no evidence of Bitcoin sales, Galaxy research chief says</title>
-            <link>https://crypto.news/tether-equity-decline-bitcoin-liquidation-galaxy/</link>
-            <description>Source: BTCManager</description>
-            <pubDate>Sun, 06 Dec 2026 11:05:00 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/tether-equity-decline-bitcoin-liquidation-galaxy/</guid>
         </item>
     
     </channel>
