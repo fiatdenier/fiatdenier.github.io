@@ -1,6 +1,6 @@
 {
   "2026-12-05": {
-    "count": 64,
+    "count": 62,
     "sources": 11,
     "topSources": [
       [
@@ -20,7 +20,7 @@
         5
       ],
       [
-        "CryptoSlate",
+        "BeinCrypto",
         5
       ]
     ],
@@ -184,48 +184,52 @@
     "lastmod": "2026-12-02T22:46:05.000Z"
   },
   "2026-12-06": {
-    "count": 34,
+    "count": 41,
     "sources": 11,
     "topSources": [
       [
-        "Bitcoin.com",
-        6
-      ],
-      [
         "BTCManager",
-        5
+        7
       ],
       [
-        "CryptoSlate",
-        5
+        "Bitcoin.com",
+        7
       ],
       [
         "CryptoPotato",
-        5
+        6
+      ],
+      [
+        "CryptoSlate",
+        6
       ],
       [
         "NewsBTC",
-        3
+        4
       ]
     ],
     "topics": [
       [
         "Quantum",
-        5
+        8
       ],
       [
         "Price action",
-        5
+        6
       ],
       [
         "Mining",
-        3
+        4
+      ],
+      [
+        "ETFs",
+        2
       ],
       [
         "Ethereum",
         2
       ]
     ],
-    "lastmod": "2026-12-06T09:08:09.000Z"
+    "lastmod": "2026-12-06T10:00:00.000Z"
   }
 }
