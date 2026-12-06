@@ -6,8 +6,24 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Sun, 06 Dec 2026 20:40:07 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 06 Dec 2026 21:10:09 GMT</lastBuildDate>
         
+        <item>
+            <title>Base’s quantum-security plan puts wallet signatures and Ethereum withdrawals on separate timelines</title>
+            <link>https://cryptoslate.com/bases-quantum-security-plan-puts-wallet-signatures-and-ethereum-withdrawals-on-separate-timelines/</link>
+            <description>Source: CryptoSlate</description>
+            <pubDate>Sun, 06 Dec 2026 21:10:09 GMT</pubDate>
+            <guid isPermaLink="true">https://cryptoslate.com/bases-quantum-security-plan-puts-wallet-signatures-and-ethereum-withdrawals-on-separate-timelines/</guid>
+        </item>
+    
+        <item>
+            <title>Prediction markets are too small to impact crypto – Instead, they target you</title>
+            <link>https://ambcrypto.com/prediction-markets-are-too-small-to-impact-crypto-instead-they-target-you/</link>
+            <description>Source: Ambcrypto</description>
+            <pubDate>Sun, 06 Dec 2026 21:00:57 GMT</pubDate>
+            <guid isPermaLink="true">https://ambcrypto.com/prediction-markets-are-too-small-to-impact-crypto-instead-they-target-you/</guid>
+        </item>
+    
         <item>
             <title>Bitcoin miners confirmed a quantum-resistant test payment without a network upgrade</title>
             <link>https://cryptoslate.com/bitcoin-miners-confirmed-a-quantum-resistant-test-payment-without-a-network-upgrade/</link>
@@ -353,14 +369,6 @@
         </item>
     
         <item>
-            <title>Bitcoin’s drop below $50,000 tests Nakamoto’s new hedge on its Kraken loan</title>
-            <link>https://cryptoslate.com/bitcoins-drop-below-50000-tests-nakamotos-new-hedge-on-its-kraken-loan/</link>
-            <description>Source: CryptoSlate</description>
-            <pubDate>Sun, 06 Dec 2026 12:05:47 GMT</pubDate>
-            <guid isPermaLink="true">https://cryptoslate.com/bitcoins-drop-below-50000-tests-nakamotos-new-hedge-on-its-kraken-loan/</guid>
-        </item>
-    
-        <item>
             <title>Bitcoin ETFs face $35B in paper losses as Wall Street’s crypto bet turns sour</title>
             <link>https://crypto.news/bitcoin-etf-losses-35b-wall-street-quantum-fears/</link>
             <description>Source: BTCManager</description>
@@ -398,14 +406,6 @@
             <description>Source: NewsBTC</description>
             <pubDate>Sun, 06 Dec 2026 11:42:28 GMT</pubDate>
             <guid isPermaLink="true">https://www.newsbtc.com/bitcoin-news/robert-kiyosaki-sells-crypto-ai-fears/</guid>
-        </item>
-    
-        <item>
-            <title>AI-Found Cryptography Weaknesses Not an &apos;Immediate Threat,&apos; Say Anthropic and OpenAI</title>
-            <link>https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai</link>
-            <description>Source: Decrypt</description>
-            <pubDate>Sun, 06 Dec 2026 11:37:58 GMT</pubDate>
-            <guid isPermaLink="true">https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai</guid>
         </item>
     
     </channel>
