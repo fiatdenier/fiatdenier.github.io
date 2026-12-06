@@ -6,8 +6,32 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Sun, 06 Dec 2026 02:30:31 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 06 Dec 2026 03:52:02 GMT</lastBuildDate>
         
+        <item>
+            <title>Algorand Price Jumps Nearly 50% in Three Days. Is ALGO Quantum Safe?</title>
+            <link>https://bitcoinist.com/algorand-price-quantum-security/</link>
+            <description>Source: Bitcoinist</description>
+            <pubDate>Sun, 06 Dec 2026 03:52:02 GMT</pubDate>
+            <guid isPermaLink="true">https://bitcoinist.com/algorand-price-quantum-security/</guid>
+        </item>
+    
+        <item>
+            <title>Bitcoin Realized Losses Hit $5 Billion in a Single Day: Can BTC Recover?</title>
+            <link>https://www.newsbtc.com/bitcoin-news/bitcoin-realized-losses-5-billion/</link>
+            <description>Source: NewsBTC</description>
+            <pubDate>Sun, 06 Dec 2026 03:46:57 GMT</pubDate>
+            <guid isPermaLink="true">https://www.newsbtc.com/bitcoin-news/bitcoin-realized-losses-5-billion/</guid>
+        </item>
+    
+        <item>
+            <title>Lawmakers Slam CFTC Over New Sports Prediction Market Rule</title>
+            <link>https://news.bitcoin.com/regulation-and-legal/lawmakers-slam-cftc-over-new-sports-prediction-market-rule/</link>
+            <description>Source: Bitcoin.com</description>
+            <pubDate>Sun, 06 Dec 2026 03:30:31 GMT</pubDate>
+            <guid isPermaLink="true">https://news.bitcoin.com/regulation-and-legal/lawmakers-slam-cftc-over-new-sports-prediction-market-rule/</guid>
+        </item>
+    
         <item>
             <title>Just 326 wallets accounted for 85% of the cbBTC seized in one Morpho market</title>
             <link>https://cryptoslate.com/just-326-wallets-accounted-for-85-of-the-cbbtc-seized-in-one-morpho-market/</link>
@@ -281,14 +305,6 @@
         </item>
     
         <item>
-            <title>Bitcoin Price Nears $40K as Crypto Liquidations Swell to $4.34 Billion</title>
-            <link>https://news.bitcoin.com/market-updates/bitcoin-price-nears-40k-as-crypto-liquidations-swell-to-4-34-billion/</link>
-            <description>Source: Bitcoin.com</description>
-            <pubDate>Sat, 05 Dec 2026 14:05:21 GMT</pubDate>
-            <guid isPermaLink="true">https://news.bitcoin.com/market-updates/bitcoin-price-nears-40k-as-crypto-liquidations-swell-to-4-34-billion/</guid>
-        </item>
-    
-        <item>
             <title>From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe</title>
             <link>https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe</link>
             <description>Source: Decrypt</description>
@@ -390,22 +406,6 @@
             <description>Source: CryptoSlate</description>
             <pubDate>Sat, 05 Dec 2026 11:00:46 GMT</pubDate>
             <guid isPermaLink="true">https://cryptoslate.com/bitcoin-drops-below-42000-as-two-days-of-crypto-liquidations-top-7-billion/</guid>
-        </item>
-    
-        <item>
-            <title>Satoshi Nakamoto likely did not move 50 BTC, Arkham says</title>
-            <link>https://crypto.news/satoshi-nakamoto-50-btc-wallet-claim/</link>
-            <description>Source: BTCManager</description>
-            <pubDate>Sat, 05 Dec 2026 10:57:54 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/satoshi-nakamoto-50-btc-wallet-claim/</guid>
-        </item>
-    
-        <item>
-            <title>Satoshi Nakamoto likely did not move 50 BTC, Arkham says</title>
-            <link>https://crypto.news/satoshi-nakamoto-50-btc-wallet-claim/</link>
-            <description>Source: CryptoNews</description>
-            <pubDate>Sat, 05 Dec 2026 10:57:54 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/satoshi-nakamoto-50-btc-wallet-claim/</guid>
         </item>
     
     </channel>
