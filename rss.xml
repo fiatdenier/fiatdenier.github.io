@@ -6,8 +6,24 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Sun, 06 Dec 2026 14:40:14 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 06 Dec 2026 15:18:20 GMT</lastBuildDate>
         
+        <item>
+            <title>Tornado Cash Users Told to &apos;Calmly&apos; Withdraw Funds as Ethereum Foundation Flags BN254 Flaw</title>
+            <link>https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw</link>
+            <description>Source: Decrypt</description>
+            <pubDate>Sun, 06 Dec 2026 15:18:20 GMT</pubDate>
+            <guid isPermaLink="true">https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw</guid>
+        </item>
+    
+        <item>
+            <title>Bitcoin options imply a $12,000 range for Friday’s post-Fed expiry</title>
+            <link>https://cryptoslate.com/bitcoin-options-imply-a-12000-range-for-fridays-post-fed-expiry/</link>
+            <description>Source: CryptoSlate</description>
+            <pubDate>Sun, 06 Dec 2026 15:10:12 GMT</pubDate>
+            <guid isPermaLink="true">https://cryptoslate.com/bitcoin-options-imply-a-12000-range-for-fridays-post-fed-expiry/</guid>
+        </item>
+    
         <item>
             <title>Ethereum Foundation declares BN254 insecure, urges Tornado Cash withdrawals</title>
             <link>https://crypto.news/ethereum-foundation-bn254-security-warning-tornado/</link>
@@ -390,22 +406,6 @@
             <description>Source: BTCManager</description>
             <pubDate>Sun, 06 Dec 2026 08:47:48 GMT</pubDate>
             <guid isPermaLink="true">https://crypto.news/martin-shkreli-25-million-cryptography-claim/</guid>
-        </item>
-    
-        <item>
-            <title>Can $25M break Bitcoin’s cryptography? Martin Shkreli’s claim faces scrutiny</title>
-            <link>https://crypto.news/martin-shkreli-25-million-cryptography-claim/</link>
-            <description>Source: CryptoNews</description>
-            <pubDate>Sun, 06 Dec 2026 08:47:48 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/martin-shkreli-25-million-cryptography-claim/</guid>
-        </item>
-    
-        <item>
-            <title>BlackRock’s Bitcoin ETF shrank 16.5 times faster than its gold fund during November’s selloff</title>
-            <link>https://cryptoslate.com/blackrocks-bitcoin-etf-lost-129m-shares-in-a-month-as-gold-held-on/</link>
-            <description>Source: CryptoSlate</description>
-            <pubDate>Sun, 06 Dec 2026 08:40:52 GMT</pubDate>
-            <guid isPermaLink="true">https://cryptoslate.com/blackrocks-bitcoin-etf-lost-129m-shares-in-a-month-as-gold-held-on/</guid>
         </item>
     
     </channel>
