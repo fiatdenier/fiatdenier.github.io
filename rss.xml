@@ -6,8 +6,24 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Sun, 06 Dec 2026 22:10:21 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 06 Dec 2026 22:30:46 GMT</lastBuildDate>
         
+        <item>
+            <title>Satoshi-Era Bitcoin Whale Moves 14,050 BTC Worth Nearly $648 Million</title>
+            <link>https://news.bitcoin.com/featured/satoshi-era-bitcoin-whale-moves-14050-btc-worth-nearly-648-million/</link>
+            <description>Source: Bitcoin.com</description>
+            <pubDate>Sun, 06 Dec 2026 22:30:46 GMT</pubDate>
+            <guid isPermaLink="true">https://news.bitcoin.com/featured/satoshi-era-bitcoin-whale-moves-14050-btc-worth-nearly-648-million/</guid>
+        </item>
+    
+        <item>
+            <title>How a French Cash Fund Overtook BlackRock’s Flagship Tokenized Fund</title>
+            <link>https://beincrypto.com/french-spiko-fund-overtakes-blackrock-buidl/</link>
+            <description>Source: BeinCrypto</description>
+            <pubDate>Sun, 06 Dec 2026 22:19:28 GMT</pubDate>
+            <guid isPermaLink="true">https://beincrypto.com/french-spiko-fund-overtakes-blackrock-buidl/</guid>
+        </item>
+    
         <item>
             <title>Kraken clears a federal hurdle to offer fund managers a second US custody option</title>
             <link>https://cryptoslate.com/kraken-clears-a-federal-hurdle-to-offer-fund-managers-a-second-us-custody-option/</link>
@@ -390,22 +406,6 @@
             <description>Source: CryptoNews</description>
             <pubDate>Sun, 06 Dec 2026 11:59:00 GMT</pubDate>
             <guid isPermaLink="true">https://crypto.news/bitcoin-etf-losses-35b-wall-street-quantum-fears/</guid>
-        </item>
-    
-        <item>
-            <title>Elon Musk Agrees Bitcoin is ‘Extremely Safe’ From Quantum and AI Encryption Risk</title>
-            <link>https://beincrypto.com/elon-musk-bitcoin-security-quantum-proof-test/</link>
-            <description>Source: BeinCrypto</description>
-            <pubDate>Sun, 06 Dec 2026 11:55:14 GMT</pubDate>
-            <guid isPermaLink="true">https://beincrypto.com/elon-musk-bitcoin-security-quantum-proof-test/</guid>
-        </item>
-    
-        <item>
-            <title>Crypto Liquidations Top $5 Billion Across Four Exchanges</title>
-            <link>https://bitcoinist.com/crypto-liquidations-market-crash/</link>
-            <description>Source: Bitcoinist</description>
-            <pubDate>Sun, 06 Dec 2026 11:52:46 GMT</pubDate>
-            <guid isPermaLink="true">https://bitcoinist.com/crypto-liquidations-market-crash/</guid>
         </item>
     
     </channel>
