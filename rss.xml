@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Sun, 06 Dec 2026 01:30:30 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 06 Dec 2026 02:30:31 GMT</lastBuildDate>
         
+        <item>
+            <title>Just 326 wallets accounted for 85% of the cbBTC seized in one Morpho market</title>
+            <link>https://cryptoslate.com/just-326-wallets-accounted-for-85-of-the-cbbtc-seized-in-one-morpho-market/</link>
+            <description>Source: CryptoSlate</description>
+            <pubDate>Sun, 06 Dec 2026 02:30:31 GMT</pubDate>
+            <guid isPermaLink="true">https://cryptoslate.com/just-326-wallets-accounted-for-85-of-the-cbbtc-seized-in-one-morpho-market/</guid>
+        </item>
+    
         <item>
             <title>River Moves $1.4 Billion in Bitcoin as Whale Transfers Flood Trackers</title>
             <link>https://news.bitcoin.com/featured/river-moves-1-4-billion-in-bitcoin-as-whale-transfers-flood-trackers/</link>
@@ -398,14 +406,6 @@
             <description>Source: CryptoNews</description>
             <pubDate>Sat, 05 Dec 2026 10:57:54 GMT</pubDate>
             <guid isPermaLink="true">https://crypto.news/satoshi-nakamoto-50-btc-wallet-claim/</guid>
-        </item>
-    
-        <item>
-            <title>How fake Coinbase alerts became a $6 million federal case</title>
-            <link>https://crypto.news/bronx-man-coinbase-impersonation-6-million/</link>
-            <description>Source: BTCManager</description>
-            <pubDate>Sat, 05 Dec 2026 10:42:04 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/bronx-man-coinbase-impersonation-6-million/</guid>
         </item>
     
     </channel>
