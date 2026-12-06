@@ -184,19 +184,19 @@
     "lastmod": "2026-12-02T22:46:05.000Z"
   },
   "2026-12-06": {
-    "count": 70,
+    "count": 72,
     "sources": 12,
     "topSources": [
       [
         "BTCManager",
-        15
-      ],
-      [
-        "CryptoSlate",
-        10
+        16
       ],
       [
         "Bitcoin.com",
+        10
+      ],
+      [
+        "CryptoSlate",
         10
       ],
       [
@@ -204,25 +204,25 @@
         8
       ],
       [
-        "Cointelegraph",
-        5
+        "BeinCrypto",
+        6
       ]
     ],
     "topics": [
       [
         "Quantum",
-        11
+        13
       ],
       [
         "Price action",
         10
       ],
       [
-        "Ethereum",
-        4
+        "Mining",
+        5
       ],
       [
-        "Mining",
+        "Ethereum",
         4
       ],
       [
@@ -230,6 +230,6 @@
         4
       ]
     ],
-    "lastmod": "2026-12-06T15:18:20.000Z"
+    "lastmod": "2026-12-06T15:50:20.000Z"
   }
 }
