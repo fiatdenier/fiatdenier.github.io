@@ -233,7 +233,7 @@
     "lastmod": "2026-12-06T23:49:31.000Z"
   },
   "2026-12-07": {
-    "count": 30,
+    "count": 33,
     "sources": 8,
     "topSources": [
       [
@@ -242,7 +242,7 @@
       ],
       [
         "BTCManager",
-        6
+        9
       ],
       [
         "Bitcoinist",
@@ -259,12 +259,16 @@
     ],
     "topics": [
       [
-        "Price action",
+        "Ethereum",
         4
       ],
       [
-        "Ethereum",
-        3
+        "Quantum",
+        4
+      ],
+      [
+        "Price action",
+        4
       ],
       [
         "XRP",
@@ -273,12 +277,8 @@
       [
         "ETFs",
         2
-      ],
-      [
-        "Solana",
-        2
       ]
     ],
-    "lastmod": "2026-12-07T06:44:03.000Z"
+    "lastmod": "2026-12-07T07:15:16.000Z"
   }
 }
