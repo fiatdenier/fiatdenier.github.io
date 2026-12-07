@@ -184,7 +184,7 @@
     "lastmod": "2026-12-02T22:46:05.000Z"
   },
   "2026-12-06": {
-    "count": 76,
+    "count": 75,
     "sources": 12,
     "topSources": [
       [
@@ -233,16 +233,20 @@
     "lastmod": "2026-12-06T23:49:31.000Z"
   },
   "2026-12-07": {
-    "count": 22,
+    "count": 25,
     "sources": 8,
     "topSources": [
       [
         "BeinCrypto",
-        10
+        11
       ],
       [
         "BTCManager",
-        3
+        4
+      ],
+      [
+        "Cointelegraph",
+        2
       ],
       [
         "Bitcoinist",
@@ -251,16 +255,16 @@
       [
         "CryptoPotato",
         2
-      ],
-      [
-        "Bitcoin.com",
-        2
       ]
     ],
     "topics": [
       [
         "Price action",
         4
+      ],
+      [
+        "Ethereum",
+        2
       ],
       [
         "Solana",
@@ -275,6 +279,6 @@
         2
       ]
     ],
-    "lastmod": "2026-12-07T05:54:59.000Z"
+    "lastmod": "2026-12-07T06:13:27.000Z"
   }
 }
