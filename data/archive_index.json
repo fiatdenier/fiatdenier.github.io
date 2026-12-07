@@ -184,7 +184,7 @@
     "lastmod": "2026-12-02T22:46:05.000Z"
   },
   "2026-12-06": {
-    "count": 79,
+    "count": 78,
     "sources": 12,
     "topSources": [
       [
@@ -233,20 +233,20 @@
     "lastmod": "2026-12-06T23:49:31.000Z"
   },
   "2026-12-07": {
-    "count": 14,
+    "count": 16,
     "sources": 7,
     "topSources": [
       [
         "BeinCrypto",
-        7
+        8
+      ],
+      [
+        "CryptoPotato",
+        2
       ],
       [
         "Bitcoin.com",
         2
-      ],
-      [
-        "CryptoPotato",
-        1
       ],
       [
         "NewsBTC",
@@ -259,10 +259,14 @@
     ],
     "topics": [
       [
+        "XRP",
+        2
+      ],
+      [
         "Price action",
         2
       ]
     ],
-    "lastmod": "2026-12-07T04:54:32.000Z"
+    "lastmod": "2026-12-07T05:15:14.000Z"
   }
 }
