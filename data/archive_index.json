@@ -184,7 +184,7 @@
     "lastmod": "2026-12-02T22:46:05.000Z"
   },
   "2026-12-06": {
-    "count": 78,
+    "count": 76,
     "sources": 12,
     "topSources": [
       [
@@ -226,19 +226,27 @@
         5
       ],
       [
-        "Strategy / Saylor",
-        4
+        "XRP",
+        3
       ]
     ],
     "lastmod": "2026-12-06T23:49:31.000Z"
   },
   "2026-12-07": {
-    "count": 16,
-    "sources": 7,
+    "count": 22,
+    "sources": 8,
     "topSources": [
       [
         "BeinCrypto",
-        8
+        10
+      ],
+      [
+        "BTCManager",
+        3
+      ],
+      [
+        "Bitcoinist",
+        2
       ],
       [
         "CryptoPotato",
@@ -247,26 +255,26 @@
       [
         "Bitcoin.com",
         2
-      ],
-      [
-        "NewsBTC",
-        1
-      ],
-      [
-        "Bitcoinist",
-        1
       ]
     ],
     "topics": [
+      [
+        "Price action",
+        4
+      ],
+      [
+        "Solana",
+        2
+      ],
       [
         "XRP",
         2
       ],
       [
-        "Price action",
+        "Federal Reserve",
         2
       ]
     ],
-    "lastmod": "2026-12-07T05:15:14.000Z"
+    "lastmod": "2026-12-07T05:54:59.000Z"
   }
 }
