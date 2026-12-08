@@ -229,12 +229,12 @@
     "lastmod": "2026-12-06T23:49:31.000Z"
   },
   "2026-12-07": {
-    "count": 127,
-    "sources": 14,
+    "count": 135,
+    "sources": 15,
     "topSources": [
       [
         "BTCManager",
-        38
+        37
       ],
       [
         "CryptoPotato",
@@ -256,11 +256,11 @@
     "topics": [
       [
         "Quantum",
-        30
+        31
       ],
       [
         "Price action",
-        19
+        20
       ],
       [
         "Strategy / Saylor",
@@ -268,7 +268,7 @@
       ],
       [
         "Ethereum",
-        10
+        11
       ],
       [
         "Coinbase",
@@ -278,12 +278,12 @@
     "lastmod": "2026-12-07T23:45:55.000Z"
   },
   "2026-12-08": {
-    "count": 64,
-    "sources": 11,
+    "count": 68,
+    "sources": 13,
     "topSources": [
       [
         "BTCManager",
-        12
+        13
       ],
       [
         "BeinCrypto",
@@ -294,12 +294,12 @@
         8
       ],
       [
-        "CryptoSlate",
+        "Cointelegraph",
         7
       ],
       [
-        "Ambcrypto",
-        6
+        "CryptoSlate",
+        7
       ]
     ],
     "topics": [
@@ -309,7 +309,7 @@
       ],
       [
         "Price action",
-        11
+        12
       ],
       [
         "Ethereum",
@@ -317,13 +317,13 @@
       ],
       [
         "XRP",
-        6
+        7
       ],
       [
         "Coinbase",
         4
       ]
     ],
-    "lastmod": "2026-12-08T08:30:00.000Z"
+    "lastmod": "2026-12-08T09:00:00.000Z"
   }
 }
