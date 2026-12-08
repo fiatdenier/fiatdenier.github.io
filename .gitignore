@@ -5,6 +5,8 @@
 nsec*
 *.pem
 *.key
+*.bat
+
 
 # local junk / backups
 old_index/
