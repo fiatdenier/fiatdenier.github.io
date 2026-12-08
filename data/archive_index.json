@@ -278,12 +278,16 @@
     "lastmod": "2026-12-07T23:45:55.000Z"
   },
   "2026-12-08": {
-    "count": 36,
+    "count": 42,
     "sources": 10,
     "topSources": [
       [
         "BeinCrypto",
         11
+      ],
+      [
+        "Cointelegraph",
+        5
       ],
       [
         "Bitcoin.com",
@@ -294,22 +298,18 @@
         5
       ],
       [
-        "Cointelegraph",
-        3
-      ],
-      [
-        "CryptoPotato",
-        3
+        "BTCManager",
+        4
       ]
     ],
     "topics": [
       [
         "Quantum",
-        9
+        11
       ],
       [
         "Price action",
-        7
+        8
       ],
       [
         "Ethereum",
@@ -321,9 +321,9 @@
       ],
       [
         "Coinbase",
-        2
+        3
       ]
     ],
-    "lastmod": "2026-12-08T05:47:16.000Z"
+    "lastmod": "2026-12-08T06:23:21.000Z"
   }
 }
