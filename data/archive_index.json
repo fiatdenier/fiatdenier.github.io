@@ -229,7 +229,7 @@
     "lastmod": "2026-12-06T23:49:31.000Z"
   },
   "2026-12-07": {
-    "count": 158,
+    "count": 155,
     "sources": 15,
     "topSources": [
       [
@@ -249,8 +249,8 @@
         14
       ],
       [
-        "BeinCrypto",
-        10
+        "Ambcrypto",
+        9
       ]
     ],
     "topics": [
@@ -278,9 +278,17 @@
     "lastmod": "2026-12-07T23:45:55.000Z"
   },
   "2026-12-08": {
-    "count": 10,
+    "count": 14,
     "sources": 7,
     "topSources": [
+      [
+        "BeinCrypto",
+        5
+      ],
+      [
+        "Ambcrypto",
+        2
+      ],
       [
         "CryptoSlate",
         2
@@ -290,25 +298,21 @@
         2
       ],
       [
-        "BeinCrypto",
-        2
-      ],
-      [
         "CryptoPotato",
-        1
-      ],
-      [
-        "CryptoEconomy",
         1
       ]
     ],
     "topics": [
       [
+        "Quantum",
+        4
+      ],
+      [
         "Ethereum",
         3
       ],
       [
-        "Quantum",
+        "Price action",
         3
       ],
       [
@@ -316,6 +320,6 @@
         2
       ]
     ],
-    "lastmod": "2026-12-08T01:30:23.000Z"
+    "lastmod": "2026-12-08T02:00:21.000Z"
   }
 }
