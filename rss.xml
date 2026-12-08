@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Mon, 07 Dec 2026 23:17:15 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 07 Dec 2026 23:45:55 GMT</lastBuildDate>
         
+        <item>
+            <title>Vitalik Buterin Details Why BN254 Is No Longer Safe</title>
+            <link>https://cryptopotato.com/vitalik-buterin-details-why-bn254-is-no-longer-safe/</link>
+            <description>Source: CryptoPotato</description>
+            <pubDate>Mon, 07 Dec 2026 23:45:55 GMT</pubDate>
+            <guid isPermaLink="true">https://cryptopotato.com/vitalik-buterin-details-why-bn254-is-no-longer-safe/</guid>
+        </item>
+    
         <item>
             <title>Draper: Bitcoin’s Death Reports Are Greatly Exaggerated</title>
             <link>https://crypto-economy.com/draper-bitcoins-death-reports-are-greatly-exaggerated/</link>
@@ -398,14 +406,6 @@
             <description>Source: CryptoNews</description>
             <pubDate>Mon, 07 Dec 2026 18:31:39 GMT</pubDate>
             <guid isPermaLink="true">https://crypto.news/optimum-signal-hyperliquid-market-data/</guid>
-        </item>
-    
-        <item>
-            <title>CZ urges clear quantum security deadlines, warns of short-term disruption</title>
-            <link>https://cointelegraph.com/news/cz-quantum-security-deadlines-warns-short-term-disruption?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</link>
-            <description>Source: Cointelegraph</description>
-            <pubDate>Mon, 07 Dec 2026 18:29:37 GMT</pubDate>
-            <guid isPermaLink="true">https://cointelegraph.com/news/cz-quantum-security-deadlines-warns-short-term-disruption?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</guid>
         </item>
     
     </channel>
