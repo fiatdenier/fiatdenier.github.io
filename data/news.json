@@ -1,6 +1,24 @@
 {
   "articles": [
     {
+      "title": "NYSE Parent ICE Opens Door to USDC as Crypto Futures Collateral",
+      "url": "https://news.bitcoin.com/finance/nyse-parent-ice-opens-door-usdc-crypto-futures-collateral/",
+      "source": "Bitcoin.com",
+      "published_at": "Tue, 08 Dec 2026 02:45:00 +0000"
+    },
+    {
+      "title": "Who actually panicked when Bitcoin’s cryptography came under threat?",
+      "url": "https://cryptoslate.com/who-actually-panicked-when-bitcoins-cryptography-came-under-threat/",
+      "source": "CryptoSlate",
+      "published_at": "Tue, 08 Dec 2026 02:40:38 +0000"
+    },
+    {
+      "title": "Eli Lilly Stock Barely Moves on $30 Billion Buyback After 33% Rally",
+      "url": "https://beincrypto.com/eli-lilly-stock-30-billion-buyback/",
+      "source": "BeinCrypto",
+      "published_at": "Tue, 08 Dec 2026 02:15:29 +0000"
+    },
+    {
       "title": "Starknet [STRK] rides post quantum hype with 86% rally – But THESE warn of pullback",
       "url": "https://ambcrypto.com/starknet-strk-rides-post-quantum-hype-with-86-rally-but-these-warn-of-pullback/",
       "source": "Ambcrypto",
@@ -41,12 +59,6 @@
       "url": "https://cryptopotato.com/is-bitcoin-in-danger-from-quantum-breakthrough-coinbase-sets-the-record-straight/",
       "source": "CryptoPotato",
       "published_at": "Tue, 08 Dec 2026 01:15:59 +0000"
-    },
-    {
-      "title": "CZ Says He Ran Out of Stablecoins After a Month of Buying Bitcoin",
-      "url": "https://crypto-economy.com/cz-says-he-ran-out-of-stablecoins-after-a-month-of-buying-bitcoin/",
-      "source": "CryptoEconomy",
-      "published_at": "Tue, 08 Dec 2026 01:03:15 +0000"
     },
     {
       "title": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning",
@@ -95,12 +107,6 @@
       "url": "https://beincrypto.com/jpmorgan-ranks-last-tokenization-index/",
       "source": "BeinCrypto",
       "published_at": "Mon, 07 Dec 2026 23:40:49 +0000"
-    },
-    {
-      "title": "Draper: Bitcoin’s Death Reports Are Greatly Exaggerated",
-      "url": "https://crypto-economy.com/draper-bitcoins-death-reports-are-greatly-exaggerated/",
-      "source": "CryptoEconomy",
-      "published_at": "Mon, 07 Dec 2026 23:17:15 +0000"
     },
     {
       "title": "Nearly $1 trillion invested in Bitcoin is now underwater after quantum fears sparked a historic crash",
@@ -197,12 +203,6 @@
       "url": "https://news.bitcoin.com/exchanges/2b-dormant-bitcoin-woke-up-since-dec-3-only-9-7-hit-exchanges/",
       "source": "Bitcoin.com",
       "published_at": "Mon, 07 Dec 2026 21:00:00 +0000"
-    },
-    {
-      "title": "Elon Musk Says Bitcoin Has Time to Address Future Quantum Threats",
-      "url": "https://crypto-economy.com/elon-musk-says-bitcoin-has-time-to-address-future-quantum-threats/",
-      "source": "CryptoEconomy",
-      "published_at": "Mon, 07 Dec 2026 20:47:39 +0000"
     },
     {
       "title": "XRPL Begins Testing Quantum-Resistant Transactions on AlphaNet",
@@ -349,18 +349,6 @@
       "published_at": "Mon, 07 Dec 2026 19:02:09 +0000"
     },
     {
-      "title": "Elon Musk’s Tesla, SpaceX Scrap Merger Talks, Killing Plan to Unite $1.4B in Bitcoin",
-      "url": "https://news.bitcoin.com/finance/elon-musk-tesla-spacex-scrap-merger-talks-1-4b-bitcoin/",
-      "source": "Bitcoin.com",
-      "published_at": "Mon, 07 Dec 2026 19:00:00 +0000"
-    },
-    {
-      "title": "BlackRock, Coinbase and Strategy Back Bitcoin’s Quantum Security Efforts",
-      "url": "https://crypto-economy.com/blackrock-coinbase-and-strategy-back-bitcoins-quantum-security-efforts/",
-      "source": "CryptoEconomy",
-      "published_at": "Mon, 07 Dec 2026 18:58:06 +0000"
-    },
-    {
       "title": "Bitcoin’s biggest problem after the quantum crash may no longer be the sellers",
       "url": "https://cryptoslate.com/bitcoins-biggest-problem-after-the-quantum-crash-may-no-longer-be-the-sellers/",
       "source": "CryptoSlate",
@@ -395,12 +383,6 @@
       "url": "https://cointelegraph.com/news/cz-quantum-security-deadlines-warns-short-term-disruption?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "published_at": "Mon, 07 Dec 2026 18:29:37 +0000"
-    },
-    {
-      "title": "How CZ Handled Bitcoin's 37% Crash as Willy Woo and Kiyosaki Ran for the Exits",
-      "url": "https://beincrypto.com/cz-bitcoin-stablecoins-woo-kiyosaki-exit/",
-      "source": "BeinCrypto",
-      "published_at": "Mon, 07 Dec 2026 18:26:40 +0000"
     },
     {
       "title": "The race to break Bitcoin’s cryptography now has a real time leaderboard",
@@ -535,12 +517,6 @@
       "published_at": "Mon, 07 Dec 2026 16:24:43 +0000"
     },
     {
-      "title": "Vitalik Buterin says AI doesn’t need to break cryptography to put crypto at risk",
-      "url": "https://cryptoslate.com/vitalik-buterin-says-ai-doesnt-need-to-break-cryptography-to-put-crypto-at-risk/",
-      "source": "CryptoSlate",
-      "published_at": "Mon, 07 Dec 2026 16:20:57 +0000"
-    },
-    {
       "title": "What Abu Dhabi wants to know after Binance’s $6.34B hack",
       "url": "https://crypto.news/binance-abu-dhabi-wallet-review/",
       "source": "BTCManager",
@@ -581,12 +557,6 @@
       "url": "https://crypto.news/blackrock-bitcoin-quantum-signature-plan/",
       "source": "CryptoNews",
       "published_at": "Mon, 07 Dec 2026 15:44:30 +0000"
-    },
-    {
-      "title": "Galaxy Research Flags 3.7% Drop in Bitcoin Held at Public-Key Addresses",
-      "url": "https://crypto-economy.com/galaxy-research-flags-3-7-drop-in-bitcoin/",
-      "source": "CryptoEconomy",
-      "published_at": "Mon, 07 Dec 2026 15:37:36 +0000"
     },
     {
       "title": "BlackRock, Coinbase, Strategy and Fidelity Back Bitcoin Quantum Defense",
@@ -733,12 +703,6 @@
       "published_at": "Mon, 07 Dec 2026 13:13:37 +0000"
     },
     {
-      "title": "Bitcoin Faces Major Week With Fed Rate Decisions and Inflation Data",
-      "url": "https://crypto-economy.com/bitcoin-faces-major-week-with-fed-rate/",
-      "source": "CryptoEconomy",
-      "published_at": "Mon, 07 Dec 2026 13:08:51 +0000"
-    },
-    {
       "title": "Bitcoin’s AI security risks are harder to predict than quantum threats",
       "url": "https://cointelegraph.com/news/bitcoins-ai-security-risk-vs-quantum-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
@@ -749,12 +713,6 @@
       "url": "https://cryptopotato.com/shocking-bitcoin-predictions-as-btc-rebounds-15-from-its-cycle-bottom/",
       "source": "CryptoPotato",
       "published_at": "Mon, 07 Dec 2026 12:58:30 +0000"
-    },
-    {
-      "title": "Bitcoin and PEPE rebound sharply after the quantum-fear selloff.",
-      "url": "https://crypto-economy.com/bitcoin-and-pepe-rebound-sharply/",
-      "source": "CryptoEconomy",
-      "published_at": "Mon, 07 Dec 2026 12:56:45 +0000"
     },
     {
       "title": "Nasdaq, Morgan Stanley Back Blockchain Plan to Cut Settlement Costs by 90%",
@@ -1669,18 +1627,6 @@
       "published_at": "Fri, 04 Dec 2026 22:46:06 +0000"
     },
     {
-      "title": "Tether CEO Rejects Calls to Freeze Satoshi’s Bitcoin",
-      "url": "https://crypto-economy.com/tether-ceo-rejects-calls-to-freeze-satoshis-bitcoin/",
-      "source": "CryptoEconomy",
-      "published_at": "Fri, 04 Dec 2026 22:14:51 +0000"
-    },
-    {
-      "title": "Espresso Unveils Quantum-Safe Bitcoin Payments in Just 17 Seconds",
-      "url": "https://crypto-economy.com/espresso-unveils-quantum-safe-bitcoin-payments-in-just-17-seconds/",
-      "source": "CryptoEconomy",
-      "published_at": "Fri, 04 Dec 2026 22:10:12 +0000"
-    },
-    {
       "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
       "url": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
       "source": "Decrypt",
@@ -1703,12 +1649,6 @@
       "url": "https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf",
       "source": "Decrypt",
       "published_at": "Fri, 04 Dec 2026 20:06:06 +0000"
-    },
-    {
-      "title": "Bitcoin Falls to $49K, Losing 69% of Its Bull Run Gains",
-      "url": "https://crypto-economy.com/bitcoin-falls-to-49k-losing-69-of-its-bull-run-gains/",
-      "source": "CryptoEconomy",
-      "published_at": "Fri, 04 Dec 2026 19:31:54 +0000"
     },
     {
       "title": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?",
