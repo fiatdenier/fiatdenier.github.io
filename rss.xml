@@ -6,8 +6,24 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Tue, 08 Dec 2026 03:22:43 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 08 Dec 2026 04:00:00 GMT</lastBuildDate>
         
+        <item>
+            <title>Polymarket Trader Loses $1.18M Betting Bitcoin Would Stay Above $45K</title>
+            <link>https://news.bitcoin.com/price-predictions/polymarket-trader-loses-1-18m-betting-bitcoin-would-stay-above-45k/</link>
+            <description>Source: Bitcoin.com</description>
+            <pubDate>Tue, 08 Dec 2026 04:00:00 GMT</pubDate>
+            <guid isPermaLink="true">https://news.bitcoin.com/price-predictions/polymarket-trader-loses-1-18m-betting-bitcoin-would-stay-above-45k/</guid>
+        </item>
+    
+        <item>
+            <title>XRP futures exposure shrank by 50.5 million tokens before last week’s price collapse</title>
+            <link>https://cryptoslate.com/xrp-futures-exposure-shrank-by-50-5-million-tokens-before-last-weeks-price-collapse/</link>
+            <description>Source: CryptoSlate</description>
+            <pubDate>Tue, 08 Dec 2026 03:50:48 GMT</pubDate>
+            <guid isPermaLink="true">https://cryptoslate.com/xrp-futures-exposure-shrank-by-50-5-million-tokens-before-last-weeks-price-collapse/</guid>
+        </item>
+    
         <item>
             <title>Tempo forms post-quantum alliance with Stripe, Coinbase, Uniswap</title>
             <link>https://cointelegraph.com/news/tempo-forms-post-quantum-alliance-with-stripe-coinbase-uniswap?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</link>
@@ -390,22 +406,6 @@
             <description>Source: CryptoNews</description>
             <pubDate>Mon, 07 Dec 2026 20:02:19 GMT</pubDate>
             <guid isPermaLink="true">https://crypto.news/nestle-emperador-crypto-ransom-claim/</guid>
-        </item>
-    
-        <item>
-            <title>Solana’s $52 capitulation and post-quantum roadmap: What’s next for SOL’s price?</title>
-            <link>https://ambcrypto.com/solanas-52-capitulation-and-post-quantum-roadmap-whats-next-for-sols-price/</link>
-            <description>Source: Ambcrypto</description>
-            <pubDate>Mon, 07 Dec 2026 20:00:44 GMT</pubDate>
-            <guid isPermaLink="true">https://ambcrypto.com/solanas-52-capitulation-and-post-quantum-roadmap-whats-next-for-sols-price/</guid>
-        </item>
-    
-        <item>
-            <title>Why Bitcoin’s Price Is Crashing and What It Means for Crypto</title>
-            <link>https://news.bitcoin.com/learning-insights/why-bitcoins-price-is-crashing-and-what-it-means-for-crypto/</link>
-            <description>Source: Bitcoin.com</description>
-            <pubDate>Mon, 07 Dec 2026 20:00:00 GMT</pubDate>
-            <guid isPermaLink="true">https://news.bitcoin.com/learning-insights/why-bitcoins-price-is-crashing-and-what-it-means-for-crypto/</guid>
         </item>
     
     </channel>
