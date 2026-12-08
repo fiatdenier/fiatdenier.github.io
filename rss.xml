@@ -6,8 +6,24 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Tue, 08 Dec 2026 04:20:15 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 08 Dec 2026 04:40:25 GMT</lastBuildDate>
         
+        <item>
+            <title>Bitcoin and XRP Traders Down Over 30%. Can the Crypto Market Recover?</title>
+            <link>https://bitcoinist.com/crypto-market-recovery-bitcoin-xrp-trader-losses/</link>
+            <description>Source: Bitcoinist</description>
+            <pubDate>Tue, 08 Dec 2026 04:40:25 GMT</pubDate>
+            <guid isPermaLink="true">https://bitcoinist.com/crypto-market-recovery-bitcoin-xrp-trader-losses/</guid>
+        </item>
+    
+        <item>
+            <title>Bitcoin Price: Three Red Flags Behind Bitfinex’s $36,000 Bear Case</title>
+            <link>https://www.newsbtc.com/bitcoin-news/bitcoin-price-36000-bitfinex-warning/</link>
+            <description>Source: NewsBTC</description>
+            <pubDate>Tue, 08 Dec 2026 04:36:29 GMT</pubDate>
+            <guid isPermaLink="true">https://www.newsbtc.com/bitcoin-news/bitcoin-price-36000-bitfinex-warning/</guid>
+        </item>
+    
         <item>
             <title>Bitcoin Developers Propose Cryptography Overhaul, Won’t Address Satoshi Coins</title>
             <link>https://cryptopotato.com/bitcoin-developers-propose-cryptography-overhaul-wont-address-satoshi-coins/</link>
@@ -390,22 +406,6 @@
             <description>Source: Decrypt</description>
             <pubDate>Mon, 07 Dec 2026 20:33:41 GMT</pubDate>
             <guid isPermaLink="true">https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears</guid>
-        </item>
-    
-        <item>
-            <title>US congressman alleges government backdoors to encrypted web traffic as AI labs pause encryption research</title>
-            <link>https://cryptoslate.com/us-congressman-alleges-government-backdoors-to-encrypted-web-traffic-as-ai-labs-pause-encryption-research/</link>
-            <description>Source: CryptoSlate</description>
-            <pubDate>Mon, 07 Dec 2026 20:30:21 GMT</pubDate>
-            <guid isPermaLink="true">https://cryptoslate.com/us-congressman-alleges-government-backdoors-to-encrypted-web-traffic-as-ai-labs-pause-encryption-research/</guid>
-        </item>
-    
-        <item>
-            <title>Elon Musk: Bitcoin Has ‘Plenty of Time’ to Beat AI Code Threat</title>
-            <link>https://news.bitcoin.com/security/elon-musk-bitcoin-plenty-time-beat-ai-code-threat/</link>
-            <description>Source: Bitcoin.com</description>
-            <pubDate>Mon, 07 Dec 2026 20:30:00 GMT</pubDate>
-            <guid isPermaLink="true">https://news.bitcoin.com/security/elon-musk-bitcoin-plenty-time-beat-ai-code-threat/</guid>
         </item>
     
     </channel>
