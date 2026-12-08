@@ -6,8 +6,24 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Tue, 08 Dec 2026 01:15:59 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 08 Dec 2026 01:30:23 GMT</lastBuildDate>
         
+        <item>
+            <title>OpenAI’s proof against a major four-dimensional math conjecture passes independent verification</title>
+            <link>https://cryptoslate.com/openais-proof-against-a-major-four-dimensional-math-conjecture-passes-independent-verification/</link>
+            <description>Source: CryptoSlate</description>
+            <pubDate>Tue, 08 Dec 2026 01:30:23 GMT</pubDate>
+            <guid isPermaLink="true">https://cryptoslate.com/openais-proof-against-a-major-four-dimensional-math-conjecture-passes-independent-verification/</guid>
+        </item>
+    
+        <item>
+            <title>Ethereum Faces a Cryptographic Threat That Does Not Require Quantum Computers</title>
+            <link>https://news.bitcoin.com/blockchain/ethereum-faces-new-cryptographic-threat-that-does-not-require-quantum-computers/</link>
+            <description>Source: Bitcoin.com</description>
+            <pubDate>Tue, 08 Dec 2026 01:30:00 GMT</pubDate>
+            <guid isPermaLink="true">https://news.bitcoin.com/blockchain/ethereum-faces-new-cryptographic-threat-that-does-not-require-quantum-computers/</guid>
+        </item>
+    
         <item>
             <title>Is Bitcoin Really in Danger From Quantum Breakthrough? Coinbase Sets the Record Straight</title>
             <link>https://cryptopotato.com/is-bitcoin-in-danger-from-quantum-breakthrough-coinbase-sets-the-record-straight/</link>
@@ -390,22 +406,6 @@
             <description>Source: Bitcoin.com</description>
             <pubDate>Mon, 07 Dec 2026 19:30:00 GMT</pubDate>
             <guid isPermaLink="true">https://news.bitcoin.com/crypto-news/bitcoin-isnt-broken-strive-bitmine-buy-dip-ai-quantum-fears-batter-crypto/</guid>
-        </item>
-    
-        <item>
-            <title>Why Nvidia Stock Is Down 21% Since Trump Helped Bring Jensen Huang Back</title>
-            <link>https://beincrypto.com/nvidia-stock-down-trump-huang-back/</link>
-            <description>Source: BeinCrypto</description>
-            <pubDate>Mon, 07 Dec 2026 19:28:27 GMT</pubDate>
-            <guid isPermaLink="true">https://beincrypto.com/nvidia-stock-down-trump-huang-back/</guid>
-        </item>
-    
-        <item>
-            <title>How Paxos’s PATH bridge moves tokens between blockchains</title>
-            <link>https://crypto.news/paxos-path-cross-chain-bridge/</link>
-            <description>Source: BTCManager</description>
-            <pubDate>Mon, 07 Dec 2026 19:13:46 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/paxos-path-cross-chain-bridge/</guid>
         </item>
     
     </channel>

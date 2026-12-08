@@ -229,7 +229,7 @@
     "lastmod": "2026-12-06T23:49:31.000Z"
   },
   "2026-12-07": {
-    "count": 160,
+    "count": 158,
     "sources": 15,
     "topSources": [
       [
@@ -256,7 +256,7 @@
     "topics": [
       [
         "Quantum",
-        39
+        38
       ],
       [
         "Price action",
@@ -264,7 +264,7 @@
       ],
       [
         "Strategy / Saylor",
-        14
+        13
       ],
       [
         "Ethereum",
@@ -278,9 +278,17 @@
     "lastmod": "2026-12-07T23:45:55.000Z"
   },
   "2026-12-08": {
-    "count": 8,
+    "count": 10,
     "sources": 7,
     "topSources": [
+      [
+        "CryptoSlate",
+        2
+      ],
+      [
+        "Bitcoin.com",
+        2
+      ],
       [
         "BeinCrypto",
         2
@@ -292,30 +300,22 @@
       [
         "CryptoEconomy",
         1
-      ],
-      [
-        "Cointelegraph",
-        1
-      ],
-      [
-        "Bitcoin.com",
-        1
       ]
     ],
     "topics": [
       [
         "Ethereum",
-        2
+        3
+      ],
+      [
+        "Quantum",
+        3
       ],
       [
         "XRP",
         2
-      ],
-      [
-        "Quantum",
-        2
       ]
     ],
-    "lastmod": "2026-12-08T01:15:59.000Z"
+    "lastmod": "2026-12-08T01:30:23.000Z"
   }
 }
