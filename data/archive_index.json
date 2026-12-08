@@ -229,12 +229,12 @@
     "lastmod": "2026-12-06T23:49:31.000Z"
   },
   "2026-12-07": {
-    "count": 120,
-    "sources": 14,
+    "count": 104,
+    "sources": 11,
     "topSources": [
       [
         "BTCManager",
-        27
+        26
       ],
       [
         "CryptoPotato",
@@ -249,56 +249,7 @@
         14
       ],
       [
-        "Ambcrypto",
-        9
-      ]
-    ],
-    "topics": [
-      [
-        "Quantum",
-        30
-      ],
-      [
-        "Price action",
-        18
-      ],
-      [
-        "Strategy / Saylor",
-        11
-      ],
-      [
-        "Ethereum",
-        10
-      ],
-      [
-        "Coinbase",
-        9
-      ]
-    ],
-    "lastmod": "2026-12-07T23:45:55.000Z"
-  },
-  "2026-12-08": {
-    "count": 94,
-    "sources": 15,
-    "topSources": [
-      [
-        "BTCManager",
-        23
-      ],
-      [
-        "BeinCrypto",
-        12
-      ],
-      [
-        "Cointelegraph",
-        10
-      ],
-      [
-        "Bitcoin.com",
-        10
-      ],
-      [
-        "CryptoSlate",
+        "CCN",
         9
       ]
     ],
@@ -309,21 +260,70 @@
       ],
       [
         "Price action",
-        15
+        13
       ],
       [
         "Ethereum",
-        10
+        9
       ],
       [
-        "XRP",
+        "Coinbase",
         8
       ],
       [
-        "Solana",
+        "Strategy / Saylor",
+        7
+      ]
+    ],
+    "lastmod": "2026-12-07T23:45:55.000Z"
+  },
+  "2026-12-08": {
+    "count": 88,
+    "sources": 13,
+    "topSources": [
+      [
+        "BTCManager",
+        24
+      ],
+      [
+        "BeinCrypto",
+        12
+      ],
+      [
+        "CryptoSlate",
+        10
+      ],
+      [
+        "Bitcoin.com",
+        10
+      ],
+      [
+        "Cointelegraph",
+        10
+      ]
+    ],
+    "topics": [
+      [
+        "Quantum",
+        17
+      ],
+      [
+        "Price action",
+        12
+      ],
+      [
+        "Ethereum",
+        8
+      ],
+      [
+        "XRP",
+        7
+      ],
+      [
+        "Binance",
         5
       ]
     ],
-    "lastmod": "2026-12-08T11:21:32.000Z"
+    "lastmod": "2026-12-08T11:40:00.000Z"
   }
 }
