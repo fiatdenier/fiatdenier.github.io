@@ -229,12 +229,12 @@
     "lastmod": "2026-12-06T23:49:31.000Z"
   },
   "2026-12-07": {
-    "count": 113,
-    "sources": 14,
+    "count": 109,
+    "sources": 13,
     "topSources": [
       [
         "BTCManager",
-        34
+        31
       ],
       [
         "Cointelegraph",
@@ -256,7 +256,7 @@
     "topics": [
       [
         "Quantum",
-        29
+        28
       ],
       [
         "Price action",
@@ -278,12 +278,12 @@
     "lastmod": "2026-12-07T23:17:15.000Z"
   },
   "2026-12-08": {
-    "count": 68,
-    "sources": 12,
+    "count": 75,
+    "sources": 13,
     "topSources": [
       [
         "BTCManager",
-        16
+        19
       ],
       [
         "BeinCrypto",
@@ -291,21 +291,21 @@
       ],
       [
         "Bitcoin.com",
-        9
+        10
+      ],
+      [
+        "Cointelegraph",
+        8
       ],
       [
         "CryptoSlate",
         8
-      ],
-      [
-        "Cointelegraph",
-        7
       ]
     ],
     "topics": [
       [
         "Quantum",
-        14
+        16
       ],
       [
         "Price action",
@@ -321,9 +321,9 @@
       ],
       [
         "Solana",
-        4
+        5
       ]
     ],
-    "lastmod": "2026-12-08T09:30:00.000Z"
+    "lastmod": "2026-12-08T10:30:00.000Z"
   }
 }
