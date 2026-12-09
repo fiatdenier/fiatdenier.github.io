@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Wed, 09 Dec 2026 03:47:55 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 04:30:00 GMT</lastBuildDate>
         
+        <item>
+            <title>Satoshi Coins: OKX CEO Slams Dormant Bitcoin Redistribution Plan</title>
+            <link>https://news.bitcoin.com/featured/satoshi-coins-okx-ceo-slams-dormant-bitcoin-redistribution-plan/</link>
+            <description>Source: Bitcoin.com</description>
+            <pubDate>Wed, 09 Dec 2026 04:30:00 GMT</pubDate>
+            <guid isPermaLink="true">https://news.bitcoin.com/featured/satoshi-coins-okx-ceo-slams-dormant-bitcoin-redistribution-plan/</guid>
+        </item>
+    
         <item>
             <title>UBS Taps Galaxy to Move US Wealth Clients’ Crypto Into Spot ETP Shares</title>
             <link>https://cryptopotato.com/ubs-taps-galaxy-to-move-us-wealth-clients-crypto-into-spot-etp-shares/</link>
@@ -41,7 +49,15 @@
         </item>
     
         <item>
-            <title>Megaport confirms 5 Latitude.sh servers compromised amid reports of crypto thefts</title>
+            <title>Arthur Hayes Says AI Labs Stoked Bitcoin Panic to Win a Bailout</title>
+            <link>https://beincrypto.com/arthur-hayes-bitcoin-ai-fed-bailout/</link>
+            <description>Source: BeinCrypto</description>
+            <pubDate>Wed, 09 Dec 2026 03:30:00 GMT</pubDate>
+            <guid isPermaLink="true">https://beincrypto.com/arthur-hayes-bitcoin-ai-fed-bailout/</guid>
+        </item>
+    
+        <item>
+            <title>Megaport confirms 5 Latitude.sh servers breached amid crypto theft claims</title>
             <link>https://cointelegraph.com/news/megaport-confirms-5-latitudesh-servers-compromised-amid-crypto-theft-reports?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</link>
             <description>Source: Cointelegraph</description>
             <pubDate>Wed, 09 Dec 2026 03:20:41 GMT</pubDate>
@@ -233,7 +249,7 @@
         </item>
     
         <item>
-            <title>Nexo eyes two crypto exchange deals before year-end as funding tightens</title>
+            <title>Nexo eyes 2 crypto exchange deals before year-end as funding tightens</title>
             <link>https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</link>
             <description>Source: Cointelegraph</description>
             <pubDate>Tue, 08 Dec 2026 21:19:13 GMT</pubDate>
@@ -390,22 +406,6 @@
             <description>Source: Bitcoinist</description>
             <pubDate>Tue, 08 Dec 2026 19:47:05 GMT</pubDate>
             <guid isPermaLink="true">https://bitcoinist.com/bitcoin-etfs-214-million-inflows/</guid>
-        </item>
-    
-        <item>
-            <title>Google Launches Nano Banana 3, Taking on OpenAI and Photoshop With More Precise Image Editing</title>
-            <link>https://decrypt.co/384843/google-launches-nano-banana-3-openai-photoshop</link>
-            <description>Source: Decrypt</description>
-            <pubDate>Tue, 08 Dec 2026 19:46:03 GMT</pubDate>
-            <guid isPermaLink="true">https://decrypt.co/384843/google-launches-nano-banana-3-openai-photoshop</guid>
-        </item>
-    
-        <item>
-            <title>Mokaev says Revolut sold his Bitcoin after locking him out</title>
-            <link>https://crypto.news/mokaev-revolut-bitcoin-sale-restricted-account/</link>
-            <description>Source: BTCManager</description>
-            <pubDate>Tue, 08 Dec 2026 19:41:28 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/mokaev-revolut-bitcoin-sale-restricted-account/</guid>
         </item>
     
     </channel>
