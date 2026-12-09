@@ -6,8 +6,24 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Wed, 09 Dec 2026 11:30:00 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 11:40:35 GMT</lastBuildDate>
         
+        <item>
+            <title>GameStop exits $500 million Bitcoin bet with nearly $150 million in losses</title>
+            <link>https://cryptoslate.com/gamestop-exits-500-million-bitcoin-bet-with-nearly-150-million-in-losses/</link>
+            <description>Source: CryptoSlate</description>
+            <pubDate>Wed, 09 Dec 2026 11:40:35 GMT</pubDate>
+            <guid isPermaLink="true">https://cryptoslate.com/gamestop-exits-500-million-bitcoin-bet-with-nearly-150-million-in-losses/</guid>
+        </item>
+    
+        <item>
+            <title>XRP Is on the Verge of Making History for All the Wrong Reasons</title>
+            <link>https://cryptopotato.com/xrp-is-on-the-verge-of-making-history-for-all-the-wrong-reasons/</link>
+            <description>Source: CryptoPotato</description>
+            <pubDate>Wed, 09 Dec 2026 11:31:02 GMT</pubDate>
+            <guid isPermaLink="true">https://cryptopotato.com/xrp-is-on-the-verge-of-making-history-for-all-the-wrong-reasons/</guid>
+        </item>
+    
         <item>
             <title>Conflux targets 2029 for quantum-resistant blockchain migration amid AI security fears</title>
             <link>https://crypto.news/conflux-post-quantum-cryptography-migration-roadmap/</link>
@@ -390,22 +406,6 @@
             <description>Source: CryptoNews</description>
             <pubDate>Wed, 09 Dec 2026 08:31:33 GMT</pubDate>
             <guid isPermaLink="true">https://crypto.news/justin-sun-bai-baidu-ai-cloud-payments-partnership/</guid>
-        </item>
-    
-        <item>
-            <title>Anthropic Adds New Restrictions to Claude Amid Quantum Fears</title>
-            <link>https://cryptopotato.com/anthropic-adds-new-restrictions-to-claude-amid-quantum-fears/</link>
-            <description>Source: CryptoPotato</description>
-            <pubDate>Wed, 09 Dec 2026 08:25:29 GMT</pubDate>
-            <guid isPermaLink="true">https://cryptopotato.com/anthropic-adds-new-restrictions-to-claude-amid-quantum-fears/</guid>
-        </item>
-    
-        <item>
-            <title>Ethereum Foundation Makes Quantum Its No. 1 Priority: Are ETH Wallets at Risk?</title>
-            <link>https://www.newsbtc.com/news/ethereum/ethereum-foundation-quantum-ai-war-mode/</link>
-            <description>Source: NewsBTC</description>
-            <pubDate>Wed, 09 Dec 2026 08:24:21 GMT</pubDate>
-            <guid isPermaLink="true">https://www.newsbtc.com/news/ethereum/ethereum-foundation-quantum-ai-war-mode/</guid>
         </item>
     
     </channel>
