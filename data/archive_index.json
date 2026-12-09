@@ -278,8 +278,8 @@
     "lastmod": "2026-12-07T23:45:55.000Z"
   },
   "2026-12-08": {
-    "count": 176,
-    "sources": 16,
+    "count": 165,
+    "sources": 15,
     "topSources": [
       [
         "BTCManager",
@@ -295,7 +295,7 @@
       ],
       [
         "Ambcrypto",
-        15
+        14
       ],
       [
         "Decrypt",
@@ -305,7 +305,7 @@
     "topics": [
       [
         "Quantum",
-        35
+        30
       ],
       [
         "Price action",
@@ -313,11 +313,11 @@
       ],
       [
         "Ethereum",
-        12
+        11
       ],
       [
         "Federal Reserve",
-        10
+        9
       ],
       [
         "XRP",
@@ -327,7 +327,7 @@
     "lastmod": "2026-12-08T23:51:42.000Z"
   },
   "2026-12-09": {
-    "count": 11,
+    "count": 13,
     "sources": 5,
     "topSources": [
       [
@@ -339,28 +339,28 @@
         3
       ],
       [
-        "CryptoSlate",
+        "Cointelegraph",
         2
       ],
       [
-        "Cointelegraph",
-        1
+        "Ambcrypto",
+        2
       ],
       [
-        "Ambcrypto",
-        1
+        "CryptoSlate",
+        2
       ]
     ],
     "topics": [
       [
-        "Quantum",
-        2
+        "Stablecoins",
+        3
       ],
       [
-        "Stablecoins",
+        "Quantum",
         2
       ]
     ],
-    "lastmod": "2026-12-09T02:30:00.000Z"
+    "lastmod": "2026-12-09T03:20:41.000Z"
   }
 }
