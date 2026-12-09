@@ -18,6 +18,13 @@ import { fileURLToPath } from "url";
 // ---- CONFIG -------------------------------------------------------------
 const SITE_URL = "https://fiatdenier.com";
 const SITE_NAME = "Bitcoin Wire";
+const BRAND = "Fiatdenier";   // the brand/entity name Google should associate with fiatdenier.com
+const SAME_AS = [
+  "https://github.com/fiatdenier",
+  "https://primal.net/fiatdenier",
+  "https://podcasts.apple.com/us/podcast/fiatdenier-podcast/id1896881723",
+  "https://njump.me/npub1cq47m26ft2xh8c33jtapvxstsdzgy86gg35prv0gzravvk6cfaysa9sukg"
+];
 const OG_IMAGE = `${SITE_URL}/fiatdenier-preview.png`;
 const INDEXNOW_KEY = "ec4e9fb3a1d84b7c9d02e5f1a6b83c47"; // must match /<key>.txt in repo root
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -132,9 +139,16 @@ function buildHomeJsonLd(articles) {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "WebSite", "@id": `${SITE_URL}/#website`, url: `${SITE_URL}/`, name: SITE_NAME,
+        "@type": "WebSite", "@id": `${SITE_URL}/#website`, url: `${SITE_URL}/`, name: BRAND,
+        alternateName: ["fiatdenier.com", `${BRAND} ${SITE_NAME}`, SITE_NAME],
         description: "A live feed of the last 24 hours of Bitcoin news with a real-time BTC/USD price ticker.",
-        inLanguage: "en"
+        inLanguage: "en",
+        publisher: { "@id": `${SITE_URL}/#org` }
+      },
+      {
+        "@type": "Organization", "@id": `${SITE_URL}/#org`, name: BRAND, url: `${SITE_URL}/`,
+        logo: `${SITE_URL}/favicon/apple-touch-icon.png`,
+        sameAs: SAME_AS
       },
       {
         "@type": "CollectionPage", "@id": `${SITE_URL}/#feed`, url: `${SITE_URL}/`,
@@ -217,7 +231,7 @@ function shell({ title, desc, canonical, jsonld, body }) {
 <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png">
 <link rel="alternate" type="application/rss+xml" title="${SITE_NAME} RSS" href="/rss.xml">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="${SITE_NAME}">
+<meta property="og:site_name" content="${BRAND}">
 <meta property="og:url" content="${esc(canonical)}">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(desc)}">
@@ -251,7 +265,7 @@ ${body}
 
 function buildDayPage(key, list, stat, prevKey, nextKey) {
   const date = longDate(key);
-  const title = `Bitcoin News for ${mediumDate(key)} | ${SITE_NAME}`;
+  const title = `Bitcoin News for ${mediumDate(key)} | ${BRAND} ${SITE_NAME}`;
   const desc = `${stat.count} Bitcoin news headlines from ${stat.sources} publishers on ${mediumDate(key)}.` +
     (stat.topics.length ? ` Topics: ${topicText(stat.topics.slice(0, 3))}.` : "");
   const canonical = dayUrl(key);
@@ -308,7 +322,7 @@ ${nextKey ? `<a href="/archive/${nextKey}/" rel="next">${esc(shortDate(nextKey))
 }
 
 function buildArchiveIndex(keysDesc, manifest) {
-  const title = `Bitcoin News Archive - Day by Day | ${SITE_NAME}`;
+  const title = `Bitcoin News Archive - Day by Day | ${BRAND} ${SITE_NAME}`;
   const desc = `Browse the ${SITE_NAME} archive: Bitcoin news headlines from crypto publishers, one page per day.`;
   const canonical = `${SITE_URL}/archive/`;
   const jsonld = ldScript({
