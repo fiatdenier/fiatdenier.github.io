@@ -278,7 +278,7 @@
     "lastmod": "2026-12-07T23:45:55.000Z"
   },
   "2026-12-08": {
-    "count": 160,
+    "count": 159,
     "sources": 15,
     "topSources": [
       [
@@ -327,7 +327,7 @@
     "lastmod": "2026-12-08T23:45:13.000Z"
   },
   "2026-12-09": {
-    "count": 39,
+    "count": 41,
     "sources": 11,
     "topSources": [
       [
@@ -336,7 +336,11 @@
       ],
       [
         "BTCManager",
-        4
+        5
+      ],
+      [
+        "Bitcoin.com",
+        5
       ],
       [
         "Cointelegraph",
@@ -345,16 +349,12 @@
       [
         "CryptoSlate",
         4
-      ],
-      [
-        "Bitcoin.com",
-        4
       ]
     ],
     "topics": [
       [
         "Quantum",
-        9
+        10
       ],
       [
         "Stablecoins",
@@ -373,6 +373,6 @@
         3
       ]
     ],
-    "lastmod": "2026-12-09T06:20:15.000Z"
+    "lastmod": "2026-12-09T06:47:24.000Z"
   }
 }
