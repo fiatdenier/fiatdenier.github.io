@@ -6,14 +6,38 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Wed, 09 Dec 2026 04:30:00 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 04:53:58 GMT</lastBuildDate>
         
+        <item>
+            <title>GameStop Dumps $329 Million in Bitcoin, Selling Nearly 20% Below Cost</title>
+            <link>https://bitcoinist.com/gamestop-bitcoin-sale/</link>
+            <description>Source: Bitcoinist</description>
+            <pubDate>Wed, 09 Dec 2026 04:53:58 GMT</pubDate>
+            <guid isPermaLink="true">https://bitcoinist.com/gamestop-bitcoin-sale/</guid>
+        </item>
+    
+        <item>
+            <title>Circle’s USDC and EURC Get UK Green Light for Securities Trials</title>
+            <link>https://www.newsbtc.com/crypto-news/usdc-eurc-uk-securities-settlement/</link>
+            <description>Source: NewsBTC</description>
+            <pubDate>Wed, 09 Dec 2026 04:51:21 GMT</pubDate>
+            <guid isPermaLink="true">https://www.newsbtc.com/crypto-news/usdc-eurc-uk-securities-settlement/</guid>
+        </item>
+    
         <item>
             <title>Satoshi Coins: OKX CEO Slams Dormant Bitcoin Redistribution Plan</title>
             <link>https://news.bitcoin.com/featured/satoshi-coins-okx-ceo-slams-dormant-bitcoin-redistribution-plan/</link>
             <description>Source: Bitcoin.com</description>
             <pubDate>Wed, 09 Dec 2026 04:30:00 GMT</pubDate>
             <guid isPermaLink="true">https://news.bitcoin.com/featured/satoshi-coins-okx-ceo-slams-dormant-bitcoin-redistribution-plan/</guid>
+        </item>
+    
+        <item>
+            <title>Is This a Bitcoin Accumulation Phase? Whales Stock Up as Bitcoin Tests $48,000</title>
+            <link>https://beincrypto.com/bitcoin-accumulation-phase-whales-48000/</link>
+            <description>Source: BeinCrypto</description>
+            <pubDate>Wed, 09 Dec 2026 04:03:00 GMT</pubDate>
+            <guid isPermaLink="true">https://beincrypto.com/bitcoin-accumulation-phase-whales-48000/</guid>
         </item>
     
         <item>
@@ -382,30 +406,6 @@
             <description>Source: CryptoSlate</description>
             <pubDate>Tue, 08 Dec 2026 20:00:32 GMT</pubDate>
             <guid isPermaLink="true">https://cryptoslate.com/bitcoins-crash-cost-one-treasury-firm-5-3-million-and-the-next-market-test-is-hours-away/</guid>
-        </item>
-    
-        <item>
-            <title>Anthropic Bars Claude Users From Developing New Cryptographic Attacks</title>
-            <link>https://news.bitcoin.com/technology/anthropic-bars-claude-users-from-developing-new-cryptographic-attacks/</link>
-            <description>Source: Bitcoin.com</description>
-            <pubDate>Tue, 08 Dec 2026 19:51:38 GMT</pubDate>
-            <guid isPermaLink="true">https://news.bitcoin.com/technology/anthropic-bars-claude-users-from-developing-new-cryptographic-attacks/</guid>
-        </item>
-    
-        <item>
-            <title>Robinhood Bets on 10x Crypto Futures After Trading Volume Plunges 51%</title>
-            <link>https://www.newsbtc.com/crypto-news/robinhood-crypto-futures-24-7/</link>
-            <description>Source: NewsBTC</description>
-            <pubDate>Tue, 08 Dec 2026 19:47:11 GMT</pubDate>
-            <guid isPermaLink="true">https://www.newsbtc.com/crypto-news/robinhood-crypto-futures-24-7/</guid>
-        </item>
-    
-        <item>
-            <title>Bitcoin ETFs Are Back in the Green With a $340 Million Boost From Fidelity</title>
-            <link>https://bitcoinist.com/bitcoin-etfs-214-million-inflows/</link>
-            <description>Source: Bitcoinist</description>
-            <pubDate>Tue, 08 Dec 2026 19:47:05 GMT</pubDate>
-            <guid isPermaLink="true">https://bitcoinist.com/bitcoin-etfs-214-million-inflows/</guid>
         </item>
     
     </channel>

@@ -278,7 +278,7 @@
     "lastmod": "2026-12-07T23:45:55.000Z"
   },
   "2026-12-08": {
-    "count": 170,
+    "count": 168,
     "sources": 16,
     "topSources": [
       [
@@ -316,23 +316,23 @@
         11
       ],
       [
-        "XRP",
+        "Federal Reserve",
         8
       ],
       [
-        "Federal Reserve",
-        8
+        "XRP",
+        7
       ]
     ],
     "lastmod": "2026-12-08T23:51:42.000Z"
   },
   "2026-12-09": {
-    "count": 20,
+    "count": 23,
     "sources": 8,
     "topSources": [
       [
         "BeinCrypto",
-        6
+        7
       ],
       [
         "Bitcoin.com",
@@ -343,28 +343,32 @@
         3
       ],
       [
-        "Cointelegraph",
+        "Bitcoinist",
         2
       ],
       [
-        "Ambcrypto",
+        "NewsBTC",
         2
       ]
     ],
     "topics": [
       [
+        "Stablecoins",
+        4
+      ],
+      [
         "Quantum",
         3
       ],
       [
-        "Stablecoins",
-        3
+        "Whales",
+        2
       ],
       [
         "Trump",
         2
       ]
     ],
-    "lastmod": "2026-12-09T04:30:00.000Z"
+    "lastmod": "2026-12-09T04:53:58.000Z"
   }
 }
