@@ -327,8 +327,8 @@
     "lastmod": "2026-12-08T23:45:13.000Z"
   },
   "2026-12-09": {
-    "count": 100,
-    "sources": 11,
+    "count": 112,
+    "sources": 13,
     "topSources": [
       [
         "BTCManager",
@@ -347,37 +347,37 @@
         14
       ],
       [
-        "NewsBTC",
-        7
+        "Ambcrypto",
+        11
       ]
     ],
     "topics": [
       [
         "Quantum",
-        18
+        21
+      ],
+      [
+        "Federal Reserve",
+        12
       ],
       [
         "Ethereum",
         11
       ],
       [
-        "Federal Reserve",
-        11
+        "Price action",
+        10
       ],
       [
         "Regulation",
-        7
-      ],
-      [
-        "Price action",
         7
       ]
     ],
     "lastmod": "2026-12-09T23:50:41.000Z"
   },
   "2026-12-10": {
-    "count": 93,
-    "sources": 12,
+    "count": 104,
+    "sources": 14,
     "topSources": [
       [
         "BTCManager",
@@ -396,18 +396,18 @@
         10
       ],
       [
-        "CryptoSlate",
-        8
+        "CryptoPotato",
+        9
       ]
     ],
     "topics": [
       [
         "Price action",
-        12
+        15
       ],
       [
         "Quantum",
-        8
+        10
       ],
       [
         "Ethereum",
@@ -418,10 +418,10 @@
         7
       ],
       [
-        "Regulation",
+        "ETFs",
         5
       ]
     ],
-    "lastmod": "2026-12-10T13:22:40.000Z"
+    "lastmod": "2026-12-10T13:53:10.000Z"
   }
 }
