@@ -327,7 +327,7 @@
     "lastmod": "2026-12-08T23:45:13.000Z"
   },
   "2026-12-09": {
-    "count": 83,
+    "count": 81,
     "sources": 11,
     "topSources": [
       [
@@ -343,12 +343,12 @@
         14
       ],
       [
-        "BTCManager",
-        10
-      ],
-      [
         "Ambcrypto",
         9
+      ],
+      [
+        "BTCManager",
+        8
       ]
     ],
     "topics": [
@@ -376,12 +376,12 @@
     "lastmod": "2026-12-09T23:45:34.000Z"
   },
   "2026-12-10": {
-    "count": 144,
+    "count": 147,
     "sources": 14,
     "topSources": [
       [
         "BTCManager",
-        40
+        42
       ],
       [
         "Cointelegraph",
@@ -422,6 +422,6 @@
         7
       ]
     ],
-    "lastmod": "2026-12-10T18:25:54.000Z"
+    "lastmod": "2026-12-10T18:53:43.000Z"
   }
 }
