@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Wed, 09 Dec 2026 23:50:41 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 10 Dec 2026 00:00:35 GMT</lastBuildDate>
         
+        <item>
+            <title>How THIS mislabeled Satoshi Nakamoto wallet fueled a $21M polymarket frenzy</title>
+            <link>https://ambcrypto.com/how-this-mislabeled-satoshi-nakamoto-wallet-fueled-a-21m-polymarket-frenzy/</link>
+            <description>Source: Ambcrypto</description>
+            <pubDate>Thu, 10 Dec 2026 00:00:35 GMT</pubDate>
+            <guid isPermaLink="true">https://ambcrypto.com/how-this-mislabeled-satoshi-nakamoto-wallet-fueled-a-21m-polymarket-frenzy/</guid>
+        </item>
+    
         <item>
             <title>How 458 Cloudflare outage reports became part of a Bitcoin cryptography panic</title>
             <link>https://cryptoslate.com/how-458-cloudflare-outage-reports-became-part-of-a-bitcoin-cryptography-panic/</link>
@@ -396,14 +404,6 @@
             <title>How Sui wallets can go quantum-resistant without moving funds</title>
             <link>https://crypto.news/sui-quantum-resistant-wallet-keys/</link>
             <description>Source: BTCManager</description>
-            <pubDate>Wed, 09 Dec 2026 19:01:55 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/sui-quantum-resistant-wallet-keys/</guid>
-        </item>
-    
-        <item>
-            <title>How Sui wallets can go quantum-resistant without moving funds</title>
-            <link>https://crypto.news/sui-quantum-resistant-wallet-keys/</link>
-            <description>Source: CryptoNews</description>
             <pubDate>Wed, 09 Dec 2026 19:01:55 GMT</pubDate>
             <guid isPermaLink="true">https://crypto.news/sui-quantum-resistant-wallet-keys/</guid>
         </item>
