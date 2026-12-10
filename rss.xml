@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Thu, 10 Dec 2026 01:55:00 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 10 Dec 2026 02:00:22 GMT</lastBuildDate>
         
+        <item>
+            <title>Tether announces strategic investment in Ethena – Can ENA sustain its 24% rally?</title>
+            <link>https://ambcrypto.com/tether-announces-strategic-investment-in-ethena-can-ena-sustain-its-24-rally/</link>
+            <description>Source: Ambcrypto</description>
+            <pubDate>Thu, 10 Dec 2026 02:00:22 GMT</pubDate>
+            <guid isPermaLink="true">https://ambcrypto.com/tether-announces-strategic-investment-in-ethena-can-ena-sustain-its-24-rally/</guid>
+        </item>
+    
         <item>
             <title>Crypto and Options Fraud Kingpin Faces 20 Years in Prison Over $62 Million Scheme</title>
             <link>https://news.bitcoin.com/regulation-and-legal/crypto-and-binary-fraud-kingpin-faces-20-years-in-prison-over-62-million-scam/</link>
@@ -398,14 +406,6 @@
             <description>Source: CryptoNews</description>
             <pubDate>Wed, 09 Dec 2026 19:29:21 GMT</pubDate>
             <guid isPermaLink="true">https://crypto.news/bitcoin-50000-christmas-options-bitfinex/</guid>
-        </item>
-    
-        <item>
-            <title>Coinbase, Ripple and a16z Among 83 Crypto Firms Pledging Post-Quantum Roadmaps</title>
-            <link>https://decrypt.co/384906/coinbase-ripple-and-a16z-among-83-crypto-firms-pledging-post-quantum-roadmaps</link>
-            <description>Source: Decrypt</description>
-            <pubDate>Wed, 09 Dec 2026 19:28:03 GMT</pubDate>
-            <guid isPermaLink="true">https://decrypt.co/384906/coinbase-ripple-and-a16z-among-83-crypto-firms-pledging-post-quantum-roadmaps</guid>
         </item>
     
     </channel>
