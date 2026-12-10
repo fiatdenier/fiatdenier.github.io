@@ -327,7 +327,7 @@
     "lastmod": "2026-12-08T23:45:13.000Z"
   },
   "2026-12-09": {
-    "count": 166,
+    "count": 165,
     "sources": 15,
     "topSources": [
       [
@@ -358,7 +358,7 @@
       ],
       [
         "Federal Reserve",
-        17
+        16
       ],
       [
         "Price action",
@@ -376,12 +376,16 @@
     "lastmod": "2026-12-09T23:50:41.000Z"
   },
   "2026-12-10": {
-    "count": 15,
-    "sources": 6,
+    "count": 20,
+    "sources": 8,
     "topSources": [
       [
         "BeinCrypto",
-        4
+        5
+      ],
+      [
+        "Ambcrypto",
+        3
       ],
       [
         "Bitcoin.com",
@@ -392,20 +396,28 @@
         3
       ],
       [
-        "Cointelegraph",
-        2
-      ],
-      [
-        "Ambcrypto",
+        "CryptoPotato",
         2
       ]
     ],
     "topics": [
       [
         "Price action",
-        3
+        4
+      ],
+      [
+        "SEC",
+        2
+      ],
+      [
+        "Federal Reserve",
+        2
+      ],
+      [
+        "Trump",
+        2
       ]
     ],
-    "lastmod": "2026-12-10T03:05:00.000Z"
+    "lastmod": "2026-12-10T04:15:24.000Z"
   }
 }
