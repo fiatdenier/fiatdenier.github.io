@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Fri, 11 Dec 2026 03:10:15 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 03:51:23 GMT</lastBuildDate>
         
+        <item>
+            <title>Anthropic warns it may be unable to stop AI from deploying itself</title>
+            <link>https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</link>
+            <description>Source: Cointelegraph</description>
+            <pubDate>Fri, 11 Dec 2026 03:51:23 GMT</pubDate>
+            <guid isPermaLink="true">https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</guid>
+        </item>
+    
         <item>
             <title>Coinbase’s Bitcoin quantum security plan could trigger large on-chain transfers over the coming weeks</title>
             <link>https://cryptoslate.com/coinbases-bitcoin-quantum-security-plan-could-trigger-large-on-chain-transfers-over-the-coming-weeks/</link>
@@ -193,14 +201,6 @@
         </item>
     
         <item>
-            <title>A Free AI Tool Let Chinese Hackers Attack 290 Targets Worldwide, Says CrowdStrike</title>
-            <link>https://decrypt.co/384992/free-ai-tool-china-hackers-artex-crowdstrike</link>
-            <description>Source: Decrypt</description>
-            <pubDate>Thu, 10 Dec 2026 22:16:03 GMT</pubDate>
-            <guid isPermaLink="true">https://decrypt.co/384992/free-ai-tool-china-hackers-artex-crowdstrike</guid>
-        </item>
-    
-        <item>
             <title>Presidents, Princes, and CEO’s passports leaked online amid border control data vulnerability</title>
             <link>https://cryptoslate.com/passports-of-presidents-princes-and-ceos-leaked-online-amid-border-control-data-vulnerability/</link>
             <description>Source: CryptoSlate</description>
@@ -270,14 +270,6 @@
             <description>Source: CryptoSlate</description>
             <pubDate>Thu, 10 Dec 2026 21:10:20 GMT</pubDate>
             <guid isPermaLink="true">https://cryptoslate.com/ishowspeed-brings-real-steel-to-life-as-china-turns-robot-fights-into-engineering-tests/</guid>
-        </item>
-    
-        <item>
-            <title>Nvidia Shares Fall as Jensen Huang Faces Fresh Scrutiny Over AI Chip Smuggling to China</title>
-            <link>https://decrypt.co/384983/nvidia-shares-fall-jensen-huang-scrutiny-ai-chip-china</link>
-            <description>Source: Decrypt</description>
-            <pubDate>Thu, 10 Dec 2026 21:07:22 GMT</pubDate>
-            <guid isPermaLink="true">https://decrypt.co/384983/nvidia-shares-fall-jensen-huang-scrutiny-ai-chip-china</guid>
         </item>
     
         <item>
@@ -406,6 +398,14 @@
             <description>Source: CryptoNews</description>
             <pubDate>Thu, 10 Dec 2026 19:54:02 GMT</pubDate>
             <guid isPermaLink="true">https://crypto.news/blockaid-bridge-sentinel-cross-chain-security/</guid>
+        </item>
+    
+        <item>
+            <title>Nearly 1 in 10 Ethereum transactions waited long enough for a modeled quantum attack</title>
+            <link>https://cryptoslate.com/nearly-1-in-10-ethereum-transactions-waited-long-enough-for-a-modeled-quantum-attack/</link>
+            <description>Source: CryptoSlate</description>
+            <pubDate>Thu, 10 Dec 2026 19:50:25 GMT</pubDate>
+            <guid isPermaLink="true">https://cryptoslate.com/nearly-1-in-10-ethereum-transactions-waited-long-enough-for-a-modeled-quantum-attack/</guid>
         </item>
     
     </channel>
