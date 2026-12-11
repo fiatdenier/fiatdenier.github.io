@@ -6,14 +6,30 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Fri, 11 Dec 2026 00:11:47 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 00:40:06 GMT</lastBuildDate>
         
+        <item>
+            <title>AI revisits nine-year-old Oxford research and uncovers a new clue about cancer drug chemistry</title>
+            <link>https://cryptoslate.com/ai-revisits-nine-year-old-oxford-research-and-uncovers-a-new-clue-about-cancer-drug-chemistry/</link>
+            <description>Source: CryptoSlate</description>
+            <pubDate>Fri, 11 Dec 2026 00:40:06 GMT</pubDate>
+            <guid isPermaLink="true">https://cryptoslate.com/ai-revisits-nine-year-old-oxford-research-and-uncovers-a-new-clue-about-cancer-drug-chemistry/</guid>
+        </item>
+    
         <item>
             <title>Ledger users warned of potential Bitcoin Taproot security flaw</title>
             <link>https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</link>
             <description>Source: Cointelegraph</description>
             <pubDate>Fri, 11 Dec 2026 00:11:47 GMT</pubDate>
             <guid isPermaLink="true">https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</guid>
+        </item>
+    
+        <item>
+            <title>Dow Jones Suffers Worst Day in 5 Weeks as AI Funding Fears Meet Sticky Inflation</title>
+            <link>https://beincrypto.com/dow-jones-worst-day-ai-funding-fears/</link>
+            <description>Source: BeinCrypto</description>
+            <pubDate>Fri, 11 Dec 2026 00:01:00 GMT</pubDate>
+            <guid isPermaLink="true">https://beincrypto.com/dow-jones-worst-day-ai-funding-fears/</guid>
         </item>
     
         <item>
@@ -390,22 +406,6 @@
             <description>Source: Decrypt</description>
             <pubDate>Thu, 10 Dec 2026 18:36:04 GMT</pubDate>
             <guid isPermaLink="true">https://decrypt.co/384971/bitcoin-senator-final-crypto-bill-quantum-fork-threat</guid>
-        </item>
-    
-        <item>
-            <title>Spark eyes 204M SPK burn as it moves to replace points with token rewards</title>
-            <link>https://crypto.news/spark-spk-burn-liquid-staking-rewards/</link>
-            <description>Source: BTCManager</description>
-            <pubDate>Thu, 10 Dec 2026 18:30:35 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/spark-spk-burn-liquid-staking-rewards/</guid>
-        </item>
-    
-        <item>
-            <title>Spark eyes 204M SPK burn as it moves to replace points with token rewards</title>
-            <link>https://crypto.news/spark-spk-burn-liquid-staking-rewards/</link>
-            <description>Source: CryptoNews</description>
-            <pubDate>Thu, 10 Dec 2026 18:30:35 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/spark-spk-burn-liquid-staking-rewards/</guid>
         </item>
     
     </channel>
