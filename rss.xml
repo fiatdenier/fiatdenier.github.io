@@ -6,14 +6,46 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Fri, 11 Dec 2026 12:00:21 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 12:30:22 GMT</lastBuildDate>
         
+        <item>
+            <title>Bitcoin RSI hits lowest level since 2018 as CoinShares says quantum fears are overdone</title>
+            <link>https://crypto.news/bitcoin-rsi-lowest-since-2018-coinshares-quantum-fears/</link>
+            <description>Source: CryptoNews</description>
+            <pubDate>Fri, 11 Dec 2026 12:30:22 GMT</pubDate>
+            <guid isPermaLink="true">https://crypto.news/bitcoin-rsi-lowest-since-2018-coinshares-quantum-fears/</guid>
+        </item>
+    
+        <item>
+            <title>Upbit Warns of Quantum Wallet Scams After Moving Bitcoin to New Cold Wallets</title>
+            <link>https://blockonomi.com/upbit-warns-of-quantum-wallet-scams-after-moving-bitcoin-to-new-cold-wallets/</link>
+            <description>Source: Blockonomi</description>
+            <pubDate>Fri, 11 Dec 2026 12:06:10 GMT</pubDate>
+            <guid isPermaLink="true">https://blockonomi.com/upbit-warns-of-quantum-wallet-scams-after-moving-bitcoin-to-new-cold-wallets/</guid>
+        </item>
+    
+        <item>
+            <title>THORChain proposes illicit fund screening as co-founder warns of losses</title>
+            <link>https://crypto.news/thorchain-wallet-screening-proposal-illicit-crypto/</link>
+            <description>Source: BTCManager</description>
+            <pubDate>Fri, 11 Dec 2026 12:00:21 GMT</pubDate>
+            <guid isPermaLink="true">https://crypto.news/thorchain-wallet-screening-proposal-illicit-crypto/</guid>
+        </item>
+    
         <item>
             <title>THORChain proposes illicit fund screening as co-founder warns of losses</title>
             <link>https://crypto.news/thorchain-wallet-screening-proposal-illicit-crypto/</link>
             <description>Source: CryptoNews</description>
             <pubDate>Fri, 11 Dec 2026 12:00:21 GMT</pubDate>
             <guid isPermaLink="true">https://crypto.news/thorchain-wallet-screening-proposal-illicit-crypto/</guid>
+        </item>
+    
+        <item>
+            <title>What if every payment carried its own contract?</title>
+            <link>https://coingeek.com/what-if-every-payment-carried-its-own-contract/</link>
+            <description>Source: CoinGeek</description>
+            <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+            <guid isPermaLink="true">https://coingeek.com/what-if-every-payment-carried-its-own-contract/</guid>
         </item>
     
         <item>
@@ -374,38 +406,6 @@
             <description>Source: CryptoCoinNews</description>
             <pubDate>Fri, 11 Dec 2026 09:08:33 GMT</pubDate>
             <guid isPermaLink="true">https://cryptocoin.news/news/bitcoin/coinbase-aims-to-protect-all-stored-bitcoin-from-quantum-attacks-by-jan-19-218128/</guid>
-        </item>
-    
-        <item>
-            <title>Bitcoin’s Q4 losses top 44% – Can BTC avoid another red January?</title>
-            <link>https://ambcrypto.com/bitcoins-q4-losses-top-44-can-btc-avoid-another-red-january/</link>
-            <description>Source: Ambcrypto</description>
-            <pubDate>Fri, 11 Dec 2026 09:00:34 GMT</pubDate>
-            <guid isPermaLink="true">https://ambcrypto.com/bitcoins-q4-losses-top-44-can-btc-avoid-another-red-january/</guid>
-        </item>
-    
-        <item>
-            <title>How did XRP back a dollar loan tied to an unpaid business invoice?</title>
-            <link>https://crypto.news/how-did-xrp-back-a-dollar-loan-tied-to-an-unpaid-business-invoice/</link>
-            <description>Source: BTCManager</description>
-            <pubDate>Fri, 11 Dec 2026 08:59:14 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/how-did-xrp-back-a-dollar-loan-tied-to-an-unpaid-business-invoice/</guid>
-        </item>
-    
-        <item>
-            <title>How did XRP back a dollar loan tied to an unpaid business invoice?</title>
-            <link>https://crypto.news/how-did-xrp-back-a-dollar-loan-tied-to-an-unpaid-business-invoice/</link>
-            <description>Source: CryptoNews</description>
-            <pubDate>Fri, 11 Dec 2026 08:59:14 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/how-did-xrp-back-a-dollar-loan-tied-to-an-unpaid-business-invoice/</guid>
-        </item>
-    
-        <item>
-            <title>Japan’s Ripple partner SBI Holdings sits on $111M paper loss on XRP treasury firm Evernorth</title>
-            <link>https://crypto.news/sbi-holdings-111-million-paper-loss-evernorth-xrp/</link>
-            <description>Source: BTCManager</description>
-            <pubDate>Fri, 11 Dec 2026 08:44:38 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/sbi-holdings-111-million-paper-loss-evernorth-xrp/</guid>
         </item>
     
     </channel>
