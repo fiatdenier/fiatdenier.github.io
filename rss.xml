@@ -6,14 +6,30 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Fri, 11 Dec 2026 01:25:00 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 01:50:54 GMT</lastBuildDate>
         
+        <item>
+            <title>Chainflip could need $3.6 billion in swaps to raise enough fees to cover its $12.6 million hack</title>
+            <link>https://cryptoslate.com/chainflip-could-need-3-6-billion-in-swaps-to-raise-enough-fees-to-cover-its-12-6-million-hack/</link>
+            <description>Source: CryptoSlate</description>
+            <pubDate>Fri, 11 Dec 2026 01:50:54 GMT</pubDate>
+            <guid isPermaLink="true">https://cryptoslate.com/chainflip-could-need-3-6-billion-in-swaps-to-raise-enough-fees-to-cover-its-12-6-million-hack/</guid>
+        </item>
+    
         <item>
             <title>The Cryptographic Counteroffensive Is Underway at Bitgo and Coinbase</title>
             <link>https://news.bitcoin.com/technology/cryptographic-counteroffensive-underway-bitgo-coinbase/</link>
             <description>Source: Bitcoin.com</description>
             <pubDate>Fri, 11 Dec 2026 01:25:00 GMT</pubDate>
             <guid isPermaLink="true">https://news.bitcoin.com/technology/cryptographic-counteroffensive-underway-bitgo-coinbase/</guid>
+        </item>
+    
+        <item>
+            <title>Who Is Israel&apos;s New PM Gadi Eisenkot and What Does He Mean for US Markets and Oil</title>
+            <link>https://beincrypto.com/gadi-eisenkot-israel-pm-us-markets/</link>
+            <description>Source: BeinCrypto</description>
+            <pubDate>Fri, 11 Dec 2026 01:00:00 GMT</pubDate>
+            <guid isPermaLink="true">https://beincrypto.com/gadi-eisenkot-israel-pm-us-markets/</guid>
         </item>
     
         <item>
@@ -390,22 +406,6 @@
             <description>Source: CryptoNews</description>
             <pubDate>Thu, 10 Dec 2026 18:53:43 GMT</pubDate>
             <guid isPermaLink="true">https://crypto.news/fdic-finalizes-genius-act-stablecoin-rules/</guid>
-        </item>
-    
-        <item>
-            <title>America&apos;s Biggest Stablecoin Shift Is Official, But Banks Still Face One Unknown</title>
-            <link>https://beincrypto.com/fdic-stablecoin-rule-state-banks-insurance/</link>
-            <description>Source: BeinCrypto</description>
-            <pubDate>Thu, 10 Dec 2026 18:45:34 GMT</pubDate>
-            <guid isPermaLink="true">https://beincrypto.com/fdic-stablecoin-rule-state-banks-insurance/</guid>
-        </item>
-    
-        <item>
-            <title>Anthropic Estimates Breaking Elliptic-Curve Cryptography Could Cost Billions</title>
-            <link>https://news.bitcoin.com/featured/anthropic-estimates-breaking-elliptic-curve-cryptography-could-cost-billions/</link>
-            <description>Source: Bitcoin.com</description>
-            <pubDate>Thu, 10 Dec 2026 18:45:00 GMT</pubDate>
-            <guid isPermaLink="true">https://news.bitcoin.com/featured/anthropic-estimates-breaking-elliptic-curve-cryptography-could-cost-billions/</guid>
         </item>
     
     </channel>
