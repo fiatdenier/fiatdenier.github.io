@@ -6,8 +6,24 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Fri, 11 Dec 2026 03:51:23 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 04:30:00 GMT</lastBuildDate>
         
+        <item>
+            <title>Nexo Executive Advocates Hybrid Cryptography as Bitcoin, Ethereum Race to Address Quantum Risks</title>
+            <link>https://news.bitcoin.com/featured/nexo-executive-advocates-hybrid-cryptography-bitcoin-ethereum-race-address-quantum-risks/</link>
+            <description>Source: Bitcoin.com</description>
+            <pubDate>Fri, 11 Dec 2026 04:30:00 GMT</pubDate>
+            <guid isPermaLink="true">https://news.bitcoin.com/featured/nexo-executive-advocates-hybrid-cryptography-bitcoin-ethereum-race-address-quantum-risks/</guid>
+        </item>
+    
+        <item>
+            <title>Top Ripple Price Predictions as XRP Hovers Around $0.80</title>
+            <link>https://cryptopotato.com/top-ripple-price-predictions-as-xrp-hovers-around-0-80/</link>
+            <description>Source: CryptoPotato</description>
+            <pubDate>Fri, 11 Dec 2026 04:15:35 GMT</pubDate>
+            <guid isPermaLink="true">https://cryptopotato.com/top-ripple-price-predictions-as-xrp-hovers-around-0-80/</guid>
+        </item>
+    
         <item>
             <title>Anthropic warns it may be unable to stop AI from deploying itself</title>
             <link>https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</link>
@@ -390,22 +406,6 @@
             <description>Source: BTCManager</description>
             <pubDate>Thu, 10 Dec 2026 19:54:02 GMT</pubDate>
             <guid isPermaLink="true">https://crypto.news/blockaid-bridge-sentinel-cross-chain-security/</guid>
-        </item>
-    
-        <item>
-            <title>Blockaid targets $372M bridge security problem with Bridge Sentinel</title>
-            <link>https://crypto.news/blockaid-bridge-sentinel-cross-chain-security/</link>
-            <description>Source: CryptoNews</description>
-            <pubDate>Thu, 10 Dec 2026 19:54:02 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/blockaid-bridge-sentinel-cross-chain-security/</guid>
-        </item>
-    
-        <item>
-            <title>Nearly 1 in 10 Ethereum transactions waited long enough for a modeled quantum attack</title>
-            <link>https://cryptoslate.com/nearly-1-in-10-ethereum-transactions-waited-long-enough-for-a-modeled-quantum-attack/</link>
-            <description>Source: CryptoSlate</description>
-            <pubDate>Thu, 10 Dec 2026 19:50:25 GMT</pubDate>
-            <guid isPermaLink="true">https://cryptoslate.com/nearly-1-in-10-ethereum-transactions-waited-long-enough-for-a-modeled-quantum-attack/</guid>
         </item>
     
     </channel>
