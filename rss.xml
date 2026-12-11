@@ -6,8 +6,24 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Thu, 10 Dec 2026 23:20:48 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 10 Dec 2026 23:55:00 GMT</lastBuildDate>
         
+        <item>
+            <title>After $1B Awakening, Bitcoin’s Forgotten Treasures Move Another $72M</title>
+            <link>https://news.bitcoin.com/featured/after-1b-awakening-bitcoins-forgotten-treasures-move-another-72m/</link>
+            <description>Source: Bitcoin.com</description>
+            <pubDate>Thu, 10 Dec 2026 23:55:00 GMT</pubDate>
+            <guid isPermaLink="true">https://news.bitcoin.com/featured/after-1b-awakening-bitcoins-forgotten-treasures-move-another-72m/</guid>
+        </item>
+    
+        <item>
+            <title>Digital Euro Nears Reality After Landmark EU Deal</title>
+            <link>https://cryptopotato.com/digital-euro-nears-reality-after-landmark-eu-deal/</link>
+            <description>Source: CryptoPotato</description>
+            <pubDate>Thu, 10 Dec 2026 23:45:30 GMT</pubDate>
+            <guid isPermaLink="true">https://cryptopotato.com/digital-euro-nears-reality-after-landmark-eu-deal/</guid>
+        </item>
+    
         <item>
             <title>XRP Ledger adds 47 tokenized stocks and funds that investors can trade without buying XRP</title>
             <link>https://cryptoslate.com/xrp-ledger-adds-47-tokenized-stocks-and-funds-that-investors-can-trade-without-buying-xrp/</link>
@@ -390,22 +406,6 @@
             <description>Source: NewsBTC</description>
             <pubDate>Thu, 10 Dec 2026 18:25:54 GMT</pubDate>
             <guid isPermaLink="true">https://www.newsbtc.com/bitcoin-news/crypto-market-quantum-upgrades/</guid>
-        </item>
-    
-        <item>
-            <title>Bitcoin Supply in Loss Hits 11 Year High, With 12 Million BTC Underwater</title>
-            <link>https://bitcoinist.com/bitcoin-supply-in-loss-61-percent/</link>
-            <description>Source: Bitcoinist</description>
-            <pubDate>Thu, 10 Dec 2026 18:20:27 GMT</pubDate>
-            <guid isPermaLink="true">https://bitcoinist.com/bitcoin-supply-in-loss-61-percent/</guid>
-        </item>
-    
-        <item>
-            <title>Enigmoss review: A flexible crypto payment processing solution for businesses</title>
-            <link>https://crypto.news/enigmoss-review-crypto-payment-processing-for-businesses/</link>
-            <description>Source: BTCManager</description>
-            <pubDate>Thu, 10 Dec 2026 18:18:31 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/enigmoss-review-crypto-payment-processing-for-businesses/</guid>
         </item>
     
     </channel>
