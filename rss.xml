@@ -6,8 +6,24 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Fri, 11 Dec 2026 00:40:06 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 01:25:00 GMT</lastBuildDate>
         
+        <item>
+            <title>The Cryptographic Counteroffensive Is Underway at Bitgo and Coinbase</title>
+            <link>https://news.bitcoin.com/technology/cryptographic-counteroffensive-underway-bitgo-coinbase/</link>
+            <description>Source: Bitcoin.com</description>
+            <pubDate>Fri, 11 Dec 2026 01:25:00 GMT</pubDate>
+            <guid isPermaLink="true">https://news.bitcoin.com/technology/cryptographic-counteroffensive-underway-bitgo-coinbase/</guid>
+        </item>
+    
+        <item>
+            <title>Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading</title>
+            <link>https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</link>
+            <description>Source: Cointelegraph</description>
+            <pubDate>Fri, 11 Dec 2026 00:55:47 GMT</pubDate>
+            <guid isPermaLink="true">https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</guid>
+        </item>
+    
         <item>
             <title>AI revisits nine-year-old Oxford research and uncovers a new clue about cancer drug chemistry</title>
             <link>https://cryptoslate.com/ai-revisits-nine-year-old-oxford-research-and-uncovers-a-new-clue-about-cancer-drug-chemistry/</link>
@@ -390,22 +406,6 @@
             <description>Source: Bitcoin.com</description>
             <pubDate>Thu, 10 Dec 2026 18:45:00 GMT</pubDate>
             <guid isPermaLink="true">https://news.bitcoin.com/featured/anthropic-estimates-breaking-elliptic-curve-cryptography-could-cost-billions/</guid>
-        </item>
-    
-        <item>
-            <title>US consumer prices fell in November as gasoline dropped 8.6%</title>
-            <link>https://cryptoslate.com/us-inflation-matches-forecasts-as-cheaper-gasoline-pulls-monthly-prices-lower/</link>
-            <description>Source: CryptoSlate</description>
-            <pubDate>Thu, 10 Dec 2026 18:40:26 GMT</pubDate>
-            <guid isPermaLink="true">https://cryptoslate.com/us-inflation-matches-forecasts-as-cheaper-gasoline-pulls-monthly-prices-lower/</guid>
-        </item>
-    
-        <item>
-            <title>The Bitcoin Senator&apos;s Final Crypto Bill Takes On the Quantum Fork Threat</title>
-            <link>https://decrypt.co/384971/bitcoin-senator-final-crypto-bill-quantum-fork-threat</link>
-            <description>Source: Decrypt</description>
-            <pubDate>Thu, 10 Dec 2026 18:36:04 GMT</pubDate>
-            <guid isPermaLink="true">https://decrypt.co/384971/bitcoin-senator-final-crypto-bill-quantum-fork-threat</guid>
         </item>
     
     </channel>
