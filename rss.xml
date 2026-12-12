@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Sat, 12 Dec 2026 04:15:25 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 12 Dec 2026 04:30:00 GMT</lastBuildDate>
         
+        <item>
+            <title>Robinhood Crypto Trading Volume Nearly Halves as Prediction Markets Surge 117%</title>
+            <link>https://news.bitcoin.com/crypto-news/robinhood-crypto-trading-volume-nearly-halves-prediction-markets-surge-117/</link>
+            <description>Source: Bitcoin.com</description>
+            <pubDate>Sat, 12 Dec 2026 04:30:00 GMT</pubDate>
+            <guid isPermaLink="true">https://news.bitcoin.com/crypto-news/robinhood-crypto-trading-volume-nearly-halves-prediction-markets-surge-117/</guid>
+        </item>
+    
         <item>
             <title>Ledger Users Warned: Older Firmware May Expose Bitcoin Taproot Private Keys</title>
             <link>https://cryptopotato.com/ledger-users-warned-older-firmware-may-expose-bitcoin-taproot-private-keys/</link>
@@ -398,14 +406,6 @@
             <description>Source: CryptoEconomy</description>
             <pubDate>Fri, 11 Dec 2026 17:58:35 GMT</pubDate>
             <guid isPermaLink="true">https://crypto-economy.com/bitcoin-etf-inflows-reverse-with-40-8m/</guid>
-        </item>
-    
-        <item>
-            <title>Bitcoin Price Drops Below $46K as Analysts Warn of Another Move Lower</title>
-            <link>https://news.bitcoin.com/market-updates/bitcoin-price-drops-below-46k-analysts-warn-another-move-lower/</link>
-            <description>Source: Bitcoin.com</description>
-            <pubDate>Fri, 11 Dec 2026 17:57:27 GMT</pubDate>
-            <guid isPermaLink="true">https://news.bitcoin.com/market-updates/bitcoin-price-drops-below-46k-analysts-warn-another-move-lower/</guid>
         </item>
     
     </channel>
