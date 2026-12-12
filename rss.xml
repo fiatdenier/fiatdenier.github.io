@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Sat, 12 Dec 2026 20:30:00 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 12 Dec 2026 21:10:11 GMT</lastBuildDate>
         
+        <item>
+            <title>A Ledger user says they lost 150 Bitcoin Ordinals from a single wallet</title>
+            <link>https://cryptoslate.com/a-ledger-user-says-they-lost-150-bitcoin-ordinals-from-a-single-wallet/</link>
+            <description>Source: CryptoSlate</description>
+            <pubDate>Sat, 12 Dec 2026 21:10:11 GMT</pubDate>
+            <guid isPermaLink="true">https://cryptoslate.com/a-ledger-user-says-they-lost-150-bitcoin-ordinals-from-a-single-wallet/</guid>
+        </item>
+    
         <item>
             <title>Bitcoin’s Mining Difficulty Drops 7.18% as Miners Fight for Survival</title>
             <link>https://news.bitcoin.com/mining/bitcoins-mining-difficulty-drops-7-18-as-miners-fight-for-survival/</link>
@@ -70,14 +78,6 @@
             <description>Source: Bitcoin.com</description>
             <pubDate>Sat, 12 Dec 2026 18:00:00 GMT</pubDate>
             <guid isPermaLink="true">https://news.bitcoin.com/featured/chainalysis-30b-bitcoin-quantum-vulnerable-addresses-galaxy-604k-btc/</guid>
-        </item>
-    
-        <item>
-            <title>AMBCrypto November 2026 Report: What the crypto selloff revealed about investor demand</title>
-            <link>https://ambcrypto.com/ambcrypto-november-2026-report-what-the-crypto-selloff-revealed-about-investor-demand/</link>
-            <description>Source: Ambcrypto</description>
-            <pubDate>Sat, 12 Dec 2026 17:44:51 GMT</pubDate>
-            <guid isPermaLink="true">https://ambcrypto.com/ambcrypto-november-2026-report-what-the-crypto-selloff-revealed-about-investor-demand/</guid>
         </item>
     
         <item>
@@ -249,14 +249,6 @@
         </item>
     
         <item>
-            <title>Bitcoin Price Pulls Back From $51,100 as Daily Death Cross Holds</title>
-            <link>https://blockonomi.com/bitcoin-price-pulls-back-from-51100-as-daily-death-cross-holds/</link>
-            <description>Source: Blockonomi</description>
-            <pubDate>Sat, 12 Dec 2026 12:35:41 GMT</pubDate>
-            <guid isPermaLink="true">https://blockonomi.com/bitcoin-price-pulls-back-from-51100-as-daily-death-cross-holds/</guid>
-        </item>
-    
-        <item>
             <title>Arthur Hayes Buys More HYPE, UNI, and ENA, Betting the Fed Is Printing Again</title>
             <link>https://cryptopotato.com/arthur-hayes-buys-more-hype-uni-and-ena-betting-the-fed-is-printing-again/</link>
             <description>Source: CryptoPotato</description>
@@ -404,6 +396,14 @@
             <title>Vitalik Buterin warns US encryption push could make data less safe</title>
             <link>https://crypto.news/vitalik-buterin-us-stop-csam-act-encryption/</link>
             <description>Source: BTCManager</description>
+            <pubDate>Sat, 12 Dec 2026 09:11:45 GMT</pubDate>
+            <guid isPermaLink="true">https://crypto.news/vitalik-buterin-us-stop-csam-act-encryption/</guid>
+        </item>
+    
+        <item>
+            <title>Vitalik Buterin warns US encryption push could make data less safe</title>
+            <link>https://crypto.news/vitalik-buterin-us-stop-csam-act-encryption/</link>
+            <description>Source: CryptoNews</description>
             <pubDate>Sat, 12 Dec 2026 09:11:45 GMT</pubDate>
             <guid isPermaLink="true">https://crypto.news/vitalik-buterin-us-stop-csam-act-encryption/</guid>
         </item>
