@@ -6,8 +6,24 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Sat, 12 Dec 2026 16:00:32 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 12 Dec 2026 17:06:25 GMT</lastBuildDate>
         
+        <item>
+            <title>Why Is CZ Praising an AI Agent That Moved $37.6 Million in Kaspa (KAS)?</title>
+            <link>https://beincrypto.com/cz-ai-agent-kaspa-ledger-flaw/</link>
+            <description>Source: BeinCrypto</description>
+            <pubDate>Sat, 12 Dec 2026 17:06:25 GMT</pubDate>
+            <guid isPermaLink="true">https://beincrypto.com/cz-ai-agent-kaspa-ledger-flaw/</guid>
+        </item>
+    
+        <item>
+            <title>Solana’s Hylo Protocol Hit by $5.19M Flash-Loan Exploit</title>
+            <link>https://news.bitcoin.com/security/solanas-hylo-protocol-hit-by-5-19m-flash-loan-exploit/</link>
+            <description>Source: Bitcoin.com</description>
+            <pubDate>Sat, 12 Dec 2026 17:00:00 GMT</pubDate>
+            <guid isPermaLink="true">https://news.bitcoin.com/security/solanas-hylo-protocol-hit-by-5-19m-flash-loan-exploit/</guid>
+        </item>
+    
         <item>
             <title>Why one day lasts 72 hours for the new 3x Bitcoin ETF</title>
             <link>https://cryptoslate.com/why-one-day-lasts-72-hours-for-the-new-3x-bitcoin-etf/</link>
@@ -390,22 +406,6 @@
             <description>Source: BeinCrypto</description>
             <pubDate>Sat, 12 Dec 2026 08:16:15 GMT</pubDate>
             <guid isPermaLink="true">https://beincrypto.com/armstrong-ai-crypto-coinbase-bots-dollars/</guid>
-        </item>
-    
-        <item>
-            <title>Gates Says AI Can Break Bitcoin’s Cryptography as Musk Feud Boils Over</title>
-            <link>https://news.bitcoin.com/technology/bill-gates-bitcoin/</link>
-            <description>Source: Bitcoin.com</description>
-            <pubDate>Sat, 12 Dec 2026 08:00:00 GMT</pubDate>
-            <guid isPermaLink="true">https://news.bitcoin.com/technology/bill-gates-bitcoin/</guid>
-        </item>
-    
-        <item>
-            <title>Bill Gates Warns AI Could Break Bitcoin’s Cryptographic Security</title>
-            <link>https://blockonomi.com/bill-gates-warns-ai-could-break-bitcoins-cryptographic-security/</link>
-            <description>Source: Blockonomi</description>
-            <pubDate>Sat, 12 Dec 2026 07:45:53 GMT</pubDate>
-            <guid isPermaLink="true">https://blockonomi.com/bill-gates-warns-ai-could-break-bitcoins-cryptographic-security/</guid>
         </item>
     
     </channel>
