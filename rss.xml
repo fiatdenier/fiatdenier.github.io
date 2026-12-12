@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Sat, 12 Dec 2026 05:00:05 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 12 Dec 2026 05:30:00 GMT</lastBuildDate>
         
+        <item>
+            <title>Bitcoin Reclaims $47K: Scaramucci Sees $30Ks, TD Cowen Cuts Target 34%</title>
+            <link>https://news.bitcoin.com/market-updates/bitcoin-price-47k-scaramucci-low-30000s-td-cowen-104k/</link>
+            <description>Source: Bitcoin.com</description>
+            <pubDate>Sat, 12 Dec 2026 05:30:00 GMT</pubDate>
+            <guid isPermaLink="true">https://news.bitcoin.com/market-updates/bitcoin-price-47k-scaramucci-low-30000s-td-cowen-104k/</guid>
+        </item>
+    
         <item>
             <title>Ethereum drops FOCIL from Hegotá upgrade as validator exits hit 1.4M ETH</title>
             <link>https://ambcrypto.com/ethereum-drops-focil-from-hegota-upgrade-as-validator-exits-hit-1-4m-eth/</link>
@@ -398,14 +406,6 @@
             <description>Source: CryptoPotato</description>
             <pubDate>Fri, 11 Dec 2026 18:15:06 GMT</pubDate>
             <guid isPermaLink="true">https://cryptopotato.com/washington-tribunal-sides-with-coinbase-in-crypto-staking-dispute/</guid>
-        </item>
-    
-        <item>
-            <title>Chainalysis Reports $30B Shift in Bitcoin After Quantum Warning</title>
-            <link>https://crypto-economy.com/chainalysis-reports-30b-shift-in-bitcoin-after-quantum-warning/</link>
-            <description>Source: CryptoEconomy</description>
-            <pubDate>Fri, 11 Dec 2026 18:11:49 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto-economy.com/chainalysis-reports-30b-shift-in-bitcoin-after-quantum-warning/</guid>
         </item>
     
     </channel>
