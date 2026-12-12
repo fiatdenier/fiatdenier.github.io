@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Sat, 12 Dec 2026 20:10:50 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 12 Dec 2026 20:30:00 GMT</lastBuildDate>
         
+        <item>
+            <title>Bitcoin’s Mining Difficulty Drops 7.18% as Miners Fight for Survival</title>
+            <link>https://news.bitcoin.com/mining/bitcoins-mining-difficulty-drops-7-18-as-miners-fight-for-survival/</link>
+            <description>Source: Bitcoin.com</description>
+            <pubDate>Sat, 12 Dec 2026 20:30:00 GMT</pubDate>
+            <guid isPermaLink="true">https://news.bitcoin.com/mining/bitcoins-mining-difficulty-drops-7-18-as-miners-fight-for-survival/</guid>
+        </item>
+    
         <item>
             <title>Hyperliquid’s entry into crypto ETFs reveals who decides which tokens investors own</title>
             <link>https://cryptoslate.com/hype-hashdex-franklin-crypto-etf/</link>
@@ -396,14 +404,6 @@
             <title>Vitalik Buterin warns US encryption push could make data less safe</title>
             <link>https://crypto.news/vitalik-buterin-us-stop-csam-act-encryption/</link>
             <description>Source: BTCManager</description>
-            <pubDate>Sat, 12 Dec 2026 09:11:45 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/vitalik-buterin-us-stop-csam-act-encryption/</guid>
-        </item>
-    
-        <item>
-            <title>Vitalik Buterin warns US encryption push could make data less safe</title>
-            <link>https://crypto.news/vitalik-buterin-us-stop-csam-act-encryption/</link>
-            <description>Source: CryptoNews</description>
             <pubDate>Sat, 12 Dec 2026 09:11:45 GMT</pubDate>
             <guid isPermaLink="true">https://crypto.news/vitalik-buterin-us-stop-csam-act-encryption/</guid>
         </item>
