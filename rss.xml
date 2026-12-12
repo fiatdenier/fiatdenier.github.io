@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Sat, 12 Dec 2026 02:00:20 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 12 Dec 2026 02:30:00 GMT</lastBuildDate>
         
+        <item>
+            <title>Zcash Activates NU8 on Testnet With Post-Quantum Signature Scheme</title>
+            <link>https://news.bitcoin.com/technology/zcash-activates-nu8-on-testnet-with-post-quantum-signature-scheme/</link>
+            <description>Source: Bitcoin.com</description>
+            <pubDate>Sat, 12 Dec 2026 02:30:00 GMT</pubDate>
+            <guid isPermaLink="true">https://news.bitcoin.com/technology/zcash-activates-nu8-on-testnet-with-post-quantum-signature-scheme/</guid>
+        </item>
+    
         <item>
             <title>Grayscale predicts that tokenized assets could surge 100x in 2027 – Report</title>
             <link>https://ambcrypto.com/grayscale-predicts-that-tokenized-assets-could-surge-100x-in-2027-report/</link>
@@ -398,14 +406,6 @@
             <description>Source: CryptoNews</description>
             <pubDate>Fri, 11 Dec 2026 17:56:10 GMT</pubDate>
             <guid isPermaLink="true">https://crypto.news/lighter-bn254-ethereum-proof-system-upgrade/</guid>
-        </item>
-    
-        <item>
-            <title>Bitcoin eyes $45K as oil tumbles, tech stocks rebound</title>
-            <link>https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</link>
-            <description>Source: Cointelegraph</description>
-            <pubDate>Fri, 11 Dec 2026 17:43:44 GMT</pubDate>
-            <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</guid>
         </item>
     
     </channel>

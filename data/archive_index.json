@@ -425,7 +425,7 @@
     "lastmod": "2026-12-10T23:45:30.000Z"
   },
   "2026-12-11": {
-    "count": 154,
+    "count": 153,
     "sources": 16,
     "topSources": [
       [
@@ -472,5 +472,25 @@
       ]
     ],
     "lastmod": "2026-12-11T23:50:04.000Z"
+  },
+  "2026-12-12": {
+    "count": 5,
+    "sources": 3,
+    "topSources": [
+      [
+        "Bitcoin.com",
+        2
+      ],
+      [
+        "CryptoSlate",
+        2
+      ],
+      [
+        "Ambcrypto",
+        1
+      ]
+    ],
+    "topics": [],
+    "lastmod": "2026-12-12T02:30:00.000Z"
   }
 }
