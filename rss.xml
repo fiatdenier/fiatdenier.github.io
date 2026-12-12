@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Sat, 12 Dec 2026 04:30:00 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 12 Dec 2026 05:00:05 GMT</lastBuildDate>
         
+        <item>
+            <title>Ethereum drops FOCIL from Hegotá upgrade as validator exits hit 1.4M ETH</title>
+            <link>https://ambcrypto.com/ethereum-drops-focil-from-hegota-upgrade-as-validator-exits-hit-1-4m-eth/</link>
+            <description>Source: Ambcrypto</description>
+            <pubDate>Sat, 12 Dec 2026 05:00:05 GMT</pubDate>
+            <guid isPermaLink="true">https://ambcrypto.com/ethereum-drops-focil-from-hegota-upgrade-as-validator-exits-hit-1-4m-eth/</guid>
+        </item>
+    
         <item>
             <title>Robinhood Crypto Trading Volume Nearly Halves as Prediction Markets Surge 117%</title>
             <link>https://news.bitcoin.com/crypto-news/robinhood-crypto-trading-volume-nearly-halves-prediction-markets-surge-117/</link>
@@ -398,14 +406,6 @@
             <description>Source: CryptoEconomy</description>
             <pubDate>Fri, 11 Dec 2026 18:11:49 GMT</pubDate>
             <guid isPermaLink="true">https://crypto-economy.com/chainalysis-reports-30b-shift-in-bitcoin-after-quantum-warning/</guid>
-        </item>
-    
-        <item>
-            <title>Bitcoin ETF Inflows Reverse With $40.8M Outflow During BTC Sell-Off</title>
-            <link>https://crypto-economy.com/bitcoin-etf-inflows-reverse-with-40-8m/</link>
-            <description>Source: CryptoEconomy</description>
-            <pubDate>Fri, 11 Dec 2026 17:58:35 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto-economy.com/bitcoin-etf-inflows-reverse-with-40-8m/</guid>
         </item>
     
     </channel>
