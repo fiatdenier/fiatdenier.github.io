@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Sat, 12 Dec 2026 18:50:35 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 12 Dec 2026 19:30:00 GMT</lastBuildDate>
         
+        <item>
+            <title>Muneeb Ali Warns Scientists Won’t Share Crypto Flaws With BTC</title>
+            <link>https://news.bitcoin.com/crypto-news/muneeb-ali-warns-scientists-wont-share-crypto-flaws-with-btc/</link>
+            <description>Source: Bitcoin.com</description>
+            <pubDate>Sat, 12 Dec 2026 19:30:00 GMT</pubDate>
+            <guid isPermaLink="true">https://news.bitcoin.com/crypto-news/muneeb-ali-warns-scientists-wont-share-crypto-flaws-with-btc/</guid>
+        </item>
+    
         <item>
             <title>Utah could let AI send prescription renewals in a doctor’s name before individual review</title>
             <link>https://cryptoslate.com/utah-could-let-ai-send-prescription-renewals-in-a-doctors-name-before-individual-review/</link>
@@ -398,14 +406,6 @@
             <description>Source: CryptoPotato</description>
             <pubDate>Sat, 12 Dec 2026 08:36:20 GMT</pubDate>
             <guid isPermaLink="true">https://cryptopotato.com/retail-is-buying-the-bitcoin-crash-but-the-ftx-bottom-saw-three-times-the-rush/</guid>
-        </item>
-    
-        <item>
-            <title>Bitcoin holders sent 99,000 BTC to exchanges as ETFs bled billions, so who was buying?</title>
-            <link>https://cryptoslate.com/bitcoin-99000-btc-exchange-inflows-etf-outflows-buyers/</link>
-            <description>Source: CryptoSlate</description>
-            <pubDate>Sat, 12 Dec 2026 08:30:52 GMT</pubDate>
-            <guid isPermaLink="true">https://cryptoslate.com/bitcoin-99000-btc-exchange-inflows-etf-outflows-buyers/</guid>
         </item>
     
     </channel>
