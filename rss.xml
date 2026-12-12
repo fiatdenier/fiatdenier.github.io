@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Sat, 12 Dec 2026 13:19:00 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 12 Dec 2026 14:15:00 GMT</lastBuildDate>
         
+        <item>
+            <title>Bitcoin’s Cryptographic Future Sparks Revolt Over Sidelining secp256k1</title>
+            <link>https://news.bitcoin.com/featured/bitcoins-cryptographic-future-sparks-revolt-over-sidelining-secp256k1/</link>
+            <description>Source: Bitcoin.com</description>
+            <pubDate>Sat, 12 Dec 2026 14:15:00 GMT</pubDate>
+            <guid isPermaLink="true">https://news.bitcoin.com/featured/bitcoins-cryptographic-future-sparks-revolt-over-sidelining-secp256k1/</guid>
+        </item>
+    
         <item>
             <title>Here’s what happened in crypto today</title>
             <link>https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</link>
@@ -398,14 +406,6 @@
             <description>Source: CryptoNews</description>
             <pubDate>Sat, 12 Dec 2026 06:32:14 GMT</pubDate>
             <guid isPermaLink="true">https://crypto.news/crypto-etf-inflows-bitcoin-ethereum-december-11-2026/</guid>
-        </item>
-    
-        <item>
-            <title>Coinbase Scores Major Legal Victory as Washington Judge Rejects $4M Staking Fine</title>
-            <link>https://news.bitcoin.com/regulation-and-legal/coinbase-scores-major-legal-victory-washington-judge-rejects-4m-staking-fine/</link>
-            <description>Source: Bitcoin.com</description>
-            <pubDate>Sat, 12 Dec 2026 06:30:00 GMT</pubDate>
-            <guid isPermaLink="true">https://news.bitcoin.com/regulation-and-legal/coinbase-scores-major-legal-victory-washington-judge-rejects-4m-staking-fine/</guid>
         </item>
     
     </channel>
