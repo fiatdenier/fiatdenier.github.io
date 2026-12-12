@@ -6,14 +6,46 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Sat, 12 Dec 2026 07:45:53 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 12 Dec 2026 08:27:46 GMT</lastBuildDate>
         
         <item>
-            <title>Bill Gates Warns AI Could Break Bitcoin’s Cryptographic Security</title>
-            <link>https://blockonomi.com/bill-gates-warns-ai-could-break-bitcoins-cryptographic-security/</link>
-            <description>Source: Blockonomi</description>
-            <pubDate>Sat, 12 Dec 2026 07:45:53 GMT</pubDate>
-            <guid isPermaLink="true">https://blockonomi.com/bill-gates-warns-ai-could-break-bitcoins-cryptographic-security/</guid>
+            <title>Crypto VC funding: QIZ raises $19M, Amadeus secures $8M</title>
+            <link>https://crypto.news/crypto-vc-funding-qiz-security-amadeus/</link>
+            <description>Source: BTCManager</description>
+            <pubDate>Sat, 12 Dec 2026 08:27:46 GMT</pubDate>
+            <guid isPermaLink="true">https://crypto.news/crypto-vc-funding-qiz-security-amadeus/</guid>
+        </item>
+    
+        <item>
+            <title>Crypto VC funding: QIZ raises $19M, Amadeus secures $8M</title>
+            <link>https://crypto.news/crypto-vc-funding-qiz-security-amadeus/</link>
+            <description>Source: CryptoNews</description>
+            <pubDate>Sat, 12 Dec 2026 08:27:46 GMT</pubDate>
+            <guid isPermaLink="true">https://crypto.news/crypto-vc-funding-qiz-security-amadeus/</guid>
+        </item>
+    
+        <item>
+            <title>Bitcoin falls below $47K, SEC proposes crypto custody rules, Sui goes post-quantum | Weekly recap</title>
+            <link>https://crypto.news/bitcoin-sec-crypto-custody-sui-quantum-weekly-recap/</link>
+            <description>Source: BTCManager</description>
+            <pubDate>Sat, 12 Dec 2026 08:17:09 GMT</pubDate>
+            <guid isPermaLink="true">https://crypto.news/bitcoin-sec-crypto-custody-sui-quantum-weekly-recap/</guid>
+        </item>
+    
+        <item>
+            <title>Bitcoin falls below $47K, SEC proposes crypto custody rules, Sui goes post-quantum | Weekly recap</title>
+            <link>https://crypto.news/bitcoin-sec-crypto-custody-sui-quantum-weekly-recap/</link>
+            <description>Source: CryptoNews</description>
+            <pubDate>Sat, 12 Dec 2026 08:17:09 GMT</pubDate>
+            <guid isPermaLink="true">https://crypto.news/bitcoin-sec-crypto-custody-sui-quantum-weekly-recap/</guid>
+        </item>
+    
+        <item>
+            <title>Gates Says AI Can Break Bitcoin’s Cryptography as Musk Feud Boils Over</title>
+            <link>https://news.bitcoin.com/technology/bill-gates-bitcoin/</link>
+            <description>Source: Bitcoin.com</description>
+            <pubDate>Sat, 12 Dec 2026 08:00:00 GMT</pubDate>
+            <guid isPermaLink="true">https://news.bitcoin.com/technology/bill-gates-bitcoin/</guid>
         </item>
     
         <item>
@@ -30,14 +62,6 @@
             <description>Source: CryptoNews</description>
             <pubDate>Sat, 12 Dec 2026 07:45:25 GMT</pubDate>
             <guid isPermaLink="true">https://crypto.news/cardano-hoskinson-iog-ownership-disclosure/</guid>
-        </item>
-    
-        <item>
-            <title>Bitcoin Price Could Fall to $30,000 Range, SkyBridge Founder Warns</title>
-            <link>https://blockonomi.com/bitcoin-price-could-fall-to-30000-range-skybridge-founder-warns/</link>
-            <description>Source: Blockonomi</description>
-            <pubDate>Sat, 12 Dec 2026 07:24:15 GMT</pubDate>
-            <guid isPermaLink="true">https://blockonomi.com/bitcoin-price-could-fall-to-30000-range-skybridge-founder-warns/</guid>
         </item>
     
         <item>
@@ -78,14 +102,6 @@
             <description>Source: CryptoNews</description>
             <pubDate>Sat, 12 Dec 2026 07:01:39 GMT</pubDate>
             <guid isPermaLink="true">https://crypto.news/metamask-staking-shutdown-ethereum-withdrawals/</guid>
-        </item>
-    
-        <item>
-            <title>Galaxy identifies Ledger Bitcoin bug affecting 22 Taproot addresses: What you need to know</title>
-            <link>https://ambcrypto.com/galaxy-identifies-ledger-bitcoin-bug-affecting-22-taproot-addresses-what-you-need-to-know/</link>
-            <description>Source: Ambcrypto</description>
-            <pubDate>Sat, 12 Dec 2026 07:00:23 GMT</pubDate>
-            <guid isPermaLink="true">https://ambcrypto.com/galaxy-identifies-ledger-bitcoin-bug-affecting-22-taproot-addresses-what-you-need-to-know/</guid>
         </item>
     
         <item>
@@ -177,14 +193,6 @@
         </item>
     
         <item>
-            <title>Ethereum drops FOCIL from Hegotá upgrade as validator exits hit 1.4M ETH</title>
-            <link>https://ambcrypto.com/ethereum-drops-focil-from-hegota-upgrade-as-validator-exits-hit-1-4m-eth/</link>
-            <description>Source: Ambcrypto</description>
-            <pubDate>Sat, 12 Dec 2026 05:00:05 GMT</pubDate>
-            <guid isPermaLink="true">https://ambcrypto.com/ethereum-drops-focil-from-hegota-upgrade-as-validator-exits-hit-1-4m-eth/</guid>
-        </item>
-    
-        <item>
             <title>Robinhood Crypto Trading Volume Nearly Halves as Prediction Markets Surge 117%</title>
             <link>https://news.bitcoin.com/crypto-news/robinhood-crypto-trading-volume-nearly-halves-prediction-markets-surge-117/</link>
             <description>Source: Bitcoin.com</description>
@@ -214,14 +222,6 @@
             <description>Source: Bitcoin.com</description>
             <pubDate>Sat, 12 Dec 2026 02:30:00 GMT</pubDate>
             <guid isPermaLink="true">https://news.bitcoin.com/technology/zcash-activates-nu8-on-testnet-with-post-quantum-signature-scheme/</guid>
-        </item>
-    
-        <item>
-            <title>Grayscale predicts that tokenized assets could surge 100x in 2027 – Report</title>
-            <link>https://ambcrypto.com/grayscale-predicts-that-tokenized-assets-could-surge-100x-in-2027-report/</link>
-            <description>Source: Ambcrypto</description>
-            <pubDate>Sat, 12 Dec 2026 02:00:20 GMT</pubDate>
-            <guid isPermaLink="true">https://ambcrypto.com/grayscale-predicts-that-tokenized-assets-could-surge-100x-in-2027-report/</guid>
         </item>
     
         <item>
@@ -393,19 +393,19 @@
         </item>
     
         <item>
-            <title>CryptoQuant CEO Says Quantum Fears Could Fuel Bitcoin’s Next Bull Run</title>
-            <link>https://blockonomi.com/cryptoquant-ceo-says-quantum-fears-could-fuel-bitcoins-next-bull-run/</link>
-            <description>Source: Blockonomi</description>
-            <pubDate>Fri, 11 Dec 2026 20:37:42 GMT</pubDate>
-            <guid isPermaLink="true">https://blockonomi.com/cryptoquant-ceo-says-quantum-fears-could-fuel-bitcoins-next-bull-run/</guid>
+            <title>Inverse Cramer Strikes Again? Bitcoin Traders Fear the Worst After His Buy Call</title>
+            <link>https://beincrypto.com/inverse-cramer-bitcoin-traders-buy-call/</link>
+            <description>Source: BeinCrypto</description>
+            <pubDate>Fri, 11 Dec 2026 20:00:00 GMT</pubDate>
+            <guid isPermaLink="true">https://beincrypto.com/inverse-cramer-bitcoin-traders-buy-call/</guid>
         </item>
     
         <item>
-            <title>Why Bitcoin developer Matt Corallo could sell his 2011 BTC holdings</title>
-            <link>https://ambcrypto.com/why-bitcoin-developer-matt-corallo-could-sell-his-2011-btc-holdings/</link>
-            <description>Source: Ambcrypto</description>
-            <pubDate>Fri, 11 Dec 2026 20:00:12 GMT</pubDate>
-            <guid isPermaLink="true">https://ambcrypto.com/why-bitcoin-developer-matt-corallo-could-sell-his-2011-btc-holdings/</guid>
+            <title>Ledger finds 7 more apps affected by private key vulnerability</title>
+            <link>https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</link>
+            <description>Source: Cointelegraph</description>
+            <pubDate>Fri, 11 Dec 2026 19:59:39 GMT</pubDate>
+            <guid isPermaLink="true">https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</guid>
         </item>
     
     </channel>
