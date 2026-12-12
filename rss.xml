@@ -6,8 +6,32 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Sat, 12 Dec 2026 07:24:15 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 12 Dec 2026 07:45:53 GMT</lastBuildDate>
         
+        <item>
+            <title>Bill Gates Warns AI Could Break Bitcoin’s Cryptographic Security</title>
+            <link>https://blockonomi.com/bill-gates-warns-ai-could-break-bitcoins-cryptographic-security/</link>
+            <description>Source: Blockonomi</description>
+            <pubDate>Sat, 12 Dec 2026 07:45:53 GMT</pubDate>
+            <guid isPermaLink="true">https://blockonomi.com/bill-gates-warns-ai-could-break-bitcoins-cryptographic-security/</guid>
+        </item>
+    
+        <item>
+            <title>Cardano’s Hoskinson pledges to reveal IOG stakes amid treasury dispute</title>
+            <link>https://crypto.news/cardano-hoskinson-iog-ownership-disclosure/</link>
+            <description>Source: BTCManager</description>
+            <pubDate>Sat, 12 Dec 2026 07:45:25 GMT</pubDate>
+            <guid isPermaLink="true">https://crypto.news/cardano-hoskinson-iog-ownership-disclosure/</guid>
+        </item>
+    
+        <item>
+            <title>Cardano’s Hoskinson pledges to reveal IOG stakes amid treasury dispute</title>
+            <link>https://crypto.news/cardano-hoskinson-iog-ownership-disclosure/</link>
+            <description>Source: CryptoNews</description>
+            <pubDate>Sat, 12 Dec 2026 07:45:25 GMT</pubDate>
+            <guid isPermaLink="true">https://crypto.news/cardano-hoskinson-iog-ownership-disclosure/</guid>
+        </item>
+    
         <item>
             <title>Bitcoin Price Could Fall to $30,000 Range, SkyBridge Founder Warns</title>
             <link>https://blockonomi.com/bitcoin-price-could-fall-to-30000-range-skybridge-founder-warns/</link>
@@ -382,30 +406,6 @@
             <description>Source: Ambcrypto</description>
             <pubDate>Fri, 11 Dec 2026 20:00:12 GMT</pubDate>
             <guid isPermaLink="true">https://ambcrypto.com/why-bitcoin-developer-matt-corallo-could-sell-his-2011-btc-holdings/</guid>
-        </item>
-    
-        <item>
-            <title>Inverse Cramer Strikes Again? Bitcoin Traders Fear the Worst After His Buy Call</title>
-            <link>https://beincrypto.com/inverse-cramer-bitcoin-traders-buy-call/</link>
-            <description>Source: BeinCrypto</description>
-            <pubDate>Fri, 11 Dec 2026 20:00:00 GMT</pubDate>
-            <guid isPermaLink="true">https://beincrypto.com/inverse-cramer-bitcoin-traders-buy-call/</guid>
-        </item>
-    
-        <item>
-            <title>Ledger finds 7 more apps affected by private key vulnerability</title>
-            <link>https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</link>
-            <description>Source: Cointelegraph</description>
-            <pubDate>Fri, 11 Dec 2026 19:59:39 GMT</pubDate>
-            <guid isPermaLink="true">https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</guid>
-        </item>
-    
-        <item>
-            <title>Quantum Fears Spark $30B Bitcoin Migration as Dormant Coins Resurface</title>
-            <link>https://blockonomi.com/quantum-fears-spark-30b-bitcoin-migration-as-dormant-coins-resurface/</link>
-            <description>Source: Blockonomi</description>
-            <pubDate>Fri, 11 Dec 2026 19:56:25 GMT</pubDate>
-            <guid isPermaLink="true">https://blockonomi.com/quantum-fears-spark-30b-bitcoin-migration-as-dormant-coins-resurface/</guid>
         </item>
     
     </channel>

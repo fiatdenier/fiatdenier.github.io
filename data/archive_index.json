@@ -474,12 +474,12 @@
     "lastmod": "2026-12-11T23:50:04.000Z"
   },
   "2026-12-12": {
-    "count": 22,
+    "count": 24,
     "sources": 8,
     "topSources": [
       [
         "BTCManager",
-        5
+        6
       ],
       [
         "Bitcoin.com",
@@ -494,7 +494,7 @@
         3
       ],
       [
-        "CryptoPotato",
+        "Blockonomi",
         2
       ]
     ],
@@ -510,8 +510,12 @@
       [
         "Ethereum",
         2
+      ],
+      [
+        "Treasuries / reserves",
+        2
       ]
     ],
-    "lastmod": "2026-12-12T07:24:15.000Z"
+    "lastmod": "2026-12-12T07:45:53.000Z"
   }
 }
