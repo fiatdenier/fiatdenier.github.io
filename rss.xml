@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Sat, 12 Dec 2026 00:40:40 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 12 Dec 2026 01:15:00 GMT</lastBuildDate>
         
+        <item>
+            <title>Baltimore Sues Bitcoin ATM Operators Bitstop and Express BTM Over Alleged Scam Profits</title>
+            <link>https://news.bitcoin.com/regulation-and-legal/baltimore-sues-bitcoin-atm-operators-bitstop-express-btm-alleged-scam-profits/</link>
+            <description>Source: Bitcoin.com</description>
+            <pubDate>Sat, 12 Dec 2026 01:15:00 GMT</pubDate>
+            <guid isPermaLink="true">https://news.bitcoin.com/regulation-and-legal/baltimore-sues-bitcoin-atm-operators-bitstop-express-btm-alleged-scam-profits/</guid>
+        </item>
+    
         <item>
             <title>XRP borrowing costs could rise even if demand for new loans stops growing</title>
             <link>https://cryptoslate.com/xrp-borrowing-costs-could-rise-even-if-demand-for-new-loans-stops-growing/</link>
@@ -398,14 +406,6 @@
             <description>Source: Cointelegraph</description>
             <pubDate>Fri, 11 Dec 2026 17:05:44 GMT</pubDate>
             <guid isPermaLink="true">https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</guid>
-        </item>
-    
-        <item>
-            <title>FDIC clears bank stablecoin rules but excludes token holders from deposit insurance</title>
-            <link>https://ambcrypto.com/fdic-clears-bank-stablecoin-rules-but-excludes-token-holders-from-deposit-insurance/</link>
-            <description>Source: Ambcrypto</description>
-            <pubDate>Fri, 11 Dec 2026 17:00:46 GMT</pubDate>
-            <guid isPermaLink="true">https://ambcrypto.com/fdic-clears-bank-stablecoin-rules-but-excludes-token-holders-from-deposit-insurance/</guid>
         </item>
     
     </channel>
