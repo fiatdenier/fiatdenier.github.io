@@ -6,8 +6,40 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Sat, 12 Dec 2026 11:30:12 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 12 Dec 2026 12:00:00 GMT</lastBuildDate>
         
+        <item>
+            <title>Bitcoin faces a 2 million BTC quantum migration dilemma, bank warns</title>
+            <link>https://crypto.news/bitcoin-quantum-migration-2-million-btc/</link>
+            <description>Source: BTCManager</description>
+            <pubDate>Sat, 12 Dec 2026 12:00:00 GMT</pubDate>
+            <guid isPermaLink="true">https://crypto.news/bitcoin-quantum-migration-2-million-btc/</guid>
+        </item>
+    
+        <item>
+            <title>Bitcoin faces a 2 million BTC quantum migration dilemma, bank warns</title>
+            <link>https://crypto.news/bitcoin-quantum-migration-2-million-btc/</link>
+            <description>Source: CryptoNews</description>
+            <pubDate>Sat, 12 Dec 2026 12:00:00 GMT</pubDate>
+            <guid isPermaLink="true">https://crypto.news/bitcoin-quantum-migration-2-million-btc/</guid>
+        </item>
+    
+        <item>
+            <title>Popular Altcoin Crashes 34% While BTC Price Reclaims $47K: Weekend Watch</title>
+            <link>https://cryptopotato.com/popular-altcoin-crashes-34-while-btc-price-reclaims-47k-weekend-watch/</link>
+            <description>Source: CryptoPotato</description>
+            <pubDate>Sat, 12 Dec 2026 11:40:46 GMT</pubDate>
+            <guid isPermaLink="true">https://cryptopotato.com/popular-altcoin-crashes-34-while-btc-price-reclaims-47k-weekend-watch/</guid>
+        </item>
+    
+        <item>
+            <title>The Fed is raising rates as America loses jobs, trapping Bitcoin in a different kind of bear market</title>
+            <link>https://cryptoslate.com/fed-raises-rates-us-job-losses-bitcoin-bear-market/</link>
+            <description>Source: CryptoSlate</description>
+            <pubDate>Sat, 12 Dec 2026 11:30:40 GMT</pubDate>
+            <guid isPermaLink="true">https://cryptoslate.com/fed-raises-rates-us-job-losses-bitcoin-bear-market/</guid>
+        </item>
+    
         <item>
             <title>Arthur Hayes doubles down on four tokens as Fed resumes buying</title>
             <link>https://crypto.news/arthur-hayes-doubles-crypto-bets-fed-resumes-buying/</link>
@@ -374,38 +406,6 @@
             <description>Source: Bitcoin.com</description>
             <pubDate>Sat, 12 Dec 2026 04:30:00 GMT</pubDate>
             <guid isPermaLink="true">https://news.bitcoin.com/crypto-news/robinhood-crypto-trading-volume-nearly-halves-prediction-markets-surge-117/</guid>
-        </item>
-    
-        <item>
-            <title>Ledger Users Warned: Older Firmware May Expose Bitcoin Taproot Private Keys</title>
-            <link>https://cryptopotato.com/ledger-users-warned-older-firmware-may-expose-bitcoin-taproot-private-keys/</link>
-            <description>Source: CryptoPotato</description>
-            <pubDate>Sat, 12 Dec 2026 04:15:25 GMT</pubDate>
-            <guid isPermaLink="true">https://cryptopotato.com/ledger-users-warned-older-firmware-may-expose-bitcoin-taproot-private-keys/</guid>
-        </item>
-    
-        <item>
-            <title>GameStop Emptied Its Bitcoin Treasury, Selling 3,858 BTC for $328.7 Million</title>
-            <link>https://insidebitcoins.com/news/gamestop-sells-bitcoin-328-million</link>
-            <description>Source: InsideBitcoin</description>
-            <pubDate>Sat, 12 Dec 2026 03:31:01 GMT</pubDate>
-            <guid isPermaLink="true">https://insidebitcoins.com/news/gamestop-sells-bitcoin-328-million</guid>
-        </item>
-    
-        <item>
-            <title>The Fed can make Bitcoin trades cheaper to finance without cutting interest rates</title>
-            <link>https://cryptoslate.com/the-fed-can-make-bitcoin-trades-cheaper-to-finance-without-cutting-interest-rates/</link>
-            <description>Source: CryptoSlate</description>
-            <pubDate>Sat, 12 Dec 2026 03:30:58 GMT</pubDate>
-            <guid isPermaLink="true">https://cryptoslate.com/the-fed-can-make-bitcoin-trades-cheaper-to-finance-without-cutting-interest-rates/</guid>
-        </item>
-    
-        <item>
-            <title>Zcash Activates NU8 on Testnet With Post-Quantum Signature Scheme</title>
-            <link>https://news.bitcoin.com/technology/zcash-activates-nu8-on-testnet-with-post-quantum-signature-scheme/</link>
-            <description>Source: Bitcoin.com</description>
-            <pubDate>Sat, 12 Dec 2026 02:30:00 GMT</pubDate>
-            <guid isPermaLink="true">https://news.bitcoin.com/technology/zcash-activates-nu8-on-testnet-with-post-quantum-signature-scheme/</guid>
         </item>
     
     </channel>
