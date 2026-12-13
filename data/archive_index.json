@@ -474,7 +474,7 @@
     "lastmod": "2026-12-11T23:50:04.000Z"
   },
   "2026-12-12": {
-    "count": 68,
+    "count": 67,
     "sources": 10,
     "topSources": [
       [
@@ -491,7 +491,7 @@
       ],
       [
         "BeinCrypto",
-        9
+        8
       ],
       [
         "Ambcrypto",
@@ -523,9 +523,13 @@
     "lastmod": "2026-12-12T23:10:21.000Z"
   },
   "2026-12-13": {
-    "count": 28,
+    "count": 30,
     "sources": 9,
     "topSources": [
+      [
+        "BTCManager",
+        5
+      ],
       [
         "NewsBTC",
         5
@@ -539,12 +543,8 @@
         5
       ],
       [
-        "BTCManager",
+        "BeinCrypto",
         4
-      ],
-      [
-        "CryptoPotato",
-        3
       ]
     ],
     "topics": [
@@ -569,6 +569,6 @@
         2
       ]
     ],
-    "lastmod": "2026-12-13T09:11:49.000Z"
+    "lastmod": "2026-12-13T09:43:43.000Z"
   }
 }
