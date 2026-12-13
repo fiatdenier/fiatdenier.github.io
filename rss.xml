@@ -6,8 +6,24 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Sun, 13 Dec 2026 21:45:00 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 13 Dec 2026 22:30:00 GMT</lastBuildDate>
         
+        <item>
+            <title>Ledger Bug Fallout Deepens as Bitcoin Thefts Mount and $37M in KAS Moves</title>
+            <link>https://news.bitcoin.com/security/ledger-bug-fallout-deepens-as-bitcoin-thefts-mount-and-37m-in-kas-moves/</link>
+            <description>Source: Bitcoin.com</description>
+            <pubDate>Sun, 13 Dec 2026 22:30:00 GMT</pubDate>
+            <guid isPermaLink="true">https://news.bitcoin.com/security/ledger-bug-fallout-deepens-as-bitcoin-thefts-mount-and-37m-in-kas-moves/</guid>
+        </item>
+    
+        <item>
+            <title>Bitcoin Price Crash: What an 89% Drop in Trading Volume Really Means</title>
+            <link>https://www.newsbtc.com/bitcoin-news/bitcoin-price-crash-spot-volume/</link>
+            <description>Source: NewsBTC</description>
+            <pubDate>Sun, 13 Dec 2026 22:20:20 GMT</pubDate>
+            <guid isPermaLink="true">https://www.newsbtc.com/bitcoin-news/bitcoin-price-crash-spot-volume/</guid>
+        </item>
+    
         <item>
             <title>Bitcoin Gains 2.6% in Turbulent Week as Zcash Reverses Quantum Scare Rally</title>
             <link>https://news.bitcoin.com/market-updates/bitcoin-gains-2-6-in-turbulent-week-as-zcash-reverses-quantum-scare-rally/</link>
@@ -390,22 +406,6 @@
             <description>Source: Bitcoin.com</description>
             <pubDate>Sun, 13 Dec 2026 12:30:00 GMT</pubDate>
             <guid isPermaLink="true">https://news.bitcoin.com/crypto-news/bitwise-ceo-predicts-rwa-tokenization-will-flip-in-late-2027/</guid>
-        </item>
-    
-        <item>
-            <title>South Korea approves first crypto OTC brokerage service as KDAC expands beyond custody</title>
-            <link>https://crypto.news/south-korea-approves-first-crypto-otc-brokerage-kdac/</link>
-            <description>Source: BTCManager</description>
-            <pubDate>Sun, 13 Dec 2026 12:20:51 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/south-korea-approves-first-crypto-otc-brokerage-kdac/</guid>
-        </item>
-    
-        <item>
-            <title>South Korea approves first crypto OTC brokerage service as KDAC expands beyond custody</title>
-            <link>https://crypto.news/south-korea-approves-first-crypto-otc-brokerage-kdac/</link>
-            <description>Source: CryptoNews</description>
-            <pubDate>Sun, 13 Dec 2026 12:20:51 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/south-korea-approves-first-crypto-otc-brokerage-kdac/</guid>
         </item>
     
     </channel>
