@@ -474,7 +474,7 @@
     "lastmod": "2026-12-11T23:50:04.000Z"
   },
   "2026-12-12": {
-    "count": 67,
+    "count": 66,
     "sources": 10,
     "topSources": [
       [
@@ -523,19 +523,19 @@
     "lastmod": "2026-12-12T23:10:21.000Z"
   },
   "2026-12-13": {
-    "count": 33,
+    "count": 35,
     "sources": 9,
     "topSources": [
       [
         "BTCManager",
+        7
+      ],
+      [
+        "Bitcoin.com",
         6
       ],
       [
         "NewsBTC",
-        5
-      ],
-      [
-        "Bitcoin.com",
         5
       ],
       [
@@ -554,7 +554,7 @@
       ],
       [
         "Mining",
-        3
+        4
       ],
       [
         "Whales",
@@ -569,6 +569,6 @@
         2
       ]
     ],
-    "lastmod": "2026-12-13T10:11:00.000Z"
+    "lastmod": "2026-12-13T10:39:58.000Z"
   }
 }
