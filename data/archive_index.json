@@ -474,12 +474,16 @@
     "lastmod": "2026-12-11T23:50:04.000Z"
   },
   "2026-12-12": {
-    "count": 54,
-    "sources": 9,
+    "count": 68,
+    "sources": 10,
     "topSources": [
       [
         "BTCManager",
         15
+      ],
+      [
+        "CryptoPotato",
+        14
       ],
       [
         "CryptoSlate",
@@ -492,16 +496,12 @@
       [
         "Ambcrypto",
         6
-      ],
-      [
-        "Bitcoin.com",
-        5
       ]
     ],
     "topics": [
       [
         "Price action",
-        9
+        12
       ],
       [
         "ETFs",
@@ -509,23 +509,27 @@
       ],
       [
         "Quantum",
+        6
+      ],
+      [
+        "Federal Reserve",
         4
       ],
       [
         "Ethereum",
-        3
-      ],
-      [
-        "Federal Reserve",
         3
       ]
     ],
     "lastmod": "2026-12-12T23:10:21.000Z"
   },
   "2026-12-13": {
-    "count": 23,
-    "sources": 8,
+    "count": 28,
+    "sources": 9,
     "topSources": [
+      [
+        "NewsBTC",
+        5
+      ],
       [
         "Bitcoin.com",
         5
@@ -535,22 +539,26 @@
         5
       ],
       [
-        "NewsBTC",
+        "BTCManager",
         4
       ],
       [
-        "BTCManager",
-        3
-      ],
-      [
-        "BeinCrypto",
+        "CryptoPotato",
         3
       ]
     ],
     "topics": [
       [
         "Price action",
-        4
+        5
+      ],
+      [
+        "Mining",
+        3
+      ],
+      [
+        "Whales",
+        3
       ],
       [
         "ETFs",
@@ -559,16 +567,8 @@
       [
         "Solana",
         2
-      ],
-      [
-        "Binance",
-        2
-      ],
-      [
-        "Mining",
-        2
       ]
     ],
-    "lastmod": "2026-12-13T08:45:48.000Z"
+    "lastmod": "2026-12-13T09:11:49.000Z"
   }
 }
