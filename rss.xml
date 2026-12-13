@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Sun, 13 Dec 2026 03:58:13 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 13 Dec 2026 04:45:00 GMT</lastBuildDate>
         
+        <item>
+            <title>Ethereum’s $2.2B Staking Exodus Leaves Validators Waiting 27 Days</title>
+            <link>https://news.bitcoin.com/featured/ethereums-2-2b-staking-exodus-leaves-validators-waiting-27-days/</link>
+            <description>Source: Bitcoin.com</description>
+            <pubDate>Sun, 13 Dec 2026 04:45:00 GMT</pubDate>
+            <guid isPermaLink="true">https://news.bitcoin.com/featured/ethereums-2-2b-staking-exodus-leaves-validators-waiting-27-days/</guid>
+        </item>
+    
         <item>
             <title>Bitcoin Long Liquidations Near $10 Billion. How Much Worse Can It Get?</title>
             <link>https://bitcoinist.com/bitcoin-long-liquidations-q4-2026/</link>
@@ -358,14 +366,6 @@
             <description>Source: BeinCrypto</description>
             <pubDate>Sat, 12 Dec 2026 14:23:13 GMT</pubDate>
             <guid isPermaLink="true">https://beincrypto.com/tom-lee-tech-stocks-2027-ai-spend/</guid>
-        </item>
-    
-        <item>
-            <title>Bitcoin’s Cryptographic Future Sparks Revolt Over Sidelining secp256k1</title>
-            <link>https://news.bitcoin.com/featured/bitcoins-cryptographic-future-sparks-revolt-over-sidelining-secp256k1/</link>
-            <description>Source: Bitcoin.com</description>
-            <pubDate>Sat, 12 Dec 2026 14:15:00 GMT</pubDate>
-            <guid isPermaLink="true">https://news.bitcoin.com/featured/bitcoins-cryptographic-future-sparks-revolt-over-sidelining-secp256k1/</guid>
         </item>
     
         <item>
