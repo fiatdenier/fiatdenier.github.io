@@ -6,8 +6,24 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Sun, 13 Dec 2026 02:18:55 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 13 Dec 2026 02:30:00 GMT</lastBuildDate>
         
+        <item>
+            <title>Interest in Satoshi Nakamoto Skyrockets Without Bitcoin’s Creator Saying a Word</title>
+            <link>https://news.bitcoin.com/featured/interest-in-satoshi-nakamoto-skyrockets-without-the-creator-saying-a-word/</link>
+            <description>Source: Bitcoin.com</description>
+            <pubDate>Sun, 13 Dec 2026 02:30:00 GMT</pubDate>
+            <guid isPermaLink="true">https://news.bitcoin.com/featured/interest-in-satoshi-nakamoto-skyrockets-without-the-creator-saying-a-word/</guid>
+        </item>
+    
+        <item>
+            <title>Bitcoin Leverage Ratio on Binance Hits 4 Year Low: Is the Worst Over?</title>
+            <link>https://bitcoinist.com/bitcoin-leverage-ratio-binance-four-year-low/</link>
+            <description>Source: Bitcoinist</description>
+            <pubDate>Sun, 13 Dec 2026 02:25:52 GMT</pubDate>
+            <guid isPermaLink="true">https://bitcoinist.com/bitcoin-leverage-ratio-binance-four-year-low/</guid>
+        </item>
+    
         <item>
             <title>Bitcoin Whales Stay Active Below $50,000, but Are They Buying?</title>
             <link>https://www.newsbtc.com/bitcoin-news/bitcoin-whales-below-50000/</link>
@@ -377,14 +393,6 @@
         </item>
     
         <item>
-            <title>Trump Media Sends Another 150 BTC to Binance as Its Wallet Shrinks by 39%</title>
-            <link>https://news.bitcoin.com/crypto-news/trump-media-150-btc-binance-deposit-wallet-down-39-percent/</link>
-            <description>Source: Bitcoin.com</description>
-            <pubDate>Sat, 12 Dec 2026 12:00:00 GMT</pubDate>
-            <guid isPermaLink="true">https://news.bitcoin.com/crypto-news/trump-media-150-btc-binance-deposit-wallet-down-39-percent/</guid>
-        </item>
-    
-        <item>
             <title>Bitcoin faces a 2 million BTC quantum migration dilemma, bank warns</title>
             <link>https://crypto.news/bitcoin-quantum-migration-2-million-btc/</link>
             <description>Source: CryptoNews</description>
@@ -398,14 +406,6 @@
             <description>Source: BeinCrypto</description>
             <pubDate>Sat, 12 Dec 2026 11:50:51 GMT</pubDate>
             <guid isPermaLink="true">https://beincrypto.com/fidelity-bitcoin-etf-outflows-fed-hike/</guid>
-        </item>
-    
-        <item>
-            <title>Popular Altcoin Crashes 34% While BTC Price Reclaims $47K: Weekend Watch</title>
-            <link>https://cryptopotato.com/popular-altcoin-crashes-34-while-btc-price-reclaims-47k-weekend-watch/</link>
-            <description>Source: CryptoPotato</description>
-            <pubDate>Sat, 12 Dec 2026 11:40:46 GMT</pubDate>
-            <guid isPermaLink="true">https://cryptopotato.com/popular-altcoin-crashes-34-while-btc-price-reclaims-47k-weekend-watch/</guid>
         </item>
     
     </channel>
