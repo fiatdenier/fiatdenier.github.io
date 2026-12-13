@@ -523,8 +523,8 @@
     "lastmod": "2026-12-12T23:10:21.000Z"
   },
   "2026-12-13": {
-    "count": 16,
-    "sources": 7,
+    "count": 17,
+    "sources": 8,
     "topSources": [
       [
         "Bitcoin.com",
@@ -539,24 +539,32 @@
         4
       ],
       [
-        "Cointelegraph",
+        "BTCManager",
         1
       ],
       [
-        "CryptoPotato",
+        "Cointelegraph",
         1
       ]
     ],
     "topics": [
       [
+        "Price action",
+        3
+      ],
+      [
+        "ETFs",
+        2
+      ],
+      [
         "Binance",
         2
       ],
       [
-        "Price action",
+        "Whales",
         2
       ]
     ],
-    "lastmod": "2026-12-13T07:07:00.000Z"
+    "lastmod": "2026-12-13T07:45:25.000Z"
   }
 }
