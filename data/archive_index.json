@@ -523,12 +523,16 @@
     "lastmod": "2026-12-12T23:10:21.000Z"
   },
   "2026-12-13": {
-    "count": 35,
+    "count": 37,
     "sources": 9,
     "topSources": [
       [
         "BTCManager",
-        7
+        8
+      ],
+      [
+        "Bitcoinist",
+        6
       ],
       [
         "Bitcoin.com",
@@ -536,10 +540,6 @@
       ],
       [
         "NewsBTC",
-        5
-      ],
-      [
-        "Bitcoinist",
         5
       ],
       [
@@ -569,6 +569,6 @@
         2
       ]
     ],
-    "lastmod": "2026-12-13T10:39:58.000Z"
+    "lastmod": "2026-12-13T11:06:14.000Z"
   }
 }

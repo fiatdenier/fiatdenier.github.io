@@ -6,8 +6,32 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Sun, 13 Dec 2026 10:39:58 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 13 Dec 2026 11:06:14 GMT</lastBuildDate>
         
+        <item>
+            <title>Ledger responds to user fund losses as wallet security investigation concludes</title>
+            <link>https://crypto.news/ledger-responds-user-fund-losses-wallet-security-vulnerability/</link>
+            <description>Source: BTCManager</description>
+            <pubDate>Sun, 13 Dec 2026 11:06:14 GMT</pubDate>
+            <guid isPermaLink="true">https://crypto.news/ledger-responds-user-fund-losses-wallet-security-vulnerability/</guid>
+        </item>
+    
+        <item>
+            <title>Ledger responds to user fund losses as wallet security investigation concludes</title>
+            <link>https://crypto.news/ledger-responds-user-fund-losses-wallet-security-vulnerability/</link>
+            <description>Source: CryptoNews</description>
+            <pubDate>Sun, 13 Dec 2026 11:06:14 GMT</pubDate>
+            <guid isPermaLink="true">https://crypto.news/ledger-responds-user-fund-losses-wallet-security-vulnerability/</guid>
+        </item>
+    
+        <item>
+            <title>Crypto Security Experts Fight Back Against Anthropic’s AI Restrictions</title>
+            <link>https://bitcoinist.com/anthropic-cryptography-research-restrictions/</link>
+            <description>Source: Bitcoinist</description>
+            <pubDate>Sun, 13 Dec 2026 10:55:27 GMT</pubDate>
+            <guid isPermaLink="true">https://bitcoinist.com/anthropic-cryptography-research-restrictions/</guid>
+        </item>
+    
         <item>
             <title>Russia’s Dagestan shuts down illegal crypto mining farm and seizes 14 machines</title>
             <link>https://crypto.news/russia-dagestan-illegal-crypto-mining-farm-seizure/</link>
@@ -382,30 +406,6 @@
             <description>Source: CryptoSlate</description>
             <pubDate>Sat, 12 Dec 2026 22:10:42 GMT</pubDate>
             <guid isPermaLink="true">https://cryptoslate.com/ethereums-quantum-proposal-could-leave-smaller-validators-without-a-vote-on-transaction-finality/</guid>
-        </item>
-    
-        <item>
-            <title>A Ledger user says they lost 150 Bitcoin Ordinals from a single wallet</title>
-            <link>https://cryptoslate.com/a-ledger-user-says-they-lost-150-bitcoin-ordinals-from-a-single-wallet/</link>
-            <description>Source: CryptoSlate</description>
-            <pubDate>Sat, 12 Dec 2026 21:10:11 GMT</pubDate>
-            <guid isPermaLink="true">https://cryptoslate.com/a-ledger-user-says-they-lost-150-bitcoin-ordinals-from-a-single-wallet/</guid>
-        </item>
-    
-        <item>
-            <title>Stop panicking over OG Bitcoin wallets – Moving BTC doesn’t mean selling</title>
-            <link>https://ambcrypto.com/stop-panicking-over-og-bitcoin-wallets-moving-btc-doesnt-mean-selling/</link>
-            <description>Source: Ambcrypto</description>
-            <pubDate>Sat, 12 Dec 2026 21:00:40 GMT</pubDate>
-            <guid isPermaLink="true">https://ambcrypto.com/stop-panicking-over-og-bitcoin-wallets-moving-btc-doesnt-mean-selling/</guid>
-        </item>
-    
-        <item>
-            <title>Bitcoin’s Mining Difficulty Drops 7.18% as Miners Fight for Survival</title>
-            <link>https://news.bitcoin.com/mining/bitcoins-mining-difficulty-drops-7-18-as-miners-fight-for-survival/</link>
-            <description>Source: Bitcoin.com</description>
-            <pubDate>Sat, 12 Dec 2026 20:30:00 GMT</pubDate>
-            <guid isPermaLink="true">https://news.bitcoin.com/mining/bitcoins-mining-difficulty-drops-7-18-as-miners-fight-for-survival/</guid>
         </item>
     
     </channel>
