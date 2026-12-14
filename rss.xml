@@ -6,8 +6,24 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Mon, 14 Dec 2026 18:18:19 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 14 Dec 2026 18:35:33 GMT</lastBuildDate>
         
+        <item>
+            <title>A Small China Update Sends Tesla Stock 5% Higher After SpaceX Merger Collapse</title>
+            <link>https://beincrypto.com/why-tesla-stock-rising-spacex-merger/</link>
+            <description>Source: BeinCrypto</description>
+            <pubDate>Mon, 14 Dec 2026 18:35:33 GMT</pubDate>
+            <guid isPermaLink="true">https://beincrypto.com/why-tesla-stock-rising-spacex-merger/</guid>
+        </item>
+    
+        <item>
+            <title>Bitcoin’s Post-Quantum Upgrade Faces Debate Over Signature Safety</title>
+            <link>https://cryptopotato.com/bitcoins-post-quantum-upgrade-faces-debate-over-signature-safety/</link>
+            <description>Source: CryptoPotato</description>
+            <pubDate>Mon, 14 Dec 2026 18:34:38 GMT</pubDate>
+            <guid isPermaLink="true">https://cryptopotato.com/bitcoins-post-quantum-upgrade-faces-debate-over-signature-safety/</guid>
+        </item>
+    
         <item>
             <title>Drift’s $150M recovery plan falls apart as successor exchange shuts down</title>
             <link>https://cointelegraph.com/news/drifts-recovery-plan-falls-apart-successor-exchange-velocity-shuts-down?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</link>
@@ -390,22 +406,6 @@
             <description>Source: CryptoNews</description>
             <pubDate>Mon, 14 Dec 2026 15:07:33 GMT</pubDate>
             <guid isPermaLink="true">https://crypto.news/ethereum-price-analysis-eth-5000-recovery/</guid>
-        </item>
-    
-        <item>
-            <title>Circle sets March 2027 target to secure USDC against quantum threats</title>
-            <link>https://crypto.news/circle-sets-march-2027-target-to-secure-usdc-against-quantum-threats/</link>
-            <description>Source: BTCManager</description>
-            <pubDate>Mon, 14 Dec 2026 15:06:02 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/circle-sets-march-2027-target-to-secure-usdc-against-quantum-threats/</guid>
-        </item>
-    
-        <item>
-            <title>Circle sets March 2027 target to secure USDC against quantum threats</title>
-            <link>https://crypto.news/circle-sets-march-2027-target-to-secure-usdc-against-quantum-threats/</link>
-            <description>Source: CryptoNews</description>
-            <pubDate>Mon, 14 Dec 2026 15:06:02 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/circle-sets-march-2027-target-to-secure-usdc-against-quantum-threats/</guid>
         </item>
     
     </channel>
