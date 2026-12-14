@@ -523,7 +523,7 @@
     "lastmod": "2026-12-12T23:10:21.000Z"
   },
   "2026-12-13": {
-    "count": 80,
+    "count": 78,
     "sources": 13,
     "topSources": [
       [
@@ -557,12 +557,12 @@
         7
       ],
       [
-        "ETFs",
+        "Quantum",
         6
       ],
       [
-        "Quantum",
-        6
+        "ETFs",
+        5
       ],
       [
         "Whales",
@@ -572,12 +572,20 @@
     "lastmod": "2026-12-13T23:16:27.000Z"
   },
   "2026-12-14": {
-    "count": 12,
-    "sources": 6,
+    "count": 16,
+    "sources": 7,
     "topSources": [
       [
         "BeinCrypto",
-        5
+        6
+      ],
+      [
+        "NewsBTC",
+        2
+      ],
+      [
+        "Bitcoinist",
+        2
       ],
       [
         "Bitcoin.com",
@@ -586,14 +594,6 @@
       [
         "Cointelegraph",
         2
-      ],
-      [
-        "NewsBTC",
-        1
-      ],
-      [
-        "Bitcoinist",
-        1
       ]
     ],
     "topics": [
@@ -604,8 +604,12 @@
       [
         "Quantum",
         2
+      ],
+      [
+        "Price action",
+        2
       ]
     ],
-    "lastmod": "2026-12-14T03:38:52.000Z"
+    "lastmod": "2026-12-14T04:10:49.000Z"
   }
 }
