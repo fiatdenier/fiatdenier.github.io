@@ -572,12 +572,12 @@
     "lastmod": "2026-12-13T23:16:27.000Z"
   },
   "2026-12-14": {
-    "count": 55,
-    "sources": 10,
+    "count": 59,
+    "sources": 11,
     "topSources": [
       [
         "BTCManager",
-        15
+        18
       ],
       [
         "BeinCrypto",
@@ -598,26 +598,26 @@
     ],
     "topics": [
       [
+        "Quantum",
+        7
+      ],
+      [
         "Price action",
         7
       ],
       [
-        "Quantum",
-        6
-      ],
-      [
         "Ethereum",
-        4
+        5
       ],
       [
         "XRP",
-        4
+        5
       ],
       [
         "ETFs",
         3
       ]
     ],
-    "lastmod": "2026-12-14T08:55:41.000Z"
+    "lastmod": "2026-12-14T09:23:10.000Z"
   }
 }
