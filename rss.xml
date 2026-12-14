@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Mon, 14 Dec 2026 00:30:00 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 14 Dec 2026 01:00:54 GMT</lastBuildDate>
         
+        <item>
+            <title>Did AI really crack Bitcoin? The truth behind BTC’s 26% December slide</title>
+            <link>https://ambcrypto.com/did-ai-really-crack-bitcoin-the-truth-behind-btcs-26-december-slide/</link>
+            <description>Source: Ambcrypto</description>
+            <pubDate>Mon, 14 Dec 2026 01:00:54 GMT</pubDate>
+            <guid isPermaLink="true">https://ambcrypto.com/did-ai-really-crack-bitcoin-the-truth-behind-btcs-26-december-slide/</guid>
+        </item>
+    
         <item>
             <title>Bitcoin’s Million-Block Countdown Begins With the 2028 Halving in Sight</title>
             <link>https://news.bitcoin.com/featured/bitcoins-million-block-countdown-begins-with-the-2028-halving-in-sight/</link>
@@ -398,14 +406,6 @@
             <description>Source: CryptoSlate</description>
             <pubDate>Sun, 13 Dec 2026 13:15:39 GMT</pubDate>
             <guid isPermaLink="true">https://cryptoslate.com/how-a-bitcoin-etf-can-record-an-inflow-without-a-new-market-purchase/</guid>
-        </item>
-    
-        <item>
-            <title>Adam Back Says Bitcoin Can Adapt Its Cryptography as Security Margins Shift</title>
-            <link>https://blockonomi.com/adam-back-says-bitcoin-can-adapt-its-cryptography-as-security-margins-shift/</link>
-            <description>Source: Blockonomi</description>
-            <pubDate>Sun, 13 Dec 2026 13:14:55 GMT</pubDate>
-            <guid isPermaLink="true">https://blockonomi.com/adam-back-says-bitcoin-can-adapt-its-cryptography-as-security-margins-shift/</guid>
         </item>
     
     </channel>
