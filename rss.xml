@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Mon, 14 Dec 2026 01:00:54 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 14 Dec 2026 01:13:04 GMT</lastBuildDate>
         
+        <item>
+            <title>Stock Futures Rise as Oracle Earnings Put AI Debt Fears to the Test</title>
+            <link>https://beincrypto.com/stock-futures-rise-oracle-earnings/</link>
+            <description>Source: BeinCrypto</description>
+            <pubDate>Mon, 14 Dec 2026 01:13:04 GMT</pubDate>
+            <guid isPermaLink="true">https://beincrypto.com/stock-futures-rise-oracle-earnings/</guid>
+        </item>
+    
         <item>
             <title>Did AI really crack Bitcoin? The truth behind BTC’s 26% December slide</title>
             <link>https://ambcrypto.com/did-ai-really-crack-bitcoin-the-truth-behind-btcs-26-december-slide/</link>
@@ -398,14 +406,6 @@
             <description>Source: CryptoPotato</description>
             <pubDate>Sun, 13 Dec 2026 13:20:35 GMT</pubDate>
             <guid isPermaLink="true">https://cryptopotato.com/bitcoin-whales-shed-nearly-2b-as-analysts-split-on-whether-the-bottom-is-in/</guid>
-        </item>
-    
-        <item>
-            <title>How a Bitcoin ETF can record an inflow without a new market purchase</title>
-            <link>https://cryptoslate.com/how-a-bitcoin-etf-can-record-an-inflow-without-a-new-market-purchase/</link>
-            <description>Source: CryptoSlate</description>
-            <pubDate>Sun, 13 Dec 2026 13:15:39 GMT</pubDate>
-            <guid isPermaLink="true">https://cryptoslate.com/how-a-bitcoin-etf-can-record-an-inflow-without-a-new-market-purchase/</guid>
         </item>
     
     </channel>
