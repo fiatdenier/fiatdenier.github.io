@@ -6,8 +6,24 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Mon, 14 Dec 2026 22:50:14 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 14 Dec 2026 23:00:00 GMT</lastBuildDate>
         
+        <item>
+            <title>Deutsche Bank and BofA Reveal Where the US Stock Market Is Headed in 2027</title>
+            <link>https://beincrypto.com/wall-street-sp-500-targets-2027/</link>
+            <description>Source: BeinCrypto</description>
+            <pubDate>Mon, 14 Dec 2026 23:00:00 GMT</pubDate>
+            <guid isPermaLink="true">https://beincrypto.com/wall-street-sp-500-targets-2027/</guid>
+        </item>
+    
+        <item>
+            <title>Here’s what happened in crypto today</title>
+            <link>https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</link>
+            <description>Source: Cointelegraph</description>
+            <pubDate>Mon, 14 Dec 2026 22:52:54 GMT</pubDate>
+            <guid isPermaLink="true">https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</guid>
+        </item>
+    
         <item>
             <title>Clavicular promised to solve Bitcoin’s biggest mystery and now refuses to reveal his findings</title>
             <link>https://cryptoslate.com/clavicular-promised-to-solve-bitcoins-biggest-mystery-and-now-refuses-to-reveal-his-findings/</link>
@@ -390,22 +406,6 @@
             <description>Source: CryptoNews</description>
             <pubDate>Mon, 14 Dec 2026 18:12:13 GMT</pubDate>
             <guid isPermaLink="true">https://crypto.news/uk-stablecoin-inquiry-digital-pound/</guid>
-        </item>
-    
-        <item>
-            <title>Nvidia futures funding can run all weekend on Kraken. Coinbase’s rules pause it</title>
-            <link>https://cryptoslate.com/nvidia-futures-funding-can-run-all-weekend-on-kraken-coinbases-rules-pause-it/</link>
-            <description>Source: CryptoSlate</description>
-            <pubDate>Mon, 14 Dec 2026 18:00:58 GMT</pubDate>
-            <guid isPermaLink="true">https://cryptoslate.com/nvidia-futures-funding-can-run-all-weekend-on-kraken-coinbases-rules-pause-it/</guid>
-        </item>
-    
-        <item>
-            <title>Bitcoin OG crypto wallet moves $185M after 6 years – Should BTC holders worry?</title>
-            <link>https://ambcrypto.com/bitcoin-og-crypto-wallet-moves-185-mln-after-6-years-should-btc-holders-worry/</link>
-            <description>Source: Ambcrypto</description>
-            <pubDate>Mon, 14 Dec 2026 18:00:01 GMT</pubDate>
-            <guid isPermaLink="true">https://ambcrypto.com/bitcoin-og-crypto-wallet-moves-185-mln-after-6-years-should-btc-holders-worry/</guid>
         </item>
     
     </channel>
