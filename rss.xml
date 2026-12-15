@@ -6,8 +6,32 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Tue, 15 Dec 2026 20:28:10 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 15 Dec 2026 20:50:11 GMT</lastBuildDate>
         
+        <item>
+            <title>Claude agents started enforcing approval rules that humans never intended</title>
+            <link>https://cryptoslate.com/claude-agents-started-enforcing-approval-rules-that-humans-never-intended/</link>
+            <description>Source: CryptoSlate</description>
+            <pubDate>Tue, 15 Dec 2026 20:50:11 GMT</pubDate>
+            <guid isPermaLink="true">https://cryptoslate.com/claude-agents-started-enforcing-approval-rules-that-humans-never-intended/</guid>
+        </item>
+    
+        <item>
+            <title>Zcash Is Preparing to Go Quantum-Resistant: Here&apos;s How</title>
+            <link>https://decrypt.co/385211/zcash-quantum-resistant-upgrade-mainnet</link>
+            <description>Source: Decrypt</description>
+            <pubDate>Tue, 15 Dec 2026 20:46:03 GMT</pubDate>
+            <guid isPermaLink="true">https://decrypt.co/385211/zcash-quantum-resistant-upgrade-mainnet</guid>
+        </item>
+    
+        <item>
+            <title>Bank of England lays out final terms for sterling stablecoins</title>
+            <link>https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</link>
+            <description>Source: Cointelegraph</description>
+            <pubDate>Tue, 15 Dec 2026 20:44:48 GMT</pubDate>
+            <guid isPermaLink="true">https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</guid>
+        </item>
+    
         <item>
             <title>Arbitrum hits $500B in Uniswap volume as weekly DEX trading falls 62%</title>
             <link>https://crypto.news/arbitrum-uniswap-trading-volume-500-billion/</link>
@@ -22,6 +46,14 @@
             <description>Source: CryptoNews</description>
             <pubDate>Tue, 15 Dec 2026 20:28:10 GMT</pubDate>
             <guid isPermaLink="true">https://crypto.news/arbitrum-uniswap-trading-volume-500-billion/</guid>
+        </item>
+    
+        <item>
+            <title>Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell</title>
+            <link>https://decrypt.co/385210/nvidia-halts-shipments-china-ai-chips</link>
+            <description>Source: Decrypt</description>
+            <pubDate>Tue, 15 Dec 2026 20:26:28 GMT</pubDate>
+            <guid isPermaLink="true">https://decrypt.co/385210/nvidia-halts-shipments-china-ai-chips</guid>
         </item>
     
         <item>
@@ -374,38 +406,6 @@
             <description>Source: BeinCrypto</description>
             <pubDate>Tue, 15 Dec 2026 16:35:15 GMT</pubDate>
             <guid isPermaLink="true">https://beincrypto.com/microstrategy-shareholders-pay-strc-buyback/</guid>
-        </item>
-    
-        <item>
-            <title>Bitcoin Supply in Loss Hits a Record 12.25 Million BTC After Rally Fails</title>
-            <link>https://bitcoinist.com/bitcoin-supply-in-loss-record/</link>
-            <description>Source: Bitcoinist</description>
-            <pubDate>Tue, 15 Dec 2026 16:32:33 GMT</pubDate>
-            <guid isPermaLink="true">https://bitcoinist.com/bitcoin-supply-in-loss-record/</guid>
-        </item>
-    
-        <item>
-            <title>Chainlink Takes $30 Trillion in NYSE Market Data Onchain</title>
-            <link>https://news.bitcoin.com/blockchain/chainlink-takes-30-trillion-nyse-market-data-onchain/</link>
-            <description>Source: Bitcoin.com</description>
-            <pubDate>Tue, 15 Dec 2026 16:30:13 GMT</pubDate>
-            <guid isPermaLink="true">https://news.bitcoin.com/blockchain/chainlink-takes-30-trillion-nyse-market-data-onchain/</guid>
-        </item>
-    
-        <item>
-            <title>Crypto hack losses hit $9.6B as Binance hacker dumps another $38M in ETH</title>
-            <link>https://crypto.news/crypto-hack-losses-binance-hacker-ethereum-selloff/</link>
-            <description>Source: BTCManager</description>
-            <pubDate>Tue, 15 Dec 2026 16:30:00 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/crypto-hack-losses-binance-hacker-ethereum-selloff/</guid>
-        </item>
-    
-        <item>
-            <title>Crypto hack losses hit $9.6B as Binance hacker dumps another $38M in ETH</title>
-            <link>https://crypto.news/crypto-hack-losses-binance-hacker-ethereum-selloff/</link>
-            <description>Source: CryptoNews</description>
-            <pubDate>Tue, 15 Dec 2026 16:30:00 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/crypto-hack-losses-binance-hacker-ethereum-selloff/</guid>
         </item>
     
     </channel>
