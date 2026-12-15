@@ -572,7 +572,7 @@
     "lastmod": "2026-12-13T23:16:27.000Z"
   },
   "2026-12-14": {
-    "count": 116,
+    "count": 113,
     "sources": 14,
     "topSources": [
       [
@@ -593,17 +593,17 @@
       ],
       [
         "Ambcrypto",
-        8
+        7
       ]
     ],
     "topics": [
       [
-        "Price action",
-        14
-      ],
-      [
         "Stablecoins",
         13
+      ],
+      [
+        "Price action",
+        12
       ],
       [
         "Ethereum",
@@ -614,14 +614,14 @@
         8
       ],
       [
-        "XRP",
-        7
+        "ETFs",
+        6
       ]
     ],
     "lastmod": "2026-12-14T23:39:02.000Z"
   },
   "2026-12-15": {
-    "count": 104,
+    "count": 112,
     "sources": 15,
     "topSources": [
       [
@@ -633,22 +633,22 @@
         12
       ],
       [
+        "Cointelegraph",
+        10
+      ],
+      [
         "Bitcoin.com",
         10
       ],
       [
-        "CryptoSlate",
+        "Ambcrypto",
         9
-      ],
-      [
-        "Cointelegraph",
-        8
       ]
     ],
     "topics": [
       [
         "Price action",
-        21
+        22
       ],
       [
         "Quantum",
@@ -656,7 +656,7 @@
       ],
       [
         "Hacks / scams",
-        7
+        8
       ],
       [
         "Ethereum",
@@ -667,6 +667,6 @@
         6
       ]
     ],
-    "lastmod": "2026-12-15T12:59:34.000Z"
+    "lastmod": "2026-12-15T13:17:47.000Z"
   }
 }
