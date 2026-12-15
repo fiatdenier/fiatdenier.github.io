@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Tue, 15 Dec 2026 00:40:37 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 15 Dec 2026 01:00:00 GMT</lastBuildDate>
         
+        <item>
+            <title>Strategy Spends $2 Billion on Buybacks, Over 5x Its Bitcoin Purchases</title>
+            <link>https://news.bitcoin.com/finance/strategy-spends-2-billion-buybacks-over-5x-bitcoin-purchases/</link>
+            <description>Source: Bitcoin.com</description>
+            <pubDate>Tue, 15 Dec 2026 01:00:00 GMT</pubDate>
+            <guid isPermaLink="true">https://news.bitcoin.com/finance/strategy-spends-2-billion-buybacks-over-5x-bitcoin-purchases/</guid>
+        </item>
+    
         <item>
             <title>Etherscan confirms server exploitation as Ethereum users await answers on data exposure</title>
             <link>https://cryptoslate.com/etherscan-confirms-server-exploitation-as-ethereum-users-await-answers-on-data-exposure/</link>
@@ -398,14 +406,6 @@
             <description>Source: Decrypt</description>
             <pubDate>Mon, 14 Dec 2026 19:09:41 GMT</pubDate>
             <guid isPermaLink="true">https://decrypt.co/385085/dario-amodei-consults-horse-big-decisions-internet-having-field-day</guid>
-        </item>
-    
-        <item>
-            <title>EU banks push to keep MiCA’s stablecoin interest ban</title>
-            <link>https://crypto.news/eu-banks-mica-stablecoin-interest-ban/</link>
-            <description>Source: BTCManager</description>
-            <pubDate>Mon, 14 Dec 2026 19:07:33 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/eu-banks-mica-stablecoin-interest-ban/</guid>
         </item>
     
     </channel>
