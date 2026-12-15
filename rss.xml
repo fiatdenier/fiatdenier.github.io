@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Tue, 15 Dec 2026 03:10:25 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 15 Dec 2026 03:45:00 GMT</lastBuildDate>
         
+        <item>
+            <title>After Bitcoin Quantum Scare, Cloudflare CEO Says AI Is Making Internet Safer</title>
+            <link>https://beincrypto.com/cloudflare-ceo-bitcoin-quantum-scare-ai/</link>
+            <description>Source: BeinCrypto</description>
+            <pubDate>Tue, 15 Dec 2026 03:45:00 GMT</pubDate>
+            <guid isPermaLink="true">https://beincrypto.com/cloudflare-ceo-bitcoin-quantum-scare-ai/</guid>
+        </item>
+    
         <item>
             <title>Bitcoin home miners could bypass mining pools with a new proposal</title>
             <link>https://cryptoslate.com/bitcoin-home-miners-could-bypass-mining-pools-with-a-new-proposal/</link>
@@ -398,14 +406,6 @@
             <description>Source: Cointelegraph</description>
             <pubDate>Mon, 14 Dec 2026 20:08:57 GMT</pubDate>
             <guid isPermaLink="true">https://cointelegraph.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</guid>
-        </item>
-    
-        <item>
-            <title>Ethereum’s conviction split: Vitalik holds 224K ETH while the entry queue collapses</title>
-            <link>https://ambcrypto.com/ethereums-conviction-split-vitalik-holds-224k-eth-while-the-entry-queue-collapses/</link>
-            <description>Source: Ambcrypto</description>
-            <pubDate>Mon, 14 Dec 2026 20:00:05 GMT</pubDate>
-            <guid isPermaLink="true">https://ambcrypto.com/ethereums-conviction-split-vitalik-holds-224k-eth-while-the-entry-queue-collapses/</guid>
         </item>
     
     </channel>
