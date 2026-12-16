@@ -621,7 +621,7 @@
     "lastmod": "2026-12-14T23:39:02.000Z"
   },
   "2026-12-15": {
-    "count": 156,
+    "count": 154,
     "sources": 15,
     "topSources": [
       [
@@ -642,13 +642,13 @@
       ],
       [
         "Ambcrypto",
-        13
+        12
       ]
     ],
     "topics": [
       [
         "Price action",
-        31
+        30
       ],
       [
         "Ethereum",
@@ -663,38 +663,42 @@
         10
       ],
       [
-        "Stablecoins",
-        9
+        "ETFs",
+        8
       ]
     ],
     "lastmod": "2026-12-15T23:50:00.000Z"
   },
   "2026-12-16": {
-    "count": 19,
-    "sources": 6,
+    "count": 23,
+    "sources": 7,
     "topSources": [
       [
         "BeinCrypto",
         7
       ],
       [
-        "CryptoSlate",
-        3
-      ],
-      [
         "Ambcrypto",
-        3
+        4
       ],
       [
         "Bitcoin.com",
-        3
+        4
       ],
       [
         "Cointelegraph",
-        2
+        3
+      ],
+      [
+        "CryptoSlate",
+        3
       ]
     ],
     "topics": [
+      [
+        "Quantum",
+        4
+      ],
       [
         "Price action",
         4
@@ -704,14 +708,14 @@
         3
       ],
       [
-        "Quantum",
+        "Stablecoins",
         3
       ],
       [
-        "Stablecoins",
+        "ETFs",
         2
       ]
     ],
-    "lastmod": "2026-12-16T04:00:00.000Z"
+    "lastmod": "2026-12-16T04:32:00.000Z"
   }
 }
