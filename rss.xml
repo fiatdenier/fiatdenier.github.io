@@ -6,8 +6,24 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Wed, 16 Dec 2026 01:55:33 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 02:20:00 GMT</lastBuildDate>
         
+        <item>
+            <title>Which Blockchains Are Quantum-Ready: Grayscale Shows What’s Live</title>
+            <link>https://news.bitcoin.com/featured/which-blockchains-are-quantum-ready-grayscale-shows-whats-live/</link>
+            <description>Source: Bitcoin.com</description>
+            <pubDate>Wed, 16 Dec 2026 02:20:00 GMT</pubDate>
+            <guid isPermaLink="true">https://news.bitcoin.com/featured/which-blockchains-are-quantum-ready-grayscale-shows-whats-live/</guid>
+        </item>
+    
+        <item>
+            <title>Treasuries Outperforming Stocks as S&amp;P 500 Ratio Hits Lowest Since June</title>
+            <link>https://beincrypto.com/treasuries-outperforming-stocks-sp-500-ratio/</link>
+            <description>Source: BeinCrypto</description>
+            <pubDate>Wed, 16 Dec 2026 02:00:00 GMT</pubDate>
+            <guid isPermaLink="true">https://beincrypto.com/treasuries-outperforming-stocks-sp-500-ratio/</guid>
+        </item>
+    
         <item>
             <title>Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says</title>
             <link>https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</link>
@@ -22,6 +38,14 @@
             <description>Source: CryptoSlate</description>
             <pubDate>Wed, 16 Dec 2026 01:50:10 GMT</pubDate>
             <guid isPermaLink="true">https://cryptoslate.com/kraken-warns-liquidation-alerts-for-its-new-bitcoin-loans-may-come-too-late/</guid>
+        </item>
+    
+        <item>
+            <title>SEC staff let a proposed WisdomTree ETF trade its tokenized shares without an exchange listing</title>
+            <link>https://insidebitcoins.com/news/sec-staff-let-a-proposed-wisdomtree-etf-trade-its-tokenized-shares-without-an-exchange-listing</link>
+            <description>Source: InsideBitcoin</description>
+            <pubDate>Wed, 16 Dec 2026 01:45:26 GMT</pubDate>
+            <guid isPermaLink="true">https://insidebitcoins.com/news/sec-staff-let-a-proposed-wisdomtree-etf-trade-its-tokenized-shares-without-an-exchange-listing</guid>
         </item>
     
         <item>
@@ -382,30 +406,6 @@
             <description>Source: CryptoSlate</description>
             <pubDate>Tue, 15 Dec 2026 19:05:47 GMT</pubDate>
             <guid isPermaLink="true">https://cryptoslate.com/gpt-6-3-astra-just-proved-to-me-that-humans-are-still-relevant/</guid>
-        </item>
-    
-        <item>
-            <title>Solana DeFi exploits drain $427K as two protocols race to recover funds</title>
-            <link>https://crypto.news/solana-defi-exploits-lavarage-omnipair-427k/</link>
-            <description>Source: BTCManager</description>
-            <pubDate>Tue, 15 Dec 2026 19:02:07 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/solana-defi-exploits-lavarage-omnipair-427k/</guid>
-        </item>
-    
-        <item>
-            <title>Solana DeFi exploits drain $427K as two protocols race to recover funds</title>
-            <link>https://crypto.news/solana-defi-exploits-lavarage-omnipair-427k/</link>
-            <description>Source: CryptoNews</description>
-            <pubDate>Tue, 15 Dec 2026 19:02:07 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/solana-defi-exploits-lavarage-omnipair-427k/</guid>
-        </item>
-    
-        <item>
-            <title>NCA pushes 3 demands that could reshape U.S. crypto exchanges</title>
-            <link>https://ambcrypto.com/nca-pushes-3-demands-that-could-reshape-u-s-crypto-exchanges/</link>
-            <description>Source: Ambcrypto</description>
-            <pubDate>Tue, 15 Dec 2026 19:00:39 GMT</pubDate>
-            <guid isPermaLink="true">https://ambcrypto.com/nca-pushes-3-demands-that-could-reshape-u-s-crypto-exchanges/</guid>
         </item>
     
     </channel>

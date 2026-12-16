@@ -621,7 +621,7 @@
     "lastmod": "2026-12-14T23:39:02.000Z"
   },
   "2026-12-15": {
-    "count": 166,
+    "count": 164,
     "sources": 15,
     "topSources": [
       [
@@ -670,9 +670,17 @@
     "lastmod": "2026-12-15T23:50:00.000Z"
   },
   "2026-12-16": {
-    "count": 7,
-    "sources": 6,
+    "count": 10,
+    "sources": 7,
     "topSources": [
+      [
+        "Bitcoin.com",
+        2
+      ],
+      [
+        "BeinCrypto",
+        2
+      ],
       [
         "CryptoSlate",
         2
@@ -682,28 +690,24 @@
         1
       ],
       [
-        "Bitcoin.com",
-        1
-      ],
-      [
-        "BeinCrypto",
-        1
-      ],
-      [
-        "Ambcrypto",
+        "InsideBitcoin",
         1
       ]
     ],
     "topics": [
       [
+        "Quantum",
+        3
+      ],
+      [
         "Price action",
         3
       ],
       [
-        "Quantum",
+        "ETFs",
         2
       ]
     ],
-    "lastmod": "2026-12-16T01:55:33.000Z"
+    "lastmod": "2026-12-16T02:20:00.000Z"
   }
 }
