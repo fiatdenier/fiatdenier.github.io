@@ -6,8 +6,32 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Wed, 16 Dec 2026 05:18:19 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 05:46:37 GMT</lastBuildDate>
         
+        <item>
+            <title>Ethereum Futures Buying on Binance Plunges 50% to a Four Month Low</title>
+            <link>https://www.newsbtc.com/altcoin-news/ethereum-futures-buy-volume-binance/</link>
+            <description>Source: NewsBTC</description>
+            <pubDate>Wed, 16 Dec 2026 05:46:37 GMT</pubDate>
+            <guid isPermaLink="true">https://www.newsbtc.com/altcoin-news/ethereum-futures-buy-volume-binance/</guid>
+        </item>
+    
+        <item>
+            <title>Stablecoin Adoption: Ethereum Activity Holds Up Despite a 41% Drop in Circulation</title>
+            <link>https://bitcoinist.com/stablecoin-adoption-ethereum-activity/</link>
+            <description>Source: Bitcoinist</description>
+            <pubDate>Wed, 16 Dec 2026 05:45:18 GMT</pubDate>
+            <guid isPermaLink="true">https://bitcoinist.com/stablecoin-adoption-ethereum-activity/</guid>
+        </item>
+    
+        <item>
+            <title>Bitcoin Lows From $170 to $15,500 Back Scaramucci’s Case for Holding</title>
+            <link>https://news.bitcoin.com/featured/bitcoin-lows-from-170-to-15-500-back-scaramuccis-case-for-holding/</link>
+            <description>Source: Bitcoin.com</description>
+            <pubDate>Wed, 16 Dec 2026 05:30:00 GMT</pubDate>
+            <guid isPermaLink="true">https://news.bitcoin.com/featured/bitcoin-lows-from-170-to-15-500-back-scaramuccis-case-for-holding/</guid>
+        </item>
+    
         <item>
             <title>Peter Schiff Predicts Bitcoin Price Crash to $25,000 Before 2027</title>
             <link>https://bitcoinist.com/peter-schiff-bitcoin-price-25000/</link>
@@ -382,30 +406,6 @@
             <description>Source: BTCManager</description>
             <pubDate>Tue, 15 Dec 2026 21:01:40 GMT</pubDate>
             <guid isPermaLink="true">https://crypto.news/ethereum-glamsterdam-upgrade-hoodi-testnet/</guid>
-        </item>
-    
-        <item>
-            <title>Ethereum’s Glamsterdam upgrade reaches final testnet with January in sight</title>
-            <link>https://crypto.news/ethereum-glamsterdam-upgrade-hoodi-testnet/</link>
-            <description>Source: CryptoNews</description>
-            <pubDate>Tue, 15 Dec 2026 21:01:40 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/ethereum-glamsterdam-upgrade-hoodi-testnet/</guid>
-        </item>
-    
-        <item>
-            <title>BNB Chain unveils dual-space Layer 1 privacy whitepaper – Why it matters</title>
-            <link>https://ambcrypto.com/bnb-chain-unveils-dual-space-layer-1-privacy-whitepaper-why-it-matters/</link>
-            <description>Source: Ambcrypto</description>
-            <pubDate>Tue, 15 Dec 2026 21:00:23 GMT</pubDate>
-            <guid isPermaLink="true">https://ambcrypto.com/bnb-chain-unveils-dual-space-layer-1-privacy-whitepaper-why-it-matters/</guid>
-        </item>
-    
-        <item>
-            <title>Claude agents started enforcing approval rules that humans never intended</title>
-            <link>https://cryptoslate.com/claude-agents-started-enforcing-approval-rules-that-humans-never-intended/</link>
-            <description>Source: CryptoSlate</description>
-            <pubDate>Tue, 15 Dec 2026 20:50:11 GMT</pubDate>
-            <guid isPermaLink="true">https://cryptoslate.com/claude-agents-started-enforcing-approval-rules-that-humans-never-intended/</guid>
         </item>
     
     </channel>
