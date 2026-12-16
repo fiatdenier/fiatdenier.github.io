@@ -621,7 +621,7 @@
     "lastmod": "2026-12-14T23:39:02.000Z"
   },
   "2026-12-15": {
-    "count": 168,
+    "count": 166,
     "sources": 15,
     "topSources": [
       [
@@ -663,10 +663,47 @@
         10
       ],
       [
-        "ETFs",
+        "Strategy / Saylor",
         9
       ]
     ],
     "lastmod": "2026-12-15T23:50:00.000Z"
+  },
+  "2026-12-16": {
+    "count": 7,
+    "sources": 6,
+    "topSources": [
+      [
+        "CryptoSlate",
+        2
+      ],
+      [
+        "Cointelegraph",
+        1
+      ],
+      [
+        "Bitcoin.com",
+        1
+      ],
+      [
+        "BeinCrypto",
+        1
+      ],
+      [
+        "Ambcrypto",
+        1
+      ]
+    ],
+    "topics": [
+      [
+        "Price action",
+        3
+      ],
+      [
+        "Quantum",
+        2
+      ]
+    ],
+    "lastmod": "2026-12-16T01:55:33.000Z"
   }
 }
