@@ -6,8 +6,24 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Wed, 16 Dec 2026 00:55:17 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 01:20:00 GMT</lastBuildDate>
         
+        <item>
+            <title>Iran’s Parliament Approves Seizure of Illegally Mined Cryptocurrency</title>
+            <link>https://news.bitcoin.com/mining/irans-parliament-approves-seizure-illegally-mined-cryptocurrency/</link>
+            <description>Source: Bitcoin.com</description>
+            <pubDate>Wed, 16 Dec 2026 01:20:00 GMT</pubDate>
+            <guid isPermaLink="true">https://news.bitcoin.com/mining/irans-parliament-approves-seizure-illegally-mined-cryptocurrency/</guid>
+        </item>
+    
+        <item>
+            <title>Crypto theft surges 210% in 2026 as hackers steal nearly $9B – Report</title>
+            <link>https://ambcrypto.com/crypto-theft-surges-210-in-2026-as-hackers-steal-nearly-9b-report/</link>
+            <description>Source: Ambcrypto</description>
+            <pubDate>Wed, 16 Dec 2026 01:00:03 GMT</pubDate>
+            <guid isPermaLink="true">https://ambcrypto.com/crypto-theft-surges-210-in-2026-as-hackers-steal-nearly-9b-report/</guid>
+        </item>
+    
         <item>
             <title>Bitcoin Struggles Near $45K as Price Risks Deepening Losses</title>
             <link>https://crypto-economy.com/bitcoin-struggles-near-45k-as-price-risks-deepening-losses/</link>
@@ -390,22 +406,6 @@
             <description>Source: BTCManager</description>
             <pubDate>Tue, 15 Dec 2026 18:45:43 GMT</pubDate>
             <guid isPermaLink="true">https://crypto.news/okx-ceo-post-quantum-security-wallet-migration/</guid>
-        </item>
-    
-        <item>
-            <title>OKX US CEO reveals how the exchange is preparing for quantum attacks</title>
-            <link>https://crypto.news/okx-ceo-post-quantum-security-wallet-migration/</link>
-            <description>Source: CryptoNews</description>
-            <pubDate>Tue, 15 Dec 2026 18:45:43 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/okx-ceo-post-quantum-security-wallet-migration/</guid>
-        </item>
-    
-        <item>
-            <title>Tether CEO Paolo Ardoino Hits Back at FT Over Russian USDT Report</title>
-            <link>https://cryptopotato.com/tether-ceo-paolo-ardoino-hits-back-at-ft-over-russian-usdt-report/</link>
-            <description>Source: CryptoPotato</description>
-            <pubDate>Tue, 15 Dec 2026 18:35:25 GMT</pubDate>
-            <guid isPermaLink="true">https://cryptopotato.com/tether-ceo-paolo-ardoino-hits-back-at-ft-over-russian-usdt-report/</guid>
         </item>
     
     </channel>
