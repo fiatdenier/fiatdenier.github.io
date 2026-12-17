@@ -6,8 +6,24 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Thu, 17 Dec 2026 02:30:00 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 03:03:08 GMT</lastBuildDate>
         
+        <item>
+            <title>Benjamin Cowen&apos;s No-CEO Case for Bitcoin Faces a 1.1 Million BTC Test</title>
+            <link>https://beincrypto.com/benjamin-cowen-bitcoin-quantum-test/</link>
+            <description>Source: BeinCrypto</description>
+            <pubDate>Thu, 17 Dec 2026 03:03:08 GMT</pubDate>
+            <guid isPermaLink="true">https://beincrypto.com/benjamin-cowen-bitcoin-quantum-test/</guid>
+        </item>
+    
+        <item>
+            <title>Coinbase adds 57 stock perps as it looks to close its derivatives gap</title>
+            <link>https://ambcrypto.com/coinbase-adds-57-stock-perps-as-it-looks-to-close-its-derivatives-gap/</link>
+            <description>Source: Ambcrypto</description>
+            <pubDate>Thu, 17 Dec 2026 03:00:07 GMT</pubDate>
+            <guid isPermaLink="true">https://ambcrypto.com/coinbase-adds-57-stock-perps-as-it-looks-to-close-its-derivatives-gap/</guid>
+        </item>
+    
         <item>
             <title>Bitcoin Could Crash to $25K Within Weeks, Peter Schiff Warns of ‘Real Risk’</title>
             <link>https://news.bitcoin.com/market-updates/bitcoin-could-crash-to-25k-within-weeks-peter-schiff-warns-of-real-risk/</link>
@@ -390,22 +406,6 @@
             <description>Source: BTCManager</description>
             <pubDate>Wed, 16 Dec 2026 19:06:45 GMT</pubDate>
             <guid isPermaLink="true">https://crypto.news/sherrod-brown-senate-agriculture-crypto-bill/</guid>
-        </item>
-    
-        <item>
-            <title>Sherrod Brown wins Senate Ag chair race as crypto bill faces reset</title>
-            <link>https://crypto.news/sherrod-brown-senate-agriculture-crypto-bill/</link>
-            <description>Source: CryptoNews</description>
-            <pubDate>Wed, 16 Dec 2026 19:06:45 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/sherrod-brown-senate-agriculture-crypto-bill/</guid>
-        </item>
-    
-        <item>
-            <title>Chainlink just put NYSE data on-chain: LINK is still 70% below its ATH</title>
-            <link>https://ambcrypto.com/chainlink-just-put-nyse-data-on-chain-link-is-still-70-below-its-ath/</link>
-            <description>Source: Ambcrypto</description>
-            <pubDate>Wed, 16 Dec 2026 19:00:03 GMT</pubDate>
-            <guid isPermaLink="true">https://ambcrypto.com/chainlink-just-put-nyse-data-on-chain-link-is-still-70-below-its-ath/</guid>
         </item>
     
     </channel>
