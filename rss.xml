@@ -6,8 +6,32 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Thu, 17 Dec 2026 22:45:00 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 23:05:00 GMT</lastBuildDate>
         
+        <item>
+            <title>DOJ Hits Jack Dorsey’s Block With $964 Million Criminal Resolution</title>
+            <link>https://news.bitcoin.com/regulation-and-legal/doj-charges-cash-app-operator-block-in-964-million-criminal-resolution/</link>
+            <description>Source: Bitcoin.com</description>
+            <pubDate>Thu, 17 Dec 2026 23:05:00 GMT</pubDate>
+            <guid isPermaLink="true">https://news.bitcoin.com/regulation-and-legal/doj-charges-cash-app-operator-block-in-964-million-criminal-resolution/</guid>
+        </item>
+    
+        <item>
+            <title>There’s a $278M Bitcoin buy wall between $38K and $41K – The largest in 4 months</title>
+            <link>https://ambcrypto.com/theres-a-278m-bitcoin-buy-wall-between-38k-and-41k-the-largest-in-4-months/</link>
+            <description>Source: Ambcrypto</description>
+            <pubDate>Thu, 17 Dec 2026 23:00:35 GMT</pubDate>
+            <guid isPermaLink="true">https://ambcrypto.com/theres-a-278m-bitcoin-buy-wall-between-38k-and-41k-the-largest-in-4-months/</guid>
+        </item>
+    
+        <item>
+            <title>Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor</title>
+            <link>https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach</link>
+            <description>Source: Decrypt</description>
+            <pubDate>Thu, 17 Dec 2026 22:59:41 GMT</pubDate>
+            <guid isPermaLink="true">https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach</guid>
+        </item>
+    
         <item>
             <title>SEC Staff Clarifies Securities Rules for Onchain Lending Pools, but Legal Risks Remain</title>
             <link>https://news.bitcoin.com/regulation-and-legal/sec-staff-clarifies-securities-rules-onchain-lending-pools-legal-risks-remain/</link>
@@ -382,30 +406,6 @@
             <description>Source: BTCManager</description>
             <pubDate>Thu, 17 Dec 2026 17:44:10 GMT</pubDate>
             <guid isPermaLink="true">https://crypto.news/eigenlayer-end-eigen-issuance-ai-pivot/</guid>
-        </item>
-    
-        <item>
-            <title>EigenLayer moves to end EIGEN issuance as Eigen Labs bets on AI</title>
-            <link>https://crypto.news/eigenlayer-end-eigen-issuance-ai-pivot/</link>
-            <description>Source: CryptoNews</description>
-            <pubDate>Thu, 17 Dec 2026 17:44:10 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/eigenlayer-end-eigen-issuance-ai-pivot/</guid>
-        </item>
-    
-        <item>
-            <title>Bitcoin holds above $45K as tech stocks rally, ECB raises rates</title>
-            <link>https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</link>
-            <description>Source: Cointelegraph</description>
-            <pubDate>Thu, 17 Dec 2026 17:35:38 GMT</pubDate>
-            <guid isPermaLink="true">https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</guid>
-        </item>
-    
-        <item>
-            <title>FASB targets crypto lending and wrapped tokens in new reporting overhaul</title>
-            <link>https://crypto.news/fasb-crypto-lending-wrapped-token-reporting/</link>
-            <description>Source: BTCManager</description>
-            <pubDate>Thu, 17 Dec 2026 17:30:17 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/fasb-crypto-lending-wrapped-token-reporting/</guid>
         </item>
     
     </channel>

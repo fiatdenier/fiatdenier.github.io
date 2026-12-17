@@ -670,7 +670,7 @@
     "lastmod": "2026-12-15T23:22:35.000Z"
   },
   "2026-12-16": {
-    "count": 76,
+    "count": 75,
     "sources": 13,
     "topSources": [
       [
@@ -686,18 +686,18 @@
         8
       ],
       [
-        "Ambcrypto",
+        "BTCManager",
         7
       ],
       [
-        "BTCManager",
-        7
+        "Ambcrypto",
+        6
       ]
     ],
     "topics": [
       [
         "Price action",
-        11
+        10
       ],
       [
         "Strategy / Saylor",
@@ -719,7 +719,7 @@
     "lastmod": "2026-12-16T23:54:23.000Z"
   },
   "2026-12-17": {
-    "count": 150,
+    "count": 152,
     "sources": 15,
     "topSources": [
       [
@@ -750,7 +750,7 @@
       ],
       [
         "Quantum",
-        20
+        19
       ],
       [
         "Ethereum",
@@ -765,6 +765,6 @@
         9
       ]
     ],
-    "lastmod": "2026-12-17T22:45:00.000Z"
+    "lastmod": "2026-12-17T23:05:00.000Z"
   }
 }
