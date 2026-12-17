@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Thu, 17 Dec 2026 03:55:00 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 04:30:00 GMT</lastBuildDate>
         
+        <item>
+            <title>Evernorth’s XRP Holdings Top 500 Million as Active Management Begins</title>
+            <link>https://news.bitcoin.com/featured/evernorths-xrp-holdings-top-500-million-as-active-management-begins/</link>
+            <description>Source: Bitcoin.com</description>
+            <pubDate>Thu, 17 Dec 2026 04:30:00 GMT</pubDate>
+            <guid isPermaLink="true">https://news.bitcoin.com/featured/evernorths-xrp-holdings-top-500-million-as-active-management-begins/</guid>
+        </item>
+    
         <item>
             <title>Zcash NU8 Quantum Upgrade Just Went Live. What Will It Do?</title>
             <link>https://beincrypto.com/zcash-nu8-quantum-upgrade-live/</link>
@@ -398,14 +406,6 @@
             <description>Source: Decrypt</description>
             <pubDate>Wed, 16 Dec 2026 19:17:12 GMT</pubDate>
             <guid isPermaLink="true">https://decrypt.co/385253/cathie-wood-buys-dip-again-ark-16m-coinbase-circle</guid>
-        </item>
-    
-        <item>
-            <title>Gold, Bitcoin Face First Triple Rate Hike on Record, and One Bank Could Still Spoil It</title>
-            <link>https://beincrypto.com/triple-rate-hike-bitcoin-gold-silver/</link>
-            <description>Source: BeinCrypto</description>
-            <pubDate>Wed, 16 Dec 2026 19:09:29 GMT</pubDate>
-            <guid isPermaLink="true">https://beincrypto.com/triple-rate-hike-bitcoin-gold-silver/</guid>
         </item>
     
     </channel>
