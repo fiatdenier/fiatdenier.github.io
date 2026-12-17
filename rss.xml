@@ -6,8 +6,40 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Thu, 17 Dec 2026 22:28:38 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 22:45:00 GMT</lastBuildDate>
         
+        <item>
+            <title>SEC Staff Clarifies Securities Rules for Onchain Lending Pools, but Legal Risks Remain</title>
+            <link>https://news.bitcoin.com/regulation-and-legal/sec-staff-clarifies-securities-rules-onchain-lending-pools-legal-risks-remain/</link>
+            <description>Source: Bitcoin.com</description>
+            <pubDate>Thu, 17 Dec 2026 22:45:00 GMT</pubDate>
+            <guid isPermaLink="true">https://news.bitcoin.com/regulation-and-legal/sec-staff-clarifies-securities-rules-onchain-lending-pools-legal-risks-remain/</guid>
+        </item>
+    
+        <item>
+            <title>Jack Dorsey&apos;s Block to Pay Nearly $1 Billion Over Cash App&apos;s Money-Laundering Failures</title>
+            <link>https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures</link>
+            <description>Source: Decrypt</description>
+            <pubDate>Thu, 17 Dec 2026 22:41:13 GMT</pubDate>
+            <guid isPermaLink="true">https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures</guid>
+        </item>
+    
+        <item>
+            <title>Solana’s inflation overhaul could cut staking issuance rewards by 22% over three years</title>
+            <link>https://cryptoslate.com/solanas-inflation-overhaul-could-cut-staking-issuance-rewards-by-22-over-three-years/</link>
+            <description>Source: CryptoSlate</description>
+            <pubDate>Thu, 17 Dec 2026 22:40:30 GMT</pubDate>
+            <guid isPermaLink="true">https://cryptoslate.com/solanas-inflation-overhaul-could-cut-staking-issuance-rewards-by-22-over-three-years/</guid>
+        </item>
+    
+        <item>
+            <title>US Democrats Put ‘Anti-Crypto Army’ in Charge of Key Committees</title>
+            <link>https://cryptopotato.com/us-democrats-put-anti-crypto-army-in-charge-of-key-committees/</link>
+            <description>Source: CryptoPotato</description>
+            <pubDate>Thu, 17 Dec 2026 22:37:14 GMT</pubDate>
+            <guid isPermaLink="true">https://cryptopotato.com/us-democrats-put-anti-crypto-army-in-charge-of-key-committees/</guid>
+        </item>
+    
         <item>
             <title>Nic Carter: Cryptography’s Golden Age Is Ending</title>
             <link>https://blockonomi.com/nic-carter-cryptographys-golden-age-is-ending/</link>
@@ -374,38 +406,6 @@
             <description>Source: BTCManager</description>
             <pubDate>Thu, 17 Dec 2026 17:30:17 GMT</pubDate>
             <guid isPermaLink="true">https://crypto.news/fasb-crypto-lending-wrapped-token-reporting/</guid>
-        </item>
-    
-        <item>
-            <title>FASB targets crypto lending and wrapped tokens in new reporting overhaul</title>
-            <link>https://crypto.news/fasb-crypto-lending-wrapped-token-reporting/</link>
-            <description>Source: CryptoNews</description>
-            <pubDate>Thu, 17 Dec 2026 17:30:17 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/fasb-crypto-lending-wrapped-token-reporting/</guid>
-        </item>
-    
-        <item>
-            <title>Ethereum Foundation Finds New Attack on Bitcoin and Ethereum Cryptography</title>
-            <link>https://cryptocoin.news/news/bitcoin/ethereum-foundation-finds-new-attack-on-bitcoin-and-ethereum-cryptography-220319/</link>
-            <description>Source: CryptoCoinNews</description>
-            <pubDate>Thu, 17 Dec 2026 17:14:00 GMT</pubDate>
-            <guid isPermaLink="true">https://cryptocoin.news/news/bitcoin/ethereum-foundation-finds-new-attack-on-bitcoin-and-ethereum-cryptography-220319/</guid>
-        </item>
-    
-        <item>
-            <title>Crypto lobby resets Washington strategy as Democrats take Congress</title>
-            <link>https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</link>
-            <description>Source: Cointelegraph</description>
-            <pubDate>Thu, 17 Dec 2026 17:12:06 GMT</pubDate>
-            <guid isPermaLink="true">https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</guid>
-        </item>
-    
-        <item>
-            <title>Ethereum Tops S&amp;P Blockchain Risk Test as 2 Key Networks Fall Behind</title>
-            <link>https://beincrypto.com/ethereum-blockchain-risk-score-sp-global-test/</link>
-            <description>Source: BeinCrypto</description>
-            <pubDate>Thu, 17 Dec 2026 17:11:35 GMT</pubDate>
-            <guid isPermaLink="true">https://beincrypto.com/ethereum-blockchain-risk-score-sp-global-test/</guid>
         </item>
     
     </channel>
