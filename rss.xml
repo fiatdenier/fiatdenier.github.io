@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Thu, 17 Dec 2026 03:03:08 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 03:55:00 GMT</lastBuildDate>
         
+        <item>
+            <title>Zcash NU8 Quantum Upgrade Just Went Live. What Will It Do?</title>
+            <link>https://beincrypto.com/zcash-nu8-quantum-upgrade-live/</link>
+            <description>Source: BeinCrypto</description>
+            <pubDate>Thu, 17 Dec 2026 03:55:00 GMT</pubDate>
+            <guid isPermaLink="true">https://beincrypto.com/zcash-nu8-quantum-upgrade-live/</guid>
+        </item>
+    
         <item>
             <title>Benjamin Cowen&apos;s No-CEO Case for Bitcoin Faces a 1.1 Million BTC Test</title>
             <link>https://beincrypto.com/benjamin-cowen-bitcoin-quantum-test/</link>
@@ -398,14 +406,6 @@
             <description>Source: BeinCrypto</description>
             <pubDate>Wed, 16 Dec 2026 19:09:29 GMT</pubDate>
             <guid isPermaLink="true">https://beincrypto.com/triple-rate-hike-bitcoin-gold-silver/</guid>
-        </item>
-    
-        <item>
-            <title>Sherrod Brown wins Senate Ag chair race as crypto bill faces reset</title>
-            <link>https://crypto.news/sherrod-brown-senate-agriculture-crypto-bill/</link>
-            <description>Source: BTCManager</description>
-            <pubDate>Wed, 16 Dec 2026 19:06:45 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/sherrod-brown-senate-agriculture-crypto-bill/</guid>
         </item>
     
     </channel>
