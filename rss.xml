@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Thu, 17 Dec 2026 01:15:00 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 01:50:27 GMT</lastBuildDate>
         
+        <item>
+            <title>New AI Research Challenges Bitcoin Encryption, but Experts See No Threat</title>
+            <link>https://beincrypto.com/ai-research-bitcoin-encryption-breakthrough/</link>
+            <description>Source: BeinCrypto</description>
+            <pubDate>Thu, 17 Dec 2026 01:50:27 GMT</pubDate>
+            <guid isPermaLink="true">https://beincrypto.com/ai-research-bitcoin-encryption-breakthrough/</guid>
+        </item>
+    
         <item>
             <title>US Targets Telecom Firm Accused of Powering Crypto Scam Compounds in Myanmar</title>
             <link>https://news.bitcoin.com/regulation-and-legal/us-targets-telecom-firm-accused-of-powering-crypto-scam-compounds-in-myanmar/</link>
@@ -398,14 +406,6 @@
             <description>Source: CryptoEconomy</description>
             <pubDate>Wed, 16 Dec 2026 18:52:11 GMT</pubDate>
             <guid isPermaLink="true">https://crypto-economy.com/wallets-linked-to-strategy-transfer-26967-btc-worth-1-18-billion/</guid>
-        </item>
-    
-        <item>
-            <title>Bitcoin Quantum Debate: Scaramucci Outlines Two Price Scenarios</title>
-            <link>https://blockonomi.com/bitcoin-quantum-debate-scaramucci-outlines-two-price-scenarios/</link>
-            <description>Source: Blockonomi</description>
-            <pubDate>Wed, 16 Dec 2026 18:48:48 GMT</pubDate>
-            <guid isPermaLink="true">https://blockonomi.com/bitcoin-quantum-debate-scaramucci-outlines-two-price-scenarios/</guid>
         </item>
     
     </channel>
