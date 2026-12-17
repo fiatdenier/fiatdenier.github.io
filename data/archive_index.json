@@ -670,7 +670,7 @@
     "lastmod": "2026-12-15T23:22:35.000Z"
   },
   "2026-12-16": {
-    "count": 168,
+    "count": 166,
     "sources": 16,
     "topSources": [
       [
@@ -691,13 +691,13 @@
       ],
       [
         "BeinCrypto",
-        12
+        11
       ]
     ],
     "topics": [
       [
         "Price action",
-        26
+        25
       ],
       [
         "Ethereum",
@@ -708,14 +708,42 @@
         12
       ],
       [
-        "ETFs",
+        "Strategy / Saylor",
         10
       ],
       [
-        "Strategy / Saylor",
+        "Stablecoins",
         10
       ]
     ],
     "lastmod": "2026-12-16T23:54:23.000Z"
+  },
+  "2026-12-17": {
+    "count": 6,
+    "sources": 6,
+    "topSources": [
+      [
+        "Bitcoin.com",
+        1
+      ],
+      [
+        "CryptoEconomy",
+        1
+      ],
+      [
+        "Ambcrypto",
+        1
+      ],
+      [
+        "Cointelegraph",
+        1
+      ],
+      [
+        "BeinCrypto",
+        1
+      ]
+    ],
+    "topics": [],
+    "lastmod": "2026-12-17T01:15:00.000Z"
   }
 }
