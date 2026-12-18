@@ -1,6 +1,54 @@
 {
   "articles": [
     {
+      "title": "Bitcoin Hashrate Near 1,000 EH/s Is Hiding a Mining Revenue Squeeze",
+      "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-hashrate-mining-revenue-pressure/",
+      "source": "NewsBTC",
+      "published_at": "Fri, 18 Dec 2026 08:25:23 +0000"
+    },
+    {
+      "title": "Scallop opens Sui perps beta with Nvidia, SpaceX and gold markets",
+      "url": "https://crypto.news/scallop-opens-sui-perps-beta-with-nvidia-spacex-and-gold-markets/",
+      "source": "BTCManager",
+      "published_at": "Fri, 18 Dec 2026 08:18:00 +0000"
+    },
+    {
+      "title": "Scallop opens Sui perps beta with Nvidia, SpaceX and gold markets",
+      "url": "https://crypto.news/scallop-opens-sui-perps-beta-with-nvidia-spacex-and-gold-markets/",
+      "source": "CryptoNews",
+      "published_at": "Fri, 18 Dec 2026 08:18:00 +0000"
+    },
+    {
+      "title": "$34.2 Billion in Stablecoins Sit on Binance Waiting for the Market to Turn",
+      "url": "https://bitcoinist.com/binance-stablecoin-reserves-63-percent/",
+      "source": "Bitcoinist",
+      "published_at": "Fri, 18 Dec 2026 08:16:08 +0000"
+    },
+    {
+      "title": "THORChain stops attempted Ethereum theft as attacker fails to profit",
+      "url": "https://crypto.news/thorchain-stops-ethereum-double-spend-attack/",
+      "source": "BTCManager",
+      "published_at": "Fri, 18 Dec 2026 08:02:01 +0000"
+    },
+    {
+      "title": "THORChain stops attempted Ethereum theft as attacker fails to profit",
+      "url": "https://crypto.news/thorchain-stops-ethereum-double-spend-attack/",
+      "source": "CryptoNews",
+      "published_at": "Fri, 18 Dec 2026 08:02:01 +0000"
+    },
+    {
+      "title": "$500M in crypto thefts stopped? Assessing Fireblocks’ latest claim!",
+      "url": "https://ambcrypto.com/500m-in-crypto-thefts-stopped-assessing-fireblocks-latest-claim/",
+      "source": "Ambcrypto",
+      "published_at": "Fri, 18 Dec 2026 08:00:19 +0000"
+    },
+    {
+      "title": "Cantor Fitzgerald denies CZ pardon role; SEC sees no evil in onchain lending",
+      "url": "https://coingeek.com/cantor-fitzgerald-denies-cz-pardon-role-sec-sees-no-evil-in-onchain-lending/",
+      "source": "CoinGeek",
+      "published_at": "Fri, 18 Dec 2026 08:00:00 +0000"
+    },
+    {
       "title": "Telos begins EVM recovery as Foundation absorbs 23 million TLOS in losses",
       "url": "https://crypto.news/telos-begins-evm-recovery-as-foundation-absorbs-23-million-tlos-in-losses/",
       "source": "BTCManager",
@@ -1207,30 +1255,6 @@
       "published_at": "Thu, 17 Dec 2026 07:25:48 +0000"
     },
     {
-      "title": "Binance custody firm seeks return of $1.17B in frozen USDC",
-      "url": "https://crypto.news/binance-custody-firm-seeks-return-of-1-17b-in-frozen-usdc/",
-      "source": "BTCManager",
-      "published_at": "Thu, 17 Dec 2026 07:06:16 +0000"
-    },
-    {
-      "title": "Binance custody firm seeks return of $1.17B in frozen USDC",
-      "url": "https://crypto.news/binance-custody-firm-seeks-return-of-1-17b-in-frozen-usdc/",
-      "source": "CryptoNews",
-      "published_at": "Thu, 17 Dec 2026 07:06:16 +0000"
-    },
-    {
-      "title": "China reveals $1M Bitcoin bribery case as official gets 11 years in prison",
-      "url": "https://crypto.news/china-official-bitcoin-bribery-money-laundering/",
-      "source": "BTCManager",
-      "published_at": "Thu, 17 Dec 2026 07:01:28 +0000"
-    },
-    {
-      "title": "China reveals $1M Bitcoin bribery case as official gets 11 years in prison",
-      "url": "https://crypto.news/china-official-bitcoin-bribery-money-laundering/",
-      "source": "CryptoNews",
-      "published_at": "Thu, 17 Dec 2026 07:01:28 +0000"
-    },
-    {
       "title": "Anthropic and how Solana is winning the tokenized stock race — Details!",
       "url": "https://ambcrypto.com/anthropic-and-how-solana-is-winning-the-tokenized-stock-race-details/",
       "source": "Ambcrypto",
@@ -1409,12 +1433,6 @@
       "url": "https://decrypt.co/385253/cathie-wood-buys-dip-again-ark-16m-coinbase-circle",
       "source": "Decrypt",
       "published_at": "Wed, 16 Dec 2026 19:17:12 +0000"
-    },
-    {
-      "title": "Chainlink just put NYSE data on-chain: LINK is still 70% below its ATH",
-      "url": "https://ambcrypto.com/chainlink-just-put-nyse-data-on-chain-link-is-still-70-below-its-ath/",
-      "source": "Ambcrypto",
-      "published_at": "Wed, 16 Dec 2026 19:00:03 +0000"
     },
     {
       "title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
@@ -1597,12 +1615,6 @@
       "published_at": "Wed, 16 Dec 2026 11:48:43 +0000"
     },
     {
-      "title": "Ethereum Whale Hit by $300M in Liquidations, Still Owes $115M",
-      "url": "https://bitcoinist.com/ethereum-whale-liquidation/",
-      "source": "Bitcoinist",
-      "published_at": "Wed, 16 Dec 2026 11:00:18 +0000"
-    },
-    {
       "title": "$2 Billion in Bitcoin Leaves Exchanges in the Biggest Weekly Outflow in a Year",
       "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-exchange-outflows-open-interest/",
       "source": "NewsBTC",
@@ -1645,22 +1657,10 @@
       "published_at": "Wed, 16 Dec 2026 08:34:04 +0000"
     },
     {
-      "title": "US crypto hopes, dreams turn to nightmares in 2026",
-      "url": "https://coingeek.com/us-crypto-hopes-dreams-turn-to-nightmares-in-2026/",
-      "source": "CoinGeek",
-      "published_at": "Wed, 16 Dec 2026 08:00:00 +0000"
-    },
-    {
       "title": "Bitcoin Could Fall to $30K in Deep Bear Case, Analyst Warns",
       "url": "https://cryptopotato.com/bitcoin-could-fall-to-30k-in-deep-bear-case-analyst-warns/",
       "source": "CryptoPotato",
       "published_at": "Wed, 16 Dec 2026 07:10:29 +0000"
-    },
-    {
-      "title": "Ethereum Futures Buying on Binance Plunges 50% to a Four Month Low",
-      "url": "https://www.newsbtc.com/altcoin-news/ethereum-futures-buy-volume-binance/",
-      "source": "NewsBTC",
-      "published_at": "Wed, 16 Dec 2026 05:46:37 +0000"
     },
     {
       "title": "From 80% Drawdown to Potential $10: Analyst Maps XRP’s Multi-Year Roadmap",
