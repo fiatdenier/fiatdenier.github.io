@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Fri, 18 Dec 2026 01:15:00 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 01:45:14 GMT</lastBuildDate>
         
+        <item>
+            <title>Coinbase joins OKX in offering retail perpetual futures in Australia</title>
+            <link>https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</link>
+            <description>Source: Cointelegraph</description>
+            <pubDate>Fri, 18 Dec 2026 01:45:14 GMT</pubDate>
+            <guid isPermaLink="true">https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</guid>
+        </item>
+    
         <item>
             <title>S&amp;P Global Ranks Ethereum Lowest Risk Among 4 Major Blockchains</title>
             <link>https://news.bitcoin.com/blockchain/sp-global-ranks-ethereum-lowest-risk-among-4-major-blockchains/</link>
@@ -398,14 +406,6 @@
             <description>Source: Bitcoin.com</description>
             <pubDate>Thu, 17 Dec 2026 18:25:00 GMT</pubDate>
             <guid isPermaLink="true">https://news.bitcoin.com/bitcoin-etf/bitcoin-etf-outflows-hit-1-06b-holdings-sink-19-month-low/</guid>
-        </item>
-    
-        <item>
-            <title>Bitcoin’s 7.1 million exposed BTC: Why breaking one key could cost billions</title>
-            <link>https://crypto.news/bitcoin-quantum-risk-tangem-exposed-btc-attack-cost/</link>
-            <description>Source: BTCManager</description>
-            <pubDate>Thu, 17 Dec 2026 18:23:00 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/bitcoin-quantum-risk-tangem-exposed-btc-attack-cost/</guid>
         </item>
     
     </channel>
