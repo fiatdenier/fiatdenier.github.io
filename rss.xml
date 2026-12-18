@@ -6,8 +6,32 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Fri, 18 Dec 2026 02:37:28 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 03:30:54 GMT</lastBuildDate>
         
+        <item>
+            <title>Ethereum’s January upgrade could leave stETH balances temporarily out of sync with staking rewards</title>
+            <link>https://cryptoslate.com/ethereums-january-upgrade-could-leave-steth-balances-temporarily-out-of-sync-with-staking-rewards/</link>
+            <description>Source: CryptoSlate</description>
+            <pubDate>Fri, 18 Dec 2026 03:30:54 GMT</pubDate>
+            <guid isPermaLink="true">https://cryptoslate.com/ethereums-january-upgrade-could-leave-steth-balances-temporarily-out-of-sync-with-staking-rewards/</guid>
+        </item>
+    
+        <item>
+            <title>Ripple’s RLUSD Stablecoin Turns 2 — Here’s How It Reached $3 Billion</title>
+            <link>https://news.bitcoin.com/featured/ripples-rlusd-stablecoin-turns-2-heres-how-it-reached-3-billion/</link>
+            <description>Source: Bitcoin.com</description>
+            <pubDate>Fri, 18 Dec 2026 03:30:00 GMT</pubDate>
+            <guid isPermaLink="true">https://news.bitcoin.com/featured/ripples-rlusd-stablecoin-turns-2-heres-how-it-reached-3-billion/</guid>
+        </item>
+    
+        <item>
+            <title>Morgan Stanley&apos;s Toomey Calls Peak Pessimism While the Fed Projects More Hikes</title>
+            <link>https://beincrypto.com/toomey-peak-pessimism-markets-fed-hikes/</link>
+            <description>Source: BeinCrypto</description>
+            <pubDate>Fri, 18 Dec 2026 03:02:00 GMT</pubDate>
+            <guid isPermaLink="true">https://beincrypto.com/toomey-peak-pessimism-markets-fed-hikes/</guid>
+        </item>
+    
         <item>
             <title>Yardeni Says 1 More Fed Rate Hike May Be Enough, but Does the Fed Agree?</title>
             <link>https://beincrypto.com/yardeni-bullish-2027-fed-rate-hike/</link>
@@ -86,14 +110,6 @@
             <description>Source: BeinCrypto</description>
             <pubDate>Fri, 18 Dec 2026 01:00:00 GMT</pubDate>
             <guid isPermaLink="true">https://beincrypto.com/mercado-bitcoin-restores-crypto-withdrawals-after-49m-hack/</guid>
-        </item>
-    
-        <item>
-            <title>Bitcoin Breaks Above $46K, Triggering Massive Short Squeeze</title>
-            <link>https://crypto-economy.com/bitcoin-breaks-above-46k-triggering-massive-short-squeeze/</link>
-            <description>Source: CryptoEconomy</description>
-            <pubDate>Fri, 18 Dec 2026 00:31:02 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto-economy.com/bitcoin-breaks-above-46k-triggering-massive-short-squeeze/</guid>
         </item>
     
         <item>
@@ -390,22 +406,6 @@
             <description>Source: BTCManager</description>
             <pubDate>Thu, 17 Dec 2026 19:38:03 GMT</pubDate>
             <guid isPermaLink="true">https://crypto.news/whitebit-dubai-crypto-exchange-license-2027/</guid>
-        </item>
-    
-        <item>
-            <title>WhiteBIT wins Dubai crypto license as it eyes new global hub in 2027</title>
-            <link>https://crypto.news/whitebit-dubai-crypto-exchange-license-2027/</link>
-            <description>Source: CryptoNews</description>
-            <pubDate>Thu, 17 Dec 2026 19:38:03 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/whitebit-dubai-crypto-exchange-license-2027/</guid>
-        </item>
-    
-        <item>
-            <title>Ondo Perps taps Chainlink for 16 US stock markets as volume tops $36B</title>
-            <link>https://crypto.news/ondo-perps-chainlink-us-stock-perpetuals/</link>
-            <description>Source: BTCManager</description>
-            <pubDate>Thu, 17 Dec 2026 19:07:30 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/ondo-perps-chainlink-us-stock-perpetuals/</guid>
         </item>
     
     </channel>

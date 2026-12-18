@@ -719,8 +719,8 @@
     "lastmod": "2026-12-16T23:54:23.000Z"
   },
   "2026-12-17": {
-    "count": 143,
-    "sources": 15,
+    "count": 136,
+    "sources": 14,
     "topSources": [
       [
         "BTCManager",
@@ -739,7 +739,7 @@
         10
       ],
       [
-        "CryptoSlate",
+        "Decrypt",
         9
       ]
     ],
@@ -754,7 +754,7 @@
       ],
       [
         "Ethereum",
-        14
+        12
       ],
       [
         "Solana",
@@ -768,15 +768,19 @@
     "lastmod": "2026-12-17T23:50:43.000Z"
   },
   "2026-12-18": {
-    "count": 13,
-    "sources": 6,
+    "count": 15,
+    "sources": 5,
     "topSources": [
       [
         "BeinCrypto",
-        6
+        7
       ],
       [
         "Bitcoin.com",
+        3
+      ],
+      [
+        "CryptoSlate",
         2
       ],
       [
@@ -786,19 +790,19 @@
       [
         "Ambcrypto",
         1
-      ],
-      [
-        "CryptoSlate",
-        1
       ]
     ],
     "topics": [
       [
         "XRP",
-        2
+        3
       ],
       [
         "Federal Reserve",
+        3
+      ],
+      [
+        "Ethereum",
         2
       ],
       [
@@ -810,6 +814,6 @@
         2
       ]
     ],
-    "lastmod": "2026-12-18T02:37:28.000Z"
+    "lastmod": "2026-12-18T03:30:54.000Z"
   }
 }
