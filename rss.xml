@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Thu, 17 Dec 2026 23:05:00 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 23:50:43 GMT</lastBuildDate>
         
+        <item>
+            <title>Uphold’s new XRP yield product could leave users waiting days to recover their tokens</title>
+            <link>https://cryptoslate.com/upholds-new-xrp-yield-product-could-leave-users-waiting-days-to-recover-their-tokens/</link>
+            <description>Source: CryptoSlate</description>
+            <pubDate>Thu, 17 Dec 2026 23:50:43 GMT</pubDate>
+            <guid isPermaLink="true">https://cryptoslate.com/upholds-new-xrp-yield-product-could-leave-users-waiting-days-to-recover-their-tokens/</guid>
+        </item>
+    
         <item>
             <title>DOJ Hits Jack Dorsey’s Block With $964 Million Criminal Resolution</title>
             <link>https://news.bitcoin.com/regulation-and-legal/doj-charges-cash-app-operator-block-in-964-million-criminal-resolution/</link>
@@ -398,14 +406,6 @@
             <description>Source: CryptoSlate</description>
             <pubDate>Thu, 17 Dec 2026 17:50:20 GMT</pubDate>
             <guid isPermaLink="true">https://cryptoslate.com/eu-threatens-court-action-against-poland-and-romania-over-unfinished-crypto-rules/</guid>
-        </item>
-    
-        <item>
-            <title>EigenLayer moves to end EIGEN issuance as Eigen Labs bets on AI</title>
-            <link>https://crypto.news/eigenlayer-end-eigen-issuance-ai-pivot/</link>
-            <description>Source: BTCManager</description>
-            <pubDate>Thu, 17 Dec 2026 17:44:10 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/eigenlayer-end-eigen-issuance-ai-pivot/</guid>
         </item>
     
     </channel>
