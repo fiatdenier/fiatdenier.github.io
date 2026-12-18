@@ -6,8 +6,32 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Fri, 18 Dec 2026 18:59:02 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 19:14:34 GMT</lastBuildDate>
         
+        <item>
+            <title>Bitcoin whale wakes after 15 years to move $23M, but is it selling?</title>
+            <link>https://crypto.news/bitcoin-whale-moves-23m-btc-after-15-years/</link>
+            <description>Source: BTCManager</description>
+            <pubDate>Fri, 18 Dec 2026 19:14:34 GMT</pubDate>
+            <guid isPermaLink="true">https://crypto.news/bitcoin-whale-moves-23m-btc-after-15-years/</guid>
+        </item>
+    
+        <item>
+            <title>Bitcoin whale wakes after 15 years to move $23M, but is it selling?</title>
+            <link>https://crypto.news/bitcoin-whale-moves-23m-btc-after-15-years/</link>
+            <description>Source: CryptoNews</description>
+            <pubDate>Fri, 18 Dec 2026 19:14:34 GMT</pubDate>
+            <guid isPermaLink="true">https://crypto.news/bitcoin-whale-moves-23m-btc-after-15-years/</guid>
+        </item>
+    
+        <item>
+            <title>Ripple CTO David Schwartz Backs Open-Source Pioneer’s Attack on AI Coding Bans</title>
+            <link>https://cryptopotato.com/ripple-cto-david-schwartz-backs-open-source-pioneers-attack-on-ai-coding-bans/</link>
+            <description>Source: CryptoPotato</description>
+            <pubDate>Fri, 18 Dec 2026 19:06:16 GMT</pubDate>
+            <guid isPermaLink="true">https://cryptopotato.com/ripple-cto-david-schwartz-backs-open-source-pioneers-attack-on-ai-coding-bans/</guid>
+        </item>
+    
         <item>
             <title>Hydration clears exploit debt after $7 in collateral puts $9M at risk</title>
             <link>https://crypto.news/hydration-exploit-bad-debt-recovery/</link>
@@ -134,6 +158,14 @@
             <description>Source: Decrypt</description>
             <pubDate>Fri, 18 Dec 2026 17:08:44 GMT</pubDate>
             <guid isPermaLink="true">https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy</guid>
+        </item>
+    
+        <item>
+            <title>Hyperliquid is burning its supply faster than buyers are arriving — Where will this lead?</title>
+            <link>https://ambcrypto.com/hyperliquid-is-burning-its-supply-faster-than-buyers-are-arriving-where-will-this-lead/</link>
+            <description>Source: Ambcrypto</description>
+            <pubDate>Fri, 18 Dec 2026 17:00:42 GMT</pubDate>
+            <guid isPermaLink="true">https://ambcrypto.com/hyperliquid-is-burning-its-supply-faster-than-buyers-are-arriving-where-will-this-lead/</guid>
         </item>
     
         <item>
@@ -369,43 +401,11 @@
         </item>
     
         <item>
-            <title>Bitcoin’s Revised Cryptography Proposal Reignites Developer Debate</title>
-            <link>https://news.bitcoin.com/technology/bitcoins-revised-cryptography-proposal-reignites-developer-debate/</link>
-            <description>Source: Bitcoin.com</description>
-            <pubDate>Fri, 18 Dec 2026 14:45:00 GMT</pubDate>
-            <guid isPermaLink="true">https://news.bitcoin.com/technology/bitcoins-revised-cryptography-proposal-reignites-developer-debate/</guid>
-        </item>
-    
-        <item>
-            <title>Here’s what happened in crypto today</title>
-            <link>https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</link>
-            <description>Source: Cointelegraph</description>
-            <pubDate>Fri, 18 Dec 2026 14:43:56 GMT</pubDate>
-            <guid isPermaLink="true">https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</guid>
-        </item>
-    
-        <item>
-            <title>Bitget secures Dubai license for spot and margin crypto trading</title>
-            <link>https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</link>
-            <description>Source: Cointelegraph</description>
-            <pubDate>Fri, 18 Dec 2026 14:35:31 GMT</pubDate>
-            <guid isPermaLink="true">https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</guid>
-        </item>
-    
-        <item>
-            <title>Record $7.6 Trillion Options Expiry Hides a Big S&amp;P 500 Test Right After Christmas</title>
-            <link>https://beincrypto.com/record-options-expiration-december-31-risk/</link>
-            <description>Source: BeinCrypto</description>
-            <pubDate>Fri, 18 Dec 2026 14:28:59 GMT</pubDate>
-            <guid isPermaLink="true">https://beincrypto.com/record-options-expiration-december-31-risk/</guid>
-        </item>
-    
-        <item>
-            <title>How a Crypto Influencer Says He Lost 107 Bitcoin</title>
-            <link>https://beincrypto.com/how-crypto-influencer-lost-107-bitcoin/</link>
-            <description>Source: BeinCrypto</description>
-            <pubDate>Fri, 18 Dec 2026 14:21:22 GMT</pubDate>
-            <guid isPermaLink="true">https://beincrypto.com/how-crypto-influencer-lost-107-bitcoin/</guid>
+            <title>Bitcoin Realized Losses Hit 15-Year High as 1.49M BTC Goes Underwater: What’s Next?</title>
+            <link>https://blockonomi.com/bitcoin-realized-losses-hit-15-year-high-as-1-49m-btc-goes-underwater-whats-next/</link>
+            <description>Source: Blockonomi</description>
+            <pubDate>Fri, 18 Dec 2026 14:50:33 GMT</pubDate>
+            <guid isPermaLink="true">https://blockonomi.com/bitcoin-realized-losses-hit-15-year-high-as-1-49m-btc-goes-underwater-whats-next/</guid>
         </item>
     
     </channel>
