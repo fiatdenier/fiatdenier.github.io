@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Fri, 18 Dec 2026 22:40:07 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 23:10:00 GMT</lastBuildDate>
         
+        <item>
+            <title>Aave DAO Considers Proposal to Commit $53 Million to Close Deficit From April Exploit</title>
+            <link>https://news.bitcoin.com/altcoins/aave-dao-could-commit-53-million-close-deficit-april-exploit/</link>
+            <description>Source: Bitcoin.com</description>
+            <pubDate>Fri, 18 Dec 2026 23:10:00 GMT</pubDate>
+            <guid isPermaLink="true">https://news.bitcoin.com/altcoins/aave-dao-could-commit-53-million-close-deficit-april-exploit/</guid>
+        </item>
+    
         <item>
             <title>VanEck Calls Quantum Security Bitcoin’s Next Major Catalyst</title>
             <link>https://crypto-economy.com/vaneck-calls-quantum-security-bitcoins-next-major-catalyst/</link>
@@ -398,14 +406,6 @@
             <description>Source: Ambcrypto</description>
             <pubDate>Fri, 18 Dec 2026 17:00:42 GMT</pubDate>
             <guid isPermaLink="true">https://ambcrypto.com/hyperliquid-is-burning-its-supply-faster-than-buyers-are-arriving-where-will-this-lead/</guid>
-        </item>
-    
-        <item>
-            <title>Coinbase drops identity verification provider after customer data breach</title>
-            <link>https://crypto.news/coinbase-au10tix-customer-data-breach/</link>
-            <description>Source: BTCManager</description>
-            <pubDate>Fri, 18 Dec 2026 16:58:57 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/coinbase-au10tix-customer-data-breach/</guid>
         </item>
     
     </channel>
