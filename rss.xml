@@ -6,14 +6,30 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Fri, 18 Dec 2026 02:30:00 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 02:37:28 GMT</lastBuildDate>
         
+        <item>
+            <title>Yardeni Says 1 More Fed Rate Hike May Be Enough, but Does the Fed Agree?</title>
+            <link>https://beincrypto.com/yardeni-bullish-2027-fed-rate-hike/</link>
+            <description>Source: BeinCrypto</description>
+            <pubDate>Fri, 18 Dec 2026 02:37:28 GMT</pubDate>
+            <guid isPermaLink="true">https://beincrypto.com/yardeni-bullish-2027-fed-rate-hike/</guid>
+        </item>
+    
         <item>
             <title>XRP Bulls Get Flushed: Binance Leverage Hits Lowest Level in 2 Years</title>
             <link>https://news.bitcoin.com/market-updates/xrp-bulls-get-flushed-binance-leverage-hits-lowest-level-in-2-years/</link>
             <description>Source: Bitcoin.com</description>
             <pubDate>Fri, 18 Dec 2026 02:30:00 GMT</pubDate>
             <guid isPermaLink="true">https://news.bitcoin.com/market-updates/xrp-bulls-get-flushed-binance-leverage-hits-lowest-level-in-2-years/</guid>
+        </item>
+    
+        <item>
+            <title>Japan Core Inflation Hits 2.6% Before BOJ Hike: Will the Yen Recover?</title>
+            <link>https://beincrypto.com/japan-core-inflation-boj-rate-hike/</link>
+            <description>Source: BeinCrypto</description>
+            <pubDate>Fri, 18 Dec 2026 02:30:00 GMT</pubDate>
+            <guid isPermaLink="true">https://beincrypto.com/japan-core-inflation-boj-rate-hike/</guid>
         </item>
     
         <item>
@@ -390,22 +406,6 @@
             <description>Source: BTCManager</description>
             <pubDate>Thu, 17 Dec 2026 19:07:30 GMT</pubDate>
             <guid isPermaLink="true">https://crypto.news/ondo-perps-chainlink-us-stock-perpetuals/</guid>
-        </item>
-    
-        <item>
-            <title>Ondo Perps taps Chainlink for 16 US stock markets as volume tops $36B</title>
-            <link>https://crypto.news/ondo-perps-chainlink-us-stock-perpetuals/</link>
-            <description>Source: CryptoNews</description>
-            <pubDate>Thu, 17 Dec 2026 19:07:30 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/ondo-perps-chainlink-us-stock-perpetuals/</guid>
-        </item>
-    
-        <item>
-            <title>Ripple released 3.6 billion XRP during one of the token’s toughest years</title>
-            <link>https://cryptoslate.com/ripple-released-3-6-billion-xrp-during-one-of-the-tokens-toughest-years/</link>
-            <description>Source: CryptoSlate</description>
-            <pubDate>Thu, 17 Dec 2026 19:00:10 GMT</pubDate>
-            <guid isPermaLink="true">https://cryptoslate.com/ripple-released-3-6-billion-xrp-during-one-of-the-tokens-toughest-years/</guid>
         </item>
     
     </channel>
