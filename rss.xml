@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Sat, 19 Dec 2026 16:30:00 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 17:11:35 GMT</lastBuildDate>
         
+        <item>
+            <title>ETH Price Analysis: Ethereum Breaks Out, but a Heavy Supply Wall Is Waiting Overhead</title>
+            <link>https://cryptopotato.com/eth-price-analysis-ethereum-breaks-out-but-a-heavy-supply-wall-is-waiting-overhead/</link>
+            <description>Source: CryptoPotato</description>
+            <pubDate>Sat, 19 Dec 2026 17:11:35 GMT</pubDate>
+            <guid isPermaLink="true">https://cryptopotato.com/eth-price-analysis-ethereum-breaks-out-but-a-heavy-supply-wall-is-waiting-overhead/</guid>
+        </item>
+    
         <item>
             <title>What Is Hashcover? Inside Bitcoin’s Competing Quantum Defense Proposal</title>
             <link>https://news.bitcoin.com/technology/what-is-hashcover-inside-bitcoins-competing-quantum-defense-proposal/</link>
@@ -102,14 +110,6 @@
             <description>Source: BeinCrypto</description>
             <pubDate>Sat, 19 Dec 2026 13:09:36 GMT</pubDate>
             <guid isPermaLink="true">https://beincrypto.com/us-soldier-polymarket-maduro-bet-conviction/</guid>
-        </item>
-    
-        <item>
-            <title>Goldman Sachs Lifts US Recession Odds to 20% as Bitcoin Tops $47K</title>
-            <link>https://blockonomi.com/goldman-sachs-lifts-us-recession-odds-to-20-as-bitcoin-tops-47k/</link>
-            <description>Source: Blockonomi</description>
-            <pubDate>Sat, 19 Dec 2026 12:40:25 GMT</pubDate>
-            <guid isPermaLink="true">https://blockonomi.com/goldman-sachs-lifts-us-recession-odds-to-20-as-bitcoin-tops-47k/</guid>
         </item>
     
         <item>
@@ -273,14 +273,6 @@
         </item>
     
         <item>
-            <title>Bitcoin ETFs End Six-Day Outflow Streak as BTC Targets $50,000</title>
-            <link>https://blockonomi.com/bitcoin-etfs-end-six-day-outflow-streak-as-btc-targets-50000/</link>
-            <description>Source: Blockonomi</description>
-            <pubDate>Sat, 19 Dec 2026 08:29:08 GMT</pubDate>
-            <guid isPermaLink="true">https://blockonomi.com/bitcoin-etfs-end-six-day-outflow-streak-as-btc-targets-50000/</guid>
-        </item>
-    
-        <item>
             <title>Bitcoin miners face 15-year grid fees in Texas despite American Bitcoin’s pushback</title>
             <link>https://crypto.news/texas-bitcoin-miners-15-year-grid-fees/</link>
             <description>Source: BTCManager</description>
@@ -406,6 +398,14 @@
             <description>Source: Bitcoin.com</description>
             <pubDate>Sat, 19 Dec 2026 06:30:00 GMT</pubDate>
             <guid isPermaLink="true">https://news.bitcoin.com/exchanges/binance-sets-usdc-settled-futures-debut-for-gold-silver-and-stocks/</guid>
+        </item>
+    
+        <item>
+            <title>Crypto VC funding: Coinflow raises $42M, Copper targets up to $20M</title>
+            <link>https://crypto.news/crypto-vc-funding-coinflow-copper-december-19-2026/</link>
+            <description>Source: BTCManager</description>
+            <pubDate>Sat, 19 Dec 2026 06:22:03 GMT</pubDate>
+            <guid isPermaLink="true">https://crypto.news/crypto-vc-funding-coinflow-copper-december-19-2026/</guid>
         </item>
     
     </channel>
