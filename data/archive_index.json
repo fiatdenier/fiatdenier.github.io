@@ -768,8 +768,8 @@
     "lastmod": "2026-12-17T23:00:35.000Z"
   },
   "2026-12-18": {
-    "count": 138,
-    "sources": 13,
+    "count": 147,
+    "sources": 14,
     "topSources": [
       [
         "BTCManager",
@@ -795,11 +795,11 @@
     "topics": [
       [
         "Price action",
-        23
+        25
       ],
       [
         "Quantum",
-        15
+        16
       ],
       [
         "Ethereum",
@@ -817,9 +817,13 @@
     "lastmod": "2026-12-18T23:40:53.000Z"
   },
   "2026-12-19": {
-    "count": 8,
+    "count": 9,
     "sources": 3,
     "topSources": [
+      [
+        "Ambcrypto",
+        3
+      ],
       [
         "CryptoSlate",
         3
@@ -827,10 +831,6 @@
       [
         "Bitcoin.com",
         3
-      ],
-      [
-        "Ambcrypto",
-        2
       ]
     ],
     "topics": [
@@ -843,6 +843,6 @@
         2
       ]
     ],
-    "lastmod": "2026-12-19T03:30:01.000Z"
+    "lastmod": "2026-12-19T04:00:00.000Z"
   }
 }
