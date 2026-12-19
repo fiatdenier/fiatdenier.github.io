@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Sat, 19 Dec 2026 03:15:00 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 03:30:01 GMT</lastBuildDate>
         
+        <item>
+            <title>SEC staff’s new crypto lending position puts Aave and Morpho’s control over yields in focus</title>
+            <link>https://cryptoslate.com/sec-staffs-new-crypto-lending-position-puts-aave-and-morphos-control-over-yields-in-focus/</link>
+            <description>Source: CryptoSlate</description>
+            <pubDate>Sat, 19 Dec 2026 03:30:01 GMT</pubDate>
+            <guid isPermaLink="true">https://cryptoslate.com/sec-staffs-new-crypto-lending-position-puts-aave-and-morphos-control-over-yields-in-focus/</guid>
+        </item>
+    
         <item>
             <title>Binance Restricts Transfers With 16 Providers Under New EU Sanctions</title>
             <link>https://news.bitcoin.com/exchanges/binance-restricts-transfers-with-16-providers-under-new-eu-sanctions/</link>
@@ -73,14 +81,6 @@
         </item>
     
         <item>
-            <title>CryptoQuant Flags Record Surge in Bitcoin Realized Losses</title>
-            <link>https://crypto-economy.com/cryptoquant-flags-record-surge-in-bitcoin-realized-losses/</link>
-            <description>Source: CryptoEconomy</description>
-            <pubDate>Fri, 18 Dec 2026 23:31:01 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto-economy.com/cryptoquant-flags-record-surge-in-bitcoin-realized-losses/</guid>
-        </item>
-    
-        <item>
             <title>Aave DAO Considers Proposal to Commit $53 Million to Close Deficit From April Exploit</title>
             <link>https://news.bitcoin.com/altcoins/aave-dao-could-commit-53-million-close-deficit-april-exploit/</link>
             <description>Source: Bitcoin.com</description>
@@ -89,27 +89,11 @@
         </item>
     
         <item>
-            <title>VanEck Calls Quantum Security Bitcoin’s Next Major Catalyst</title>
-            <link>https://crypto-economy.com/vaneck-calls-quantum-security-bitcoins-next-major-catalyst/</link>
-            <description>Source: CryptoEconomy</description>
-            <pubDate>Fri, 18 Dec 2026 22:40:07 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto-economy.com/vaneck-calls-quantum-security-bitcoins-next-major-catalyst/</guid>
-        </item>
-    
-        <item>
             <title>Block estimated suspected unemployment fraud accounted for 15.4% of its Bitcoin profits in one quarter</title>
             <link>https://cryptoslate.com/block-estimated-suspected-unemployment-fraud-accounted-for-15-4-of-its-bitcoin-profits-in-one-quarter/</link>
             <description>Source: CryptoSlate</description>
             <pubDate>Fri, 18 Dec 2026 22:30:12 GMT</pubDate>
             <guid isPermaLink="true">https://cryptoslate.com/block-estimated-suspected-unemployment-fraud-accounted-for-15-4-of-its-bitcoin-profits-in-one-quarter/</guid>
-        </item>
-    
-        <item>
-            <title>Bitcoin Whale Moves Millions in BTC After 15 Years of Dormancy</title>
-            <link>https://crypto-economy.com/bitcoin-whale-moves-millions-in-btc-after-15-years-of-dormancy/</link>
-            <description>Source: CryptoEconomy</description>
-            <pubDate>Fri, 18 Dec 2026 22:30:05 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto-economy.com/bitcoin-whale-moves-millions-in-btc-after-15-years-of-dormancy/</guid>
         </item>
     
         <item>
@@ -158,14 +142,6 @@
             <description>Source: Decrypt</description>
             <pubDate>Fri, 18 Dec 2026 21:36:02 GMT</pubDate>
             <guid isPermaLink="true">https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea</guid>
-        </item>
-    
-        <item>
-            <title>Kevin O’Leary Warns Bitcoin Could Fall to $25K as Institutions Pull Back</title>
-            <link>https://crypto-economy.com/kevin-oleary-warns-bitcoin-could-fall-to-25k-as-institutions-pull-back/</link>
-            <description>Source: CryptoEconomy</description>
-            <pubDate>Fri, 18 Dec 2026 21:31:38 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto-economy.com/kevin-oleary-warns-bitcoin-could-fall-to-25k-as-institutions-pull-back/</guid>
         </item>
     
         <item>
@@ -406,6 +382,30 @@
             <description>Source: BTCManager</description>
             <pubDate>Fri, 18 Dec 2026 18:20:19 GMT</pubDate>
             <guid isPermaLink="true">https://crypto.news/bitcoin-price-weekly-analysis-50000-recovery/</guid>
+        </item>
+    
+        <item>
+            <title>Bitcoin price rebounds after 12.7% selloff: can BTC reclaim $50K?</title>
+            <link>https://crypto.news/bitcoin-price-weekly-analysis-50000-recovery/</link>
+            <description>Source: CryptoNews</description>
+            <pubDate>Fri, 18 Dec 2026 18:20:19 GMT</pubDate>
+            <guid isPermaLink="true">https://crypto.news/bitcoin-price-weekly-analysis-50000-recovery/</guid>
+        </item>
+    
+        <item>
+            <title>TRON and Axiym Launch TRON Payment Alliance to Scale Institutional Stablecoin Settlement</title>
+            <link>https://news.bitcoin.com/press-releases/tron-and-axiym-launch-tron-payment-alliance-to-scale-institutional-stablecoin-settlement/</link>
+            <description>Source: Bitcoin.com</description>
+            <pubDate>Fri, 18 Dec 2026 18:00:00 GMT</pubDate>
+            <guid isPermaLink="true">https://news.bitcoin.com/press-releases/tron-and-axiym-launch-tron-payment-alliance-to-scale-institutional-stablecoin-settlement/</guid>
+        </item>
+    
+        <item>
+            <title>Coinbase Drops Identity Verification Provider After Customer Data Breach</title>
+            <link>https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach</link>
+            <description>Source: Decrypt</description>
+            <pubDate>Fri, 18 Dec 2026 17:52:03 GMT</pubDate>
+            <guid isPermaLink="true">https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach</guid>
         </item>
     
     </channel>
