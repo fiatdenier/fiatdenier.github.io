@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Sat, 19 Dec 2026 15:53:29 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 16:00:05 GMT</lastBuildDate>
         
+        <item>
+            <title>Is Bitcoin’s Jump to $47K a Relief Bounce or Something Bigger? Analysts Weigh In</title>
+            <link>https://cryptopotato.com/is-bitcoins-jump-to-47k-a-relief-bounce-or-something-bigger-analysts-weigh-in/</link>
+            <description>Source: CryptoPotato</description>
+            <pubDate>Sat, 19 Dec 2026 16:00:05 GMT</pubDate>
+            <guid isPermaLink="true">https://cryptopotato.com/is-bitcoins-jump-to-47k-a-relief-bounce-or-something-bigger-analysts-weigh-in/</guid>
+        </item>
+    
         <item>
             <title>Why Bitcoin miner TeraWulf is offering $100 million toward Kentucky power bills</title>
             <link>https://cryptoslate.com/bitcoin-miner-terawulf-100-million-electricity-bills/</link>
@@ -38,6 +46,14 @@
             <description>Source: CryptoPotato</description>
             <pubDate>Sat, 19 Dec 2026 15:06:49 GMT</pubDate>
             <guid isPermaLink="true">https://cryptopotato.com/bitcoin-loses-ground-to-gold-as-chinese-demand-hits-a-multi-year-high/</guid>
+        </item>
+    
+        <item>
+            <title>Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027</title>
+            <link>https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027</link>
+            <description>Source: Decrypt</description>
+            <pubDate>Sat, 19 Dec 2026 15:01:03 GMT</pubDate>
+            <guid isPermaLink="true">https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027</guid>
         </item>
     
         <item>
@@ -390,22 +406,6 @@
             <description>Source: BTCManager</description>
             <pubDate>Sat, 19 Dec 2026 06:22:03 GMT</pubDate>
             <guid isPermaLink="true">https://crypto.news/crypto-vc-funding-coinflow-copper-december-19-2026/</guid>
-        </item>
-    
-        <item>
-            <title>Crypto VC funding: Coinflow raises $42M, Copper targets up to $20M</title>
-            <link>https://crypto.news/crypto-vc-funding-coinflow-copper-december-19-2026/</link>
-            <description>Source: CryptoNews</description>
-            <pubDate>Sat, 19 Dec 2026 06:22:03 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/crypto-vc-funding-coinflow-copper-december-19-2026/</guid>
-        </item>
-    
-        <item>
-            <title>Bitcoin rebounds, SEC clarifies DeFi rules, Bullish clears $4.2B deal | Weekly recap</title>
-            <link>https://crypto.news/bitcoin-sec-defi-bullish-equiniti-weekly-recap/</link>
-            <description>Source: BTCManager</description>
-            <pubDate>Sat, 19 Dec 2026 06:09:51 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/bitcoin-sec-defi-bullish-equiniti-weekly-recap/</guid>
         </item>
     
     </channel>
