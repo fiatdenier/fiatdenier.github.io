@@ -768,7 +768,7 @@
     "lastmod": "2026-12-17T23:00:35.000Z"
   },
   "2026-12-18": {
-    "count": 151,
+    "count": 149,
     "sources": 14,
     "topSources": [
       [
@@ -803,7 +803,7 @@
       ],
       [
         "Ethereum",
-        13
+        12
       ],
       [
         "Stablecoins",
@@ -815,5 +815,34 @@
       ]
     ],
     "lastmod": "2026-12-18T23:40:53.000Z"
+  },
+  "2026-12-19": {
+    "count": 6,
+    "sources": 3,
+    "topSources": [
+      [
+        "CryptoSlate",
+        2
+      ],
+      [
+        "Ambcrypto",
+        2
+      ],
+      [
+        "Bitcoin.com",
+        2
+      ]
+    ],
+    "topics": [
+      [
+        "Solana",
+        2
+      ],
+      [
+        "Stablecoins",
+        2
+      ]
+    ],
+    "lastmod": "2026-12-19T02:10:16.000Z"
   }
 }
