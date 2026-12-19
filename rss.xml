@@ -6,8 +6,32 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Sat, 19 Dec 2026 10:45:00 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 11:30:00 GMT</lastBuildDate>
         
+        <item>
+            <title>1Password reveals how a fake job interview exposed US customer data</title>
+            <link>https://crypto.news/1password-breach-fake-job-interview-us-customer-data/</link>
+            <description>Source: BTCManager</description>
+            <pubDate>Sat, 19 Dec 2026 11:30:00 GMT</pubDate>
+            <guid isPermaLink="true">https://crypto.news/1password-breach-fake-job-interview-us-customer-data/</guid>
+        </item>
+    
+        <item>
+            <title>Gala Hacker Mints 3.5B Tokens and Sends $4.6M to Tornado Cash</title>
+            <link>https://news.bitcoin.com/security/gala-games-bridge-exploit-3-5-billion-minted-tornado-cash/</link>
+            <description>Source: Bitcoin.com</description>
+            <pubDate>Sat, 19 Dec 2026 11:30:00 GMT</pubDate>
+            <guid isPermaLink="true">https://news.bitcoin.com/security/gala-games-bridge-exploit-3-5-billion-minted-tornado-cash/</guid>
+        </item>
+    
+        <item>
+            <title>1Password reveals how a fake job interview exposed US customer data</title>
+            <link>https://crypto.news/1password-breach-fake-job-interview-us-customer-data/</link>
+            <description>Source: CryptoNews</description>
+            <pubDate>Sat, 19 Dec 2026 11:30:00 GMT</pubDate>
+            <guid isPermaLink="true">https://crypto.news/1password-breach-fake-job-interview-us-customer-data/</guid>
+        </item>
+    
         <item>
             <title>What happens to your DAG after Constellation turns off the Hypergraph?</title>
             <link>https://crypto.news/what-happens-to-your-dag-after-constellation-turns-off-the-hypergraph/</link>
@@ -382,30 +406,6 @@
             <description>Source: Ambcrypto</description>
             <pubDate>Sat, 19 Dec 2026 00:00:49 GMT</pubDate>
             <guid isPermaLink="true">https://ambcrypto.com/forward-industries-reports-548m-loss-reality-check-for-solana-dats/</guid>
-        </item>
-    
-        <item>
-            <title>Bitcoin users may need custodians to prove their wallets have quantum protection</title>
-            <link>https://cryptoslate.com/bitcoin-users-may-need-custodians-to-prove-their-wallets-have-quantum-protection/</link>
-            <description>Source: CryptoSlate</description>
-            <pubDate>Fri, 18 Dec 2026 23:40:53 GMT</pubDate>
-            <guid isPermaLink="true">https://cryptoslate.com/bitcoin-users-may-need-custodians-to-prove-their-wallets-have-quantum-protection/</guid>
-        </item>
-    
-        <item>
-            <title>CryptoQuant Flags Record Surge in Bitcoin Realized Losses</title>
-            <link>https://crypto-economy.com/cryptoquant-flags-record-surge-in-bitcoin-realized-losses/</link>
-            <description>Source: CryptoEconomy</description>
-            <pubDate>Fri, 18 Dec 2026 23:31:01 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto-economy.com/cryptoquant-flags-record-surge-in-bitcoin-realized-losses/</guid>
-        </item>
-    
-        <item>
-            <title>Aave DAO Considers Proposal to Commit $53 Million to Close Deficit From April Exploit</title>
-            <link>https://news.bitcoin.com/altcoins/aave-dao-could-commit-53-million-close-deficit-april-exploit/</link>
-            <description>Source: Bitcoin.com</description>
-            <pubDate>Fri, 18 Dec 2026 23:10:00 GMT</pubDate>
-            <guid isPermaLink="true">https://news.bitcoin.com/altcoins/aave-dao-could-commit-53-million-close-deficit-april-exploit/</guid>
         </item>
     
     </channel>
