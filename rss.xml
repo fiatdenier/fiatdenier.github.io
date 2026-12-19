@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Sat, 19 Dec 2026 16:00:05 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 16:30:00 GMT</lastBuildDate>
         
+        <item>
+            <title>What Is Hashcover? Inside Bitcoin’s Competing Quantum Defense Proposal</title>
+            <link>https://news.bitcoin.com/technology/what-is-hashcover-inside-bitcoins-competing-quantum-defense-proposal/</link>
+            <description>Source: Bitcoin.com</description>
+            <pubDate>Sat, 19 Dec 2026 16:30:00 GMT</pubDate>
+            <guid isPermaLink="true">https://news.bitcoin.com/technology/what-is-hashcover-inside-bitcoins-competing-quantum-defense-proposal/</guid>
+        </item>
+    
         <item>
             <title>Is Bitcoin’s Jump to $47K a Relief Bounce or Something Bigger? Analysts Weigh In</title>
             <link>https://cryptopotato.com/is-bitcoins-jump-to-47k-a-relief-bounce-or-something-bigger-analysts-weigh-in/</link>
@@ -398,14 +406,6 @@
             <description>Source: Bitcoin.com</description>
             <pubDate>Sat, 19 Dec 2026 06:30:00 GMT</pubDate>
             <guid isPermaLink="true">https://news.bitcoin.com/exchanges/binance-sets-usdc-settled-futures-debut-for-gold-silver-and-stocks/</guid>
-        </item>
-    
-        <item>
-            <title>Crypto VC funding: Coinflow raises $42M, Copper targets up to $20M</title>
-            <link>https://crypto.news/crypto-vc-funding-coinflow-copper-december-19-2026/</link>
-            <description>Source: BTCManager</description>
-            <pubDate>Sat, 19 Dec 2026 06:22:03 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/crypto-vc-funding-coinflow-copper-december-19-2026/</guid>
         </item>
     
     </channel>
