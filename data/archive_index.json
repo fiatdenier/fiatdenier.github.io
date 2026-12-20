@@ -817,76 +817,89 @@
     "lastmod": "2026-12-18T23:31:01.000Z"
   },
   "2026-12-19": {
-    "count": 55,
-    "sources": 9,
+    "count": 40,
+    "sources": 8,
     "topSources": [
       [
         "BTCManager",
         15
       ],
       [
-        "CryptoPotato",
-        13
-      ],
-      [
         "CryptoSlate",
-        9
+        8
       ],
       [
         "BeinCrypto",
         5
       ],
       [
-        "Bitcoin.com",
+        "Ambcrypto",
         4
+      ],
+      [
+        "Bitcoin.com",
+        3
       ]
     ],
     "topics": [
       [
         "Price action",
-        8
-      ],
-      [
-        "Ethereum",
-        7
+        5
       ],
       [
         "ETFs",
         4
       ],
       [
+        "Ethereum",
+        3
+      ],
+      [
         "XRP",
-        4
+        3
       ],
       [
         "SEC",
-        4
+        3
       ]
     ],
-    "lastmod": "2026-12-19T22:48:12.000Z"
+    "lastmod": "2026-12-19T22:38:26.000Z"
   },
   "2026-12-20": {
-    "count": 9,
-    "sources": 4,
+    "count": 15,
+    "sources": 7,
     "topSources": [
       [
         "Bitcoin.com",
-        6
+        7
+      ],
+      [
+        "Bitcoinist",
+        2
       ],
       [
         "CryptoSlate",
+        2
+      ],
+      [
+        "BTCManager",
         1
       ],
       [
-        "CryptoPotato",
-        1
-      ],
-      [
-        "Ambcrypto",
+        "NewsBTC",
         1
       ]
     ],
-    "topics": [],
-    "lastmod": "2026-12-20T05:30:10.000Z"
+    "topics": [
+      [
+        "Price action",
+        3
+      ],
+      [
+        "Treasuries / reserves",
+        2
+      ]
+    ],
+    "lastmod": "2026-12-20T06:53:00.000Z"
   }
 }
