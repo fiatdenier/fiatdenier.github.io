@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Sun, 20 Dec 2026 18:18:22 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 20 Dec 2026 18:26:00 GMT</lastBuildDate>
         
+        <item>
+            <title>BitGo Beats Coinbase, Keeper of BlackRock&apos;s Bitcoin, by 0.8 Points</title>
+            <link>https://beincrypto.com/bitgo-beats-coinbase-top-crypto-custodian/</link>
+            <description>Source: BeinCrypto</description>
+            <pubDate>Sun, 20 Dec 2026 18:26:00 GMT</pubDate>
+            <guid isPermaLink="true">https://beincrypto.com/bitgo-beats-coinbase-top-crypto-custodian/</guid>
+        </item>
+    
         <item>
             <title>When can France’s tax rules block a Bitcoin withdrawal?</title>
             <link>https://cryptoslate.com/frances-year-end-tax-id-check-can-put-bitcoin-trades-on-hold/</link>
@@ -398,14 +406,6 @@
             <description>Source: CryptoNews</description>
             <pubDate>Sun, 20 Dec 2026 09:33:31 GMT</pubDate>
             <guid isPermaLink="true">https://crypto.news/coinbase-w9-deadline-24-percent-crypto-tax-withholding/</guid>
-        </item>
-    
-        <item>
-            <title>Microsoft AI CEO Calls for Wealth Taxes to Fund UBI</title>
-            <link>https://news.bitcoin.com/finance/microsoft-ai-ceo-calls-for-wealth-taxes-to-fund-ai-ubi/</link>
-            <description>Source: Bitcoin.com</description>
-            <pubDate>Sun, 20 Dec 2026 09:30:00 GMT</pubDate>
-            <guid isPermaLink="true">https://news.bitcoin.com/finance/microsoft-ai-ceo-calls-for-wealth-taxes-to-fund-ai-ubi/</guid>
         </item>
     
     </channel>
