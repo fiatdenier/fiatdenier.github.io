@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Sun, 20 Dec 2026 01:30:00 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 20 Dec 2026 02:30:00 GMT</lastBuildDate>
         
+        <item>
+            <title>EU Bans Transactions With 7 Russian Crypto Firms in New Sweep</title>
+            <link>https://news.bitcoin.com/regulation-and-legal/eu-bans-transactions-with-7-russian-crypto-firms-in-new-sweep/</link>
+            <description>Source: Bitcoin.com</description>
+            <pubDate>Sun, 20 Dec 2026 02:30:00 GMT</pubDate>
+            <guid isPermaLink="true">https://news.bitcoin.com/regulation-and-legal/eu-bans-transactions-with-7-russian-crypto-firms-in-new-sweep/</guid>
+        </item>
+    
         <item>
             <title>AI Tokens Break From the Pack as Quantum Security Takes Center Stage</title>
             <link>https://news.bitcoin.com/market-updates/ai-tokens-break-from-the-pack-as-quantum-security-takes-center-stage/</link>
@@ -302,14 +310,6 @@
             <description>Source: BTCManager</description>
             <pubDate>Sat, 19 Dec 2026 11:30:00 GMT</pubDate>
             <guid isPermaLink="true">https://crypto.news/1password-breach-fake-job-interview-us-customer-data/</guid>
-        </item>
-    
-        <item>
-            <title>Gala Hacker Mints 3.5B Tokens and Sends $4.6M to Tornado Cash</title>
-            <link>https://news.bitcoin.com/security/gala-games-bridge-exploit-3-5-billion-minted-tornado-cash/</link>
-            <description>Source: Bitcoin.com</description>
-            <pubDate>Sat, 19 Dec 2026 11:30:00 GMT</pubDate>
-            <guid isPermaLink="true">https://news.bitcoin.com/security/gala-games-bridge-exploit-3-5-billion-minted-tornado-cash/</guid>
         </item>
     
         <item>
