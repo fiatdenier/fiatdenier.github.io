@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Mon, 21 Dec 2026 01:32:03 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 02:30:00 GMT</lastBuildDate>
         
+        <item>
+            <title>Stablecoin Economy Rebounds by $1.45B but a Full Recovery Remains Elusive</title>
+            <link>https://news.bitcoin.com/stablecoins/stablecoin-economy-rebounds-by-1-45b-but-a-full-recovery-remains-elusive/</link>
+            <description>Source: Bitcoin.com</description>
+            <pubDate>Mon, 21 Dec 2026 02:30:00 GMT</pubDate>
+            <guid isPermaLink="true">https://news.bitcoin.com/stablecoins/stablecoin-economy-rebounds-by-1-45b-but-a-full-recovery-remains-elusive/</guid>
+        </item>
+    
         <item>
             <title>Microsoft CEO warns AI risks tipping the scales in favor of hackers</title>
             <link>https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</link>
@@ -398,14 +406,6 @@
             <description>Source: CryptoNews</description>
             <pubDate>Sun, 20 Dec 2026 12:17:42 GMT</pubDate>
             <guid isPermaLink="true">https://crypto.news/ftx-former-coo-confirms-sbf-cz-private-signal-messages/</guid>
-        </item>
-    
-        <item>
-            <title>Here’s what happened in crypto today</title>
-            <link>https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</link>
-            <description>Source: Cointelegraph</description>
-            <pubDate>Sun, 20 Dec 2026 12:15:00 GMT</pubDate>
-            <guid isPermaLink="true">https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</guid>
         </item>
     
     </channel>
