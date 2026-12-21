@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Sun, 20 Dec 2026 23:00:45 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 00:47:05 GMT</lastBuildDate>
         
+        <item>
+            <title>Michael Saylor Makes a Bold Bitcoin Quantum Claim</title>
+            <link>https://beincrypto.com/michael-saylor-bitcoin-quantum-security/</link>
+            <description>Source: BeinCrypto</description>
+            <pubDate>Mon, 21 Dec 2026 00:47:05 GMT</pubDate>
+            <guid isPermaLink="true">https://beincrypto.com/michael-saylor-bitcoin-quantum-security/</guid>
+        </item>
+    
         <item>
             <title>USDT’s (brief) flip of Ethereum in the rankings — A sign of dollar strength or crypto weakness?</title>
             <link>https://ambcrypto.com/usdts-brief-flip-of-ethereum-in-the-rankings-a-sign-of-dollar-strength-or-crypto-weakness/</link>
@@ -398,14 +406,6 @@
             <description>Source: CryptoPotato</description>
             <pubDate>Sun, 20 Dec 2026 11:37:37 GMT</pubDate>
             <guid isPermaLink="true">https://cryptopotato.com/is-bitcoin-finally-turning-the-corner-santiment-highlights-a-major-shift/</guid>
-        </item>
-    
-        <item>
-            <title>Coinbase CEO Brian Armstrong shares three ways to find startup ideas</title>
-            <link>https://crypto.news/coinbase-ceo-brian-armstrong-three-startup-ideas/</link>
-            <description>Source: BTCManager</description>
-            <pubDate>Sun, 20 Dec 2026 11:37:25 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/coinbase-ceo-brian-armstrong-three-startup-ideas/</guid>
         </item>
     
     </channel>
