@@ -866,65 +866,61 @@
     "lastmod": "2026-12-19T22:48:12.000Z"
   },
   "2026-12-20": {
-    "count": 51,
-    "sources": 10,
+    "count": 38,
+    "sources": 9,
     "topSources": [
       [
         "BTCManager",
         16
       ],
       [
-        "CryptoPotato",
-        11
-      ],
-      [
         "Cointelegraph",
         5
       ],
       [
-        "CryptoSlate",
-        4
+        "Ambcrypto",
+        3
       ],
       [
-        "NewsBTC",
-        4
+        "CryptoSlate",
+        3
+      ],
+      [
+        "Blockonomi",
+        3
       ]
     ],
     "topics": [
       [
-        "Price action",
-        8
+        "Quantum",
+        6
       ],
       [
-        "Quantum",
-        7
+        "Price action",
+        6
       ],
       [
         "Ethereum",
-        5
+        4
+      ],
+      [
+        "Stablecoins",
+        3
       ],
       [
         "Binance",
-        3
-      ],
-      [
-        "Coinbase",
-        3
+        2
       ]
     ],
     "lastmod": "2026-12-20T23:00:45.000Z"
   },
   "2026-12-21": {
-    "count": 114,
-    "sources": 14,
+    "count": 105,
+    "sources": 13,
     "topSources": [
       [
         "BTCManager",
-        32
-      ],
-      [
-        "CryptoPotato",
-        13
+        34
       ],
       [
         "BeinCrypto",
@@ -937,16 +933,20 @@
       [
         "Bitcoin.com",
         10
+      ],
+      [
+        "NewsBTC",
+        7
       ]
     ],
     "topics": [
       [
         "Price action",
-        14
+        13
       ],
       [
         "Quantum",
-        11
+        12
       ],
       [
         "Ethereum",
@@ -961,6 +961,6 @@
         6
       ]
     ],
-    "lastmod": "2026-12-21T15:05:57.000Z"
+    "lastmod": "2026-12-21T15:52:47.000Z"
   }
 }
