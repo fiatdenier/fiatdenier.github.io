@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Mon, 21 Dec 2026 01:00:28 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 01:32:03 GMT</lastBuildDate>
         
+        <item>
+            <title>Microsoft CEO warns AI risks tipping the scales in favor of hackers</title>
+            <link>https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</link>
+            <description>Source: Cointelegraph</description>
+            <pubDate>Mon, 21 Dec 2026 01:32:03 GMT</pubDate>
+            <guid isPermaLink="true">https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</guid>
+        </item>
+    
         <item>
             <title>Is your wallet one of the 35.4% Bitcoin keys exposed to quantum risks?</title>
             <link>https://ambcrypto.com/is-your-wallet-one-of-the-35-4-bitcoin-keys-exposed-to-quantum-risks/</link>
@@ -398,14 +406,6 @@
             <description>Source: Cointelegraph</description>
             <pubDate>Sun, 20 Dec 2026 12:15:00 GMT</pubDate>
             <guid isPermaLink="true">https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</guid>
-        </item>
-    
-        <item>
-            <title>Binance said it covered balances after the hack. Its last withdrawal freeze ended 14 days later</title>
-            <link>https://cryptoslate.com/binance-said-it-covered-balances-after-the-hack-its-last-withdrawal-freeze-ended-14-days-later/</link>
-            <description>Source: CryptoSlate</description>
-            <pubDate>Sun, 20 Dec 2026 12:12:31 GMT</pubDate>
-            <guid isPermaLink="true">https://cryptoslate.com/binance-said-it-covered-balances-after-the-hack-its-last-withdrawal-freeze-ended-14-days-later/</guid>
         </item>
     
     </channel>
