@@ -915,9 +915,13 @@
     "lastmod": "2026-12-20T23:00:45.000Z"
   },
   "2026-12-21": {
-    "count": 20,
+    "count": 23,
     "sources": 9,
     "topSources": [
+      [
+        "BTCManager",
+        5
+      ],
       [
         "BeinCrypto",
         5
@@ -927,16 +931,12 @@
         4
       ],
       [
-        "BTCManager",
-        3
-      ],
-      [
         "Cointelegraph",
         3
       ],
       [
-        "CoinGeek",
-        1
+        "CryptoPotato",
+        2
       ]
     ],
     "topics": [
@@ -961,6 +961,6 @@
         2
       ]
     ],
-    "lastmod": "2026-12-21T06:24:32.000Z"
+    "lastmod": "2026-12-21T06:55:07.000Z"
   }
 }
