@@ -6,8 +6,24 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Mon, 21 Dec 2026 00:47:05 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 01:00:28 GMT</lastBuildDate>
         
+        <item>
+            <title>Is your wallet one of the 35.4% Bitcoin keys exposed to quantum risks?</title>
+            <link>https://ambcrypto.com/is-your-wallet-one-of-the-35-4-bitcoin-keys-exposed-to-quantum-risks/</link>
+            <description>Source: Ambcrypto</description>
+            <pubDate>Mon, 21 Dec 2026 01:00:28 GMT</pubDate>
+            <guid isPermaLink="true">https://ambcrypto.com/is-your-wallet-one-of-the-35-4-bitcoin-keys-exposed-to-quantum-risks/</guid>
+        </item>
+    
+        <item>
+            <title>Bitcoin Price Slips 2% in a Week as $50K Remains Out of Reach</title>
+            <link>https://news.bitcoin.com/market-updates/bitcoin-slips-2-in-a-week-as-50k-remains-out-of-reach/</link>
+            <description>Source: Bitcoin.com</description>
+            <pubDate>Mon, 21 Dec 2026 01:00:00 GMT</pubDate>
+            <guid isPermaLink="true">https://news.bitcoin.com/market-updates/bitcoin-slips-2-in-a-week-as-50k-remains-out-of-reach/</guid>
+        </item>
+    
         <item>
             <title>Michael Saylor Makes a Bold Bitcoin Quantum Claim</title>
             <link>https://beincrypto.com/michael-saylor-bitcoin-quantum-security/</link>
@@ -390,22 +406,6 @@
             <description>Source: CryptoSlate</description>
             <pubDate>Sun, 20 Dec 2026 12:12:31 GMT</pubDate>
             <guid isPermaLink="true">https://cryptoslate.com/binance-said-it-covered-balances-after-the-hack-its-last-withdrawal-freeze-ended-14-days-later/</guid>
-        </item>
-    
-        <item>
-            <title>Microsoft accelerates post-quantum encryption development: Reuters</title>
-            <link>https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</link>
-            <description>Source: Cointelegraph</description>
-            <pubDate>Sun, 20 Dec 2026 11:53:00 GMT</pubDate>
-            <guid isPermaLink="true">https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</guid>
-        </item>
-    
-        <item>
-            <title>Is Bitcoin Finally Turning the Corner? Santiment Highlights a Major Shift</title>
-            <link>https://cryptopotato.com/is-bitcoin-finally-turning-the-corner-santiment-highlights-a-major-shift/</link>
-            <description>Source: CryptoPotato</description>
-            <pubDate>Sun, 20 Dec 2026 11:37:37 GMT</pubDate>
-            <guid isPermaLink="true">https://cryptopotato.com/is-bitcoin-finally-turning-the-corner-santiment-highlights-a-major-shift/</guid>
         </item>
     
     </channel>
