@@ -915,37 +915,37 @@
     "lastmod": "2026-12-20T23:00:45.000Z"
   },
   "2026-12-21": {
-    "count": 16,
-    "sources": 8,
+    "count": 20,
+    "sources": 9,
     "topSources": [
+      [
+        "BeinCrypto",
+        5
+      ],
       [
         "Bitcoin.com",
         4
       ],
       [
-        "BeinCrypto",
-        4
-      ],
-      [
         "BTCManager",
-        2
+        3
       ],
       [
         "Cointelegraph",
-        2
+        3
       ],
       [
-        "NewsBTC",
+        "CoinGeek",
         1
       ]
     ],
     "topics": [
       [
-        "Quantum",
-        3
+        "Price action",
+        4
       ],
       [
-        "Price action",
+        "Quantum",
         3
       ],
       [
@@ -961,6 +961,6 @@
         2
       ]
     ],
-    "lastmod": "2026-12-21T05:58:45.000Z"
+    "lastmod": "2026-12-21T06:24:32.000Z"
   }
 }
