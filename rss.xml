@@ -6,14 +6,46 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Tue, 22 Dec 2026 01:00:06 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 22 Dec 2026 01:10:10 GMT</lastBuildDate>
         
+        <item>
+            <title>Two crypto bridge attacks cost nearly $10 million in two days</title>
+            <link>https://cryptoslate.com/two-crypto-bridge-attacks-cost-nearly-10-million-in-two-days/</link>
+            <description>Source: CryptoSlate</description>
+            <pubDate>Tue, 22 Dec 2026 01:10:10 GMT</pubDate>
+            <guid isPermaLink="true">https://cryptoslate.com/two-crypto-bridge-attacks-cost-nearly-10-million-in-two-days/</guid>
+        </item>
+    
+        <item>
+            <title>Grayscale Details How Bitcoin Can Prepare for Quantum Risks</title>
+            <link>https://crypto-economy.com/grayscale-details-how-bitcoin-can-prepare-for-quantum-risks/</link>
+            <description>Source: CryptoEconomy</description>
+            <pubDate>Tue, 22 Dec 2026 01:07:23 GMT</pubDate>
+            <guid isPermaLink="true">https://crypto-economy.com/grayscale-details-how-bitcoin-can-prepare-for-quantum-risks/</guid>
+        </item>
+    
         <item>
             <title>Hyperliquid’s quiet accumulation: Why HYPE’s $61 defense matters in a bearish market</title>
             <link>https://ambcrypto.com/hyperliquids-quiet-accumulation-why-hypes-61-defense-matters-in-a-bearish-market/</link>
             <description>Source: Ambcrypto</description>
             <pubDate>Tue, 22 Dec 2026 01:00:06 GMT</pubDate>
             <guid isPermaLink="true">https://ambcrypto.com/hyperliquids-quiet-accumulation-why-hypes-61-defense-matters-in-a-bearish-market/</guid>
+        </item>
+    
+        <item>
+            <title>BitGo Publishes Post-Quantum Roadmap, Targets 100% Coverage of Custodied Bitcoin by Q1 2027</title>
+            <link>https://insidebitcoins.com/news/bitgo-post-quantum-roadmap-2027</link>
+            <description>Source: InsideBitcoin</description>
+            <pubDate>Tue, 22 Dec 2026 00:55:43 GMT</pubDate>
+            <guid isPermaLink="true">https://insidebitcoins.com/news/bitgo-post-quantum-roadmap-2027</guid>
+        </item>
+    
+        <item>
+            <title>Europe Urges Residents to Keep Cash as Bank Cyber Incidents Double</title>
+            <link>https://beincrypto.com/ecb-ai-cyberattacks-european-banks/</link>
+            <description>Source: BeinCrypto</description>
+            <pubDate>Tue, 22 Dec 2026 00:41:42 GMT</pubDate>
+            <guid isPermaLink="true">https://beincrypto.com/ecb-ai-cyberattacks-european-banks/</guid>
         </item>
     
         <item>
@@ -374,38 +406,6 @@
             <description>Source: Ambcrypto</description>
             <pubDate>Mon, 21 Dec 2026 19:00:43 GMT</pubDate>
             <guid isPermaLink="true">https://ambcrypto.com/jpmorgan-is-bringing-its-blockchain-payment-network-to-japanese-banks-details/</guid>
-        </item>
-    
-        <item>
-            <title>NEAR Intents brings cross-chain AI payments to x402 without manual bridging</title>
-            <link>https://crypto.news/near-intents-x402-cross-chain-ai-agent-payments/</link>
-            <description>Source: BTCManager</description>
-            <pubDate>Mon, 21 Dec 2026 18:48:42 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/near-intents-x402-cross-chain-ai-agent-payments/</guid>
-        </item>
-    
-        <item>
-            <title>NEAR Intents brings cross-chain AI payments to x402 without manual bridging</title>
-            <link>https://crypto.news/near-intents-x402-cross-chain-ai-agent-payments/</link>
-            <description>Source: CryptoNews</description>
-            <pubDate>Mon, 21 Dec 2026 18:48:42 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/near-intents-x402-cross-chain-ai-agent-payments/</guid>
-        </item>
-    
-        <item>
-            <title>Can Bitcoin Beat the Quantum Threat? Developers Have a 4 Step Plan</title>
-            <link>https://www.newsbtc.com/bitcoin-news/bitcoin-quantum-security-plan-waystone/</link>
-            <description>Source: NewsBTC</description>
-            <pubDate>Mon, 21 Dec 2026 18:33:13 GMT</pubDate>
-            <guid isPermaLink="true">https://www.newsbtc.com/bitcoin-news/bitcoin-quantum-security-plan-waystone/</guid>
-        </item>
-    
-        <item>
-            <title>Adam Back Expects Satoshi to Move 1.1M Bitcoin Amid Quantum Risks</title>
-            <link>https://news.bitcoin.com/crypto-news/adam-back-expects-satoshi-move-1-1m-btc-amid-quantum-risks/</link>
-            <description>Source: Bitcoin.com</description>
-            <pubDate>Mon, 21 Dec 2026 18:30:00 GMT</pubDate>
-            <guid isPermaLink="true">https://news.bitcoin.com/crypto-news/adam-back-expects-satoshi-move-1-1m-btc-amid-quantum-risks/</guid>
         </item>
     
     </channel>
