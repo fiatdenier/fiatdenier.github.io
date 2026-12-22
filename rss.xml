@@ -6,8 +6,24 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Tue, 22 Dec 2026 03:00:29 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 22 Dec 2026 03:36:21 GMT</lastBuildDate>
         
+        <item>
+            <title>BitGo wins $100M ruling against Galaxy Digital over failed merger</title>
+            <link>https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</link>
+            <description>Source: Cointelegraph</description>
+            <pubDate>Tue, 22 Dec 2026 03:36:21 GMT</pubDate>
+            <guid isPermaLink="true">https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</guid>
+        </item>
+    
+        <item>
+            <title>Coinbase Says 92% of Stored Bitcoin Resists Quantum Attacks</title>
+            <link>https://news.bitcoin.com/security/coinbase-says-92-of-stored-bitcoin-resists-quantum-attacks/</link>
+            <description>Source: Bitcoin.com</description>
+            <pubDate>Tue, 22 Dec 2026 03:30:00 GMT</pubDate>
+            <guid isPermaLink="true">https://news.bitcoin.com/security/coinbase-says-92-of-stored-bitcoin-resists-quantum-attacks/</guid>
+        </item>
+    
         <item>
             <title>73% of stolen Coldcard Bitcoin remains untouched after 5 months – Why?</title>
             <link>https://ambcrypto.com/73-of-stolen-coldcard-bitcoin-remains-untouched-after-5-months-why/</link>
@@ -390,22 +406,6 @@
             <description>Source: CryptoNews</description>
             <pubDate>Mon, 21 Dec 2026 19:38:51 GMT</pubDate>
             <guid isPermaLink="true">https://crypto.news/bitgo-bitcoin-quantum-security-roadmap-2027/</guid>
-        </item>
-    
-        <item>
-            <title>BNB Price Struggles to Break $457. Can It Reach $500 Before the End of 2026?</title>
-            <link>https://www.newsbtc.com/altcoin-news/bnb-price-457-resistance-500/</link>
-            <description>Source: NewsBTC</description>
-            <pubDate>Mon, 21 Dec 2026 19:36:31 GMT</pubDate>
-            <guid isPermaLink="true">https://www.newsbtc.com/altcoin-news/bnb-price-457-resistance-500/</guid>
-        </item>
-    
-        <item>
-            <title>BlackRock, VanEck funds rank highest in Solana token risk assessment</title>
-            <link>https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</link>
-            <description>Source: Cointelegraph</description>
-            <pubDate>Mon, 21 Dec 2026 19:25:26 GMT</pubDate>
-            <guid isPermaLink="true">https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</guid>
         </item>
     
     </channel>
