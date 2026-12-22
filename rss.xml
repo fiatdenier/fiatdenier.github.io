@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Tue, 22 Dec 2026 02:30:14 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 22 Dec 2026 03:00:29 GMT</lastBuildDate>
         
+        <item>
+            <title>73% of stolen Coldcard Bitcoin remains untouched after 5 months – Why?</title>
+            <link>https://ambcrypto.com/73-of-stolen-coldcard-bitcoin-remains-untouched-after-5-months-why/</link>
+            <description>Source: Ambcrypto</description>
+            <pubDate>Tue, 22 Dec 2026 03:00:29 GMT</pubDate>
+            <guid isPermaLink="true">https://ambcrypto.com/73-of-stolen-coldcard-bitcoin-remains-untouched-after-5-months-why/</guid>
+        </item>
+    
         <item>
             <title>Bitcoin holders move 1.6 million BTC away from addresses with exposed public keys</title>
             <link>https://cryptoslate.com/bitcoin-holders-move-1-6-million-btc-away-from-addresses-with-exposed-public-keys/</link>
@@ -398,14 +406,6 @@
             <description>Source: Cointelegraph</description>
             <pubDate>Mon, 21 Dec 2026 19:25:26 GMT</pubDate>
             <guid isPermaLink="true">https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</guid>
-        </item>
-    
-        <item>
-            <title>Equiniti’s stock tokenization plan could cut share transfers from days to hours</title>
-            <link>https://cryptoslate.com/what-shareholders-would-keep-under-equinitis-stock-tokenization-plan/</link>
-            <description>Source: CryptoSlate</description>
-            <pubDate>Mon, 21 Dec 2026 19:10:00 GMT</pubDate>
-            <guid isPermaLink="true">https://cryptoslate.com/what-shareholders-would-keep-under-equinitis-stock-tokenization-plan/</guid>
         </item>
     
     </channel>
