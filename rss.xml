@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Tue, 22 Dec 2026 12:30:00 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 22 Dec 2026 12:55:00 GMT</lastBuildDate>
         
+        <item>
+            <title>Adam Back Says Satoshi Will Move His 1.09M BTC, Calls ‘Dead’ Theory Speculation</title>
+            <link>https://blockonomi.com/adam-back-satoshi-coins-move/</link>
+            <description>Source: Blockonomi</description>
+            <pubDate>Tue, 22 Dec 2026 12:55:00 GMT</pubDate>
+            <guid isPermaLink="true">https://blockonomi.com/adam-back-satoshi-coins-move/</guid>
+        </item>
+    
         <item>
             <title>Bitcoin Holders Pull 1.56M BTC From Quantum-Exposed Wallets in 30 Days</title>
             <link>https://news.bitcoin.com/security/quantum-exposed-bitcoin-falls-1-56-million-btc-30-days/</link>
@@ -396,14 +404,6 @@
             <title>Binance to cut leverage on 14 altcoins as it revises futures trading rules</title>
             <link>https://crypto.news/binance-to-cut-leverage-on-14-altcoins-as-it-revises-futures-trading-rules/</link>
             <description>Source: BTCManager</description>
-            <pubDate>Tue, 22 Dec 2026 09:33:08 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/binance-to-cut-leverage-on-14-altcoins-as-it-revises-futures-trading-rules/</guid>
-        </item>
-    
-        <item>
-            <title>Binance to cut leverage on 14 altcoins as it revises futures trading rules</title>
-            <link>https://crypto.news/binance-to-cut-leverage-on-14-altcoins-as-it-revises-futures-trading-rules/</link>
-            <description>Source: CryptoNews</description>
             <pubDate>Tue, 22 Dec 2026 09:33:08 GMT</pubDate>
             <guid isPermaLink="true">https://crypto.news/binance-to-cut-leverage-on-14-altcoins-as-it-revises-futures-trading-rules/</guid>
         </item>
