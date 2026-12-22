@@ -6,8 +6,24 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Tue, 22 Dec 2026 01:30:00 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 22 Dec 2026 02:30:14 GMT</lastBuildDate>
         
+        <item>
+            <title>Bitcoin holders move 1.6 million BTC away from addresses with exposed public keys</title>
+            <link>https://cryptoslate.com/bitcoin-holders-move-1-6-million-btc-away-from-addresses-with-exposed-public-keys/</link>
+            <description>Source: CryptoSlate</description>
+            <pubDate>Tue, 22 Dec 2026 02:30:14 GMT</pubDate>
+            <guid isPermaLink="true">https://cryptoslate.com/bitcoin-holders-move-1-6-million-btc-away-from-addresses-with-exposed-public-keys/</guid>
+        </item>
+    
+        <item>
+            <title>Polymarket Bettors See 26% Odds of Satoshi Moving Bitcoin by 2027’s End</title>
+            <link>https://news.bitcoin.com/featured/nearly-29m-rides-on-whether-satoshi-nakamoto-will-move-bitcoin/</link>
+            <description>Source: Bitcoin.com</description>
+            <pubDate>Tue, 22 Dec 2026 02:30:00 GMT</pubDate>
+            <guid isPermaLink="true">https://news.bitcoin.com/featured/nearly-29m-rides-on-whether-satoshi-nakamoto-will-move-bitcoin/</guid>
+        </item>
+    
         <item>
             <title>Kakaopay Taps Coinbase for Won Stablecoin as Korea Races to Set Rules</title>
             <link>https://news.bitcoin.com/market-updates/kakaopay-coinbase-won-stablecoin-korea/</link>
@@ -390,22 +406,6 @@
             <description>Source: CryptoSlate</description>
             <pubDate>Mon, 21 Dec 2026 19:10:00 GMT</pubDate>
             <guid isPermaLink="true">https://cryptoslate.com/what-shareholders-would-keep-under-equinitis-stock-tokenization-plan/</guid>
-        </item>
-    
-        <item>
-            <title>Stellar Has $6 Billion in Tokenized Assets but XLM Still Can’t Hold $0.12</title>
-            <link>https://bitcoinist.com/xlm-price-stellar-tokenized-assets/</link>
-            <description>Source: Bitcoinist</description>
-            <pubDate>Mon, 21 Dec 2026 19:05:10 GMT</pubDate>
-            <guid isPermaLink="true">https://bitcoinist.com/xlm-price-stellar-tokenized-assets/</guid>
-        </item>
-    
-        <item>
-            <title>Top 10 Best-Performing Crypto Assets of 2026</title>
-            <link>https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026</link>
-            <description>Source: Decrypt</description>
-            <pubDate>Mon, 21 Dec 2026 19:01:03 GMT</pubDate>
-            <guid isPermaLink="true">https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026</guid>
         </item>
     
     </channel>
