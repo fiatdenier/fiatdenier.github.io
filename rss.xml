@@ -6,8 +6,32 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Tue, 22 Dec 2026 20:57:30 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 22 Dec 2026 21:13:26 GMT</lastBuildDate>
         
+        <item>
+            <title>S&amp;P 500 Faces Worst Losing Streak in 85 Years</title>
+            <link>https://beincrypto.com/sp-500-four-month-losing-streak/</link>
+            <description>Source: BeinCrypto</description>
+            <pubDate>Tue, 22 Dec 2026 21:13:26 GMT</pubDate>
+            <guid isPermaLink="true">https://beincrypto.com/sp-500-four-month-losing-streak/</guid>
+        </item>
+    
+        <item>
+            <title>South Korean Bitcoin Holder Bitmax Prepares Full BTC Exit</title>
+            <link>https://cryptopotato.com/south-korean-bitcoin-holder-bitmax-prepares-full-btc-exit/</link>
+            <description>Source: CryptoPotato</description>
+            <pubDate>Tue, 22 Dec 2026 21:09:05 GMT</pubDate>
+            <guid isPermaLink="true">https://cryptopotato.com/south-korean-bitcoin-holder-bitmax-prepares-full-btc-exit/</guid>
+        </item>
+    
+        <item>
+            <title>Will Sui Network’s post-quantum tech be enough to hold $0.498 price level?</title>
+            <link>https://ambcrypto.com/will-sui-networks-post-quantum-tech-be-enough-to-hold-0-498-price-level/</link>
+            <description>Source: Ambcrypto</description>
+            <pubDate>Tue, 22 Dec 2026 21:00:35 GMT</pubDate>
+            <guid isPermaLink="true">https://ambcrypto.com/will-sui-networks-post-quantum-tech-be-enough-to-hold-0-498-price-level/</guid>
+        </item>
+    
         <item>
             <title>Zcash Price Rallies 17% After Anthropic Praises Its Cryptographic Design</title>
             <link>https://beincrypto.com/zcash-anthropic-cryptography-zec-rally/</link>
@@ -382,30 +406,6 @@
             <description>Source: BTCManager</description>
             <pubDate>Tue, 22 Dec 2026 16:40:01 GMT</pubDate>
             <guid isPermaLink="true">https://crypto.news/jupiter-dao-jup-staking-rewards-vote/</guid>
-        </item>
-    
-        <item>
-            <title>Jupiter DAO puts JUP staking rewards to a vote: half or nothing?</title>
-            <link>https://crypto.news/jupiter-dao-jup-staking-rewards-vote/</link>
-            <description>Source: CryptoNews</description>
-            <pubDate>Tue, 22 Dec 2026 16:40:01 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/jupiter-dao-jup-staking-rewards-vote/</guid>
-        </item>
-    
-        <item>
-            <title>Bitcoin deposits usually halve on Christmas Day, what if they spike instead?</title>
-            <link>https://crypto.news/bitcoin-christmas-exchange-inflows-bitfinex/</link>
-            <description>Source: BTCManager</description>
-            <pubDate>Tue, 22 Dec 2026 16:30:02 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/bitcoin-christmas-exchange-inflows-bitfinex/</guid>
-        </item>
-    
-        <item>
-            <title>Bitcoin deposits usually halve on Christmas Day, what if they spike instead?</title>
-            <link>https://crypto.news/bitcoin-christmas-exchange-inflows-bitfinex/</link>
-            <description>Source: CryptoNews</description>
-            <pubDate>Tue, 22 Dec 2026 16:30:02 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/bitcoin-christmas-exchange-inflows-bitfinex/</guid>
         </item>
     
     </channel>
