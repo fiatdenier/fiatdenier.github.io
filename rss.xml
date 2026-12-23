@@ -6,8 +6,40 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Wed, 23 Dec 2026 00:00:55 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 01:30:00 GMT</lastBuildDate>
         
+        <item>
+            <title>Blackrock, Vaneck and Wellington Earn AAA Ratings for Solana Funds</title>
+            <link>https://news.bitcoin.com/security/blackrock-vaneck-wellington-earn-aaa-ratings-solana-funds/</link>
+            <description>Source: Bitcoin.com</description>
+            <pubDate>Wed, 23 Dec 2026 01:30:00 GMT</pubDate>
+            <guid isPermaLink="true">https://news.bitcoin.com/security/blackrock-vaneck-wellington-earn-aaa-ratings-solana-funds/</guid>
+        </item>
+    
+        <item>
+            <title>BlackRock investors pour $101 million into Ethereum as its Bitcoin ETF loses $119 million</title>
+            <link>https://cryptoslate.com/blackrock-investors-pour-101-million-into-ethereum-as-its-bitcoin-etf-loses-119-million/</link>
+            <description>Source: CryptoSlate</description>
+            <pubDate>Wed, 23 Dec 2026 01:10:05 GMT</pubDate>
+            <guid isPermaLink="true">https://cryptoslate.com/blackrock-investors-pour-101-million-into-ethereum-as-its-bitcoin-etf-loses-119-million/</guid>
+        </item>
+    
+        <item>
+            <title>Binance targets Q1 2027 for quantum-safe Hooke upgrade – Can BNB outperform ETH?</title>
+            <link>https://ambcrypto.com/binance-targets-q1-2027-for-quantum-safe-hooke-upgrade-can-bnb-outperform-eth/</link>
+            <description>Source: Ambcrypto</description>
+            <pubDate>Wed, 23 Dec 2026 01:00:26 GMT</pubDate>
+            <guid isPermaLink="true">https://ambcrypto.com/binance-targets-q1-2027-for-quantum-safe-hooke-upgrade-can-bnb-outperform-eth/</guid>
+        </item>
+    
+        <item>
+            <title>US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’</title>
+            <link>https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</link>
+            <description>Source: Cointelegraph</description>
+            <pubDate>Wed, 23 Dec 2026 00:55:18 GMT</pubDate>
+            <guid isPermaLink="true">https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</guid>
+        </item>
+    
         <item>
             <title>VPERP Raises $15M and Launches Public Testnet for Native Post-Quantum L1 Perpetuals Trading</title>
             <link>https://beincrypto.com/vperp-15m-funding-quantum-resistant-dex-testnet/</link>
@@ -374,38 +406,6 @@
             <description>Source: BTCManager</description>
             <pubDate>Tue, 22 Dec 2026 18:33:59 GMT</pubDate>
             <guid isPermaLink="true">https://crypto.news/apechain-chainlink-ccip-migration-app/</guid>
-        </item>
-    
-        <item>
-            <title>ApeChain opens its Chainlink migration app, but one route is already on hold</title>
-            <link>https://crypto.news/apechain-chainlink-ccip-migration-app/</link>
-            <description>Source: CryptoNews</description>
-            <pubDate>Tue, 22 Dec 2026 18:33:59 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/apechain-chainlink-ccip-migration-app/</guid>
-        </item>
-    
-        <item>
-            <title>196 Developer Forum Posts Reveal Bitcoin’s Deepening Cryptographic Divide</title>
-            <link>https://news.bitcoin.com/technology/developer-forum-posts-reveal-bitcoin-deepening-cryptographic-divide/</link>
-            <description>Source: Bitcoin.com</description>
-            <pubDate>Tue, 22 Dec 2026 18:30:00 GMT</pubDate>
-            <guid isPermaLink="true">https://news.bitcoin.com/technology/developer-forum-posts-reveal-bitcoin-deepening-cryptographic-divide/</guid>
-        </item>
-    
-        <item>
-            <title>Coinbase’s Bitcoin wallet overhaul reaches 92% after Code Red</title>
-            <link>https://crypto.news/coinbase-code-red-bitcoin-wallets/</link>
-            <description>Source: BTCManager</description>
-            <pubDate>Tue, 22 Dec 2026 18:20:50 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/coinbase-code-red-bitcoin-wallets/</guid>
-        </item>
-    
-        <item>
-            <title>Coinbase’s Bitcoin wallet overhaul reaches 92% after Code Red</title>
-            <link>https://crypto.news/coinbase-code-red-bitcoin-wallets/</link>
-            <description>Source: CryptoNews</description>
-            <pubDate>Tue, 22 Dec 2026 18:20:50 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/coinbase-code-red-bitcoin-wallets/</guid>
         </item>
     
     </channel>
