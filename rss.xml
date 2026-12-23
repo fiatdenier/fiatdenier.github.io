@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Wed, 23 Dec 2026 21:30:00 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 22:00:27 GMT</lastBuildDate>
         
+        <item>
+            <title>Bitcoin jumps to $49K after Anthropic’s quantum report as House letter tells banks to catch up</title>
+            <link>https://ambcrypto.com/bitcoin-jumps-to-49k-after-anthropics-quantum-report-as-house-letter-tells-banks-to-catch-up/</link>
+            <description>Source: Ambcrypto</description>
+            <pubDate>Wed, 23 Dec 2026 22:00:27 GMT</pubDate>
+            <guid isPermaLink="true">https://ambcrypto.com/bitcoin-jumps-to-49k-after-anthropics-quantum-report-as-house-letter-tells-banks-to-catch-up/</guid>
+        </item>
+    
         <item>
             <title>XRP Ledger Speeds Up Quantum Resistance Plans as US Lawmakers Urge Action</title>
             <link>https://news.bitcoin.com/security/xrp-ledger-speeds-up-quantum-plans-us-lawmakers-urge-action/</link>
@@ -398,14 +406,6 @@
             <description>Source: Cointelegraph</description>
             <pubDate>Wed, 23 Dec 2026 17:14:51 GMT</pubDate>
             <guid isPermaLink="true">https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</guid>
-        </item>
-    
-        <item>
-            <title>Aave App brings US paychecks and rent payments into one balance</title>
-            <link>https://crypto.news/aave-app-us-direct-deposit-virtual-accounts/</link>
-            <description>Source: BTCManager</description>
-            <pubDate>Wed, 23 Dec 2026 17:06:01 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/aave-app-us-direct-deposit-virtual-accounts/</guid>
         </item>
     
     </channel>
