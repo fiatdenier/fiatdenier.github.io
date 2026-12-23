@@ -6,8 +6,24 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Tue, 22 Dec 2026 23:55:03 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 00:00:55 GMT</lastBuildDate>
         
+        <item>
+            <title>VPERP Raises $15M and Launches Public Testnet for Native Post-Quantum L1 Perpetuals Trading</title>
+            <link>https://beincrypto.com/vperp-15m-funding-quantum-resistant-dex-testnet/</link>
+            <description>Source: BeinCrypto</description>
+            <pubDate>Wed, 23 Dec 2026 00:00:55 GMT</pubDate>
+            <guid isPermaLink="true">https://beincrypto.com/vperp-15m-funding-quantum-resistant-dex-testnet/</guid>
+        </item>
+    
+        <item>
+            <title>Eclipse Mainnet to Shut Down as Ethereum L2 Closures Mount in 2026</title>
+            <link>https://news.bitcoin.com/crypto-news/eclipse-mainnet-to-shut-down-as-ethereum-l2-closures-mount-in-2026/</link>
+            <description>Source: Bitcoin.com</description>
+            <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+            <guid isPermaLink="true">https://news.bitcoin.com/crypto-news/eclipse-mainnet-to-shut-down-as-ethereum-l2-closures-mount-in-2026/</guid>
+        </item>
+    
         <item>
             <title>Bitcoin Price Jumps 10% After $600 Million Crypto Liquidation Wave</title>
             <link>https://beincrypto.com/bitcoin-price-short-squeeze-50000-rally/</link>
@@ -390,22 +406,6 @@
             <description>Source: CryptoNews</description>
             <pubDate>Tue, 22 Dec 2026 18:20:50 GMT</pubDate>
             <guid isPermaLink="true">https://crypto.news/coinbase-code-red-bitcoin-wallets/</guid>
-        </item>
-    
-        <item>
-            <title>Bitcoin returns to $45,000 after weekend rally as ETF outflows resume</title>
-            <link>https://crypto.news/bitcoin-weekly-price-47000-rally-fades/</link>
-            <description>Source: BTCManager</description>
-            <pubDate>Tue, 22 Dec 2026 18:06:08 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/bitcoin-weekly-price-47000-rally-fades/</guid>
-        </item>
-    
-        <item>
-            <title>Bitcoin returns to $45,000 after weekend rally as ETF outflows resume</title>
-            <link>https://crypto.news/bitcoin-weekly-price-47000-rally-fades/</link>
-            <description>Source: CryptoNews</description>
-            <pubDate>Tue, 22 Dec 2026 18:06:08 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/bitcoin-weekly-price-47000-rally-fades/</guid>
         </item>
     
     </channel>
