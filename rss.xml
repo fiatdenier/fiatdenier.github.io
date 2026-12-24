@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Wed, 23 Dec 2026 23:00:58 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 23:40:19 GMT</lastBuildDate>
         
+        <item>
+            <title>US sues California to keep Kalshi’s sports prediction markets open</title>
+            <link>https://cryptoslate.com/us-sues-california-to-keep-kalshis-sports-prediction-markets-open/</link>
+            <description>Source: CryptoSlate</description>
+            <pubDate>Wed, 23 Dec 2026 23:40:19 GMT</pubDate>
+            <guid isPermaLink="true">https://cryptoslate.com/us-sues-california-to-keep-kalshis-sports-prediction-markets-open/</guid>
+        </item>
+    
         <item>
             <title>Bitcoin price prediction — Here’s why its Santa rally odds face a reality check</title>
             <link>https://ambcrypto.com/bitcoin-price-prediction-heres-why-its-santa-rally-odds-face-a-reality-check/</link>
@@ -398,14 +406,6 @@
             <description>Source: CryptoNews</description>
             <pubDate>Wed, 23 Dec 2026 18:25:09 GMT</pubDate>
             <guid isPermaLink="true">https://crypto.news/morgan-stanley-bitcoin-quantum-upgrade/</guid>
-        </item>
-    
-        <item>
-            <title>Bitcoin gives back its run at $50,000 ahead of Christmas expiry</title>
-            <link>https://crypto.news/bitcoin-weekly-price-50000-rally-christmas-expiry/</link>
-            <description>Source: BTCManager</description>
-            <pubDate>Wed, 23 Dec 2026 18:16:06 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/bitcoin-weekly-price-50000-rally-christmas-expiry/</guid>
         </item>
     
     </channel>
