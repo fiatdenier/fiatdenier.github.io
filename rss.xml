@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Thu, 24 Dec 2026 17:30:00 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 17:31:54 GMT</lastBuildDate>
         
+        <item>
+            <title>Butter Network urges users to revoke token approvals as exploit losses top $3 million</title>
+            <link>https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</link>
+            <description>Source: Cointelegraph</description>
+            <pubDate>Thu, 24 Dec 2026 17:31:54 GMT</pubDate>
+            <guid isPermaLink="true">https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</guid>
+        </item>
+    
         <item>
             <title>Why $42,000 could be Bitcoin’s breaking point this Christmas</title>
             <link>https://crypto.news/bitcoin-42000-christmas-options-expiry/</link>
@@ -398,14 +406,6 @@
             <description>Source: Cointelegraph</description>
             <pubDate>Thu, 24 Dec 2026 13:25:01 GMT</pubDate>
             <guid isPermaLink="true">https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</guid>
-        </item>
-    
-        <item>
-            <title>StarkWare CEO unveils three bold Starknet predictions for 2027 as quantum concerns mount</title>
-            <link>https://crypto.news/starkware-ceo-starknet-2027-quantum-security-rwa-predictions/</link>
-            <description>Source: BTCManager</description>
-            <pubDate>Thu, 24 Dec 2026 13:18:04 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/starkware-ceo-starknet-2027-quantum-security-rwa-predictions/</guid>
         </item>
     
     </channel>
