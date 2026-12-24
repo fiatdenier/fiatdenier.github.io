@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Thu, 24 Dec 2026 03:30:59 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 04:00:51 GMT</lastBuildDate>
         
+        <item>
+            <title>Worldcoin — Identifying WLD’s short-term price targets after structural shift</title>
+            <link>https://ambcrypto.com/worldcoin-identifying-wlds-short-term-price-targets-after-structural-shift/</link>
+            <description>Source: Ambcrypto</description>
+            <pubDate>Thu, 24 Dec 2026 04:00:51 GMT</pubDate>
+            <guid isPermaLink="true">https://ambcrypto.com/worldcoin-identifying-wlds-short-term-price-targets-after-structural-shift/</guid>
+        </item>
+    
         <item>
             <title>Ethereum plans to suspend a key staking penalty in its January 26 upgrade</title>
             <link>https://cryptoslate.com/ethereum-plans-to-suspend-a-key-staking-penalty-in-its-jan-26-upgrade/</link>
@@ -398,14 +406,6 @@
             <description>Source: CryptoNews</description>
             <pubDate>Wed, 23 Dec 2026 19:20:00 GMT</pubDate>
             <guid isPermaLink="true">https://crypto.news/treasury-genius-act-state-stablecoin-rules/</guid>
-        </item>
-    
-        <item>
-            <title>Claude estimates just over 300 Bitcoin payments per block with a quantum backup</title>
-            <link>https://cryptoslate.com/claude-estimates-just-over-300-bitcoin-payments-per-block-with-a-quantum-backup/</link>
-            <description>Source: CryptoSlate</description>
-            <pubDate>Wed, 23 Dec 2026 19:00:33 GMT</pubDate>
-            <guid isPermaLink="true">https://cryptoslate.com/claude-estimates-just-over-300-bitcoin-payments-per-block-with-a-quantum-backup/</guid>
         </item>
     
     </channel>
