@@ -6,8 +6,24 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Thu, 24 Dec 2026 01:00:50 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 01:30:00 GMT</lastBuildDate>
         
+        <item>
+            <title>Tom Lee Justifies $188M Bitmine Package After Brutal 2026</title>
+            <link>https://news.bitcoin.com/crypto-news/bitmine-chairman-tom-lee-justifies-payment-package-as-funeral-music-play-in-the-background/</link>
+            <description>Source: Bitcoin.com</description>
+            <pubDate>Thu, 24 Dec 2026 01:30:00 GMT</pubDate>
+            <guid isPermaLink="true">https://news.bitcoin.com/crypto-news/bitmine-chairman-tom-lee-justifies-payment-package-as-funeral-music-play-in-the-background/</guid>
+        </item>
+    
+        <item>
+            <title>Evernode to shut down and relaunch after hack, warns against buying EVR</title>
+            <link>https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</link>
+            <description>Source: Cointelegraph</description>
+            <pubDate>Thu, 24 Dec 2026 01:28:26 GMT</pubDate>
+            <guid isPermaLink="true">https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</guid>
+        </item>
+    
         <item>
             <title>Drift hack lawsuit tests whether Circle had a legal duty to freeze stolen funds</title>
             <link>https://cryptoslate.com/drift-hack-lawsuit-tests-whether-circle-had-a-legal-duty-to-freeze-stolen-funds/</link>
@@ -390,22 +406,6 @@
             <description>Source: BTCManager</description>
             <pubDate>Wed, 23 Dec 2026 18:50:51 GMT</pubDate>
             <guid isPermaLink="true">https://crypto.news/emergency-bill-7-steps-to-handle-urgent-costs/</guid>
-        </item>
-    
-        <item>
-            <title>What to do when an emergency bill can’t wait until payday</title>
-            <link>https://crypto.news/emergency-bill-7-steps-to-handle-urgent-costs/</link>
-            <description>Source: CryptoNews</description>
-            <pubDate>Wed, 23 Dec 2026 18:50:51 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/emergency-bill-7-steps-to-handle-urgent-costs/</guid>
-        </item>
-    
-        <item>
-            <title>TRON Loses 1.9 Billion USDT and Still Collects $4.3 Million in Fees</title>
-            <link>https://bitcoinist.com/tron-trx-price-usdt-network-fees/</link>
-            <description>Source: Bitcoinist</description>
-            <pubDate>Wed, 23 Dec 2026 18:36:33 GMT</pubDate>
-            <guid isPermaLink="true">https://bitcoinist.com/tron-trx-price-usdt-network-fees/</guid>
         </item>
     
     </channel>
