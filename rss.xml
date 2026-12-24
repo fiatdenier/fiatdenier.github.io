@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Thu, 24 Dec 2026 21:00:09 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 21:30:14 GMT</lastBuildDate>
         
+        <item>
+            <title>Bitcoin miner Bitdeer’s $66 million profit turns into a $179 million loss under US accounting rules</title>
+            <link>https://cryptoslate.com/bitcoin-miner-bitdeers-66-million-profit-turns-into-a-179-million-loss-under-us-accounting-rules/</link>
+            <description>Source: CryptoSlate</description>
+            <pubDate>Thu, 24 Dec 2026 21:30:14 GMT</pubDate>
+            <guid isPermaLink="true">https://cryptoslate.com/bitcoin-miner-bitdeers-66-million-profit-turns-into-a-179-million-loss-under-us-accounting-rules/</guid>
+        </item>
+    
         <item>
             <title>XRP price targets $0.815 – Can tokenized stock debut fuel the next rally?</title>
             <link>https://ambcrypto.com/xrp-price-targets-0-815-can-tokenized-stock-debut-fuel-the-next-rally/</link>
@@ -398,14 +406,6 @@
             <description>Source: CryptoNews</description>
             <pubDate>Thu, 24 Dec 2026 16:00:00 GMT</pubDate>
             <guid isPermaLink="true">https://crypto.news/tencent-hunyuan-40-percent-layoff-rumor-hiring/</guid>
-        </item>
-    
-        <item>
-            <title>Bitcoin ETF Inflows Rebound as BTC Faces $51K Resistance</title>
-            <link>https://blockonomi.com/bitcoin-etf-inflows-rebound-as-btc-faces-51k-resistance/</link>
-            <description>Source: Blockonomi</description>
-            <pubDate>Thu, 24 Dec 2026 15:47:37 GMT</pubDate>
-            <guid isPermaLink="true">https://blockonomi.com/bitcoin-etf-inflows-rebound-as-btc-faces-51k-resistance/</guid>
         </item>
     
     </channel>
