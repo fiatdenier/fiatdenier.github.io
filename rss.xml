@@ -6,8 +6,24 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Fri, 25 Dec 2026 20:31:28 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 25 Dec 2026 21:00:06 GMT</lastBuildDate>
         
+        <item>
+            <title>SOL’s price fell nearly 50% this year – While Solana’s transaction count grew 43%</title>
+            <link>https://ambcrypto.com/sols-price-fell-nearly-50-this-year-while-solanas-transaction-count-grew-43/</link>
+            <description>Source: Ambcrypto</description>
+            <pubDate>Fri, 25 Dec 2026 21:00:06 GMT</pubDate>
+            <guid isPermaLink="true">https://ambcrypto.com/sols-price-fell-nearly-50-this-year-while-solanas-transaction-count-grew-43/</guid>
+        </item>
+    
+        <item>
+            <title>Coinbase Confirms Christmas Day Exploit After $84.6M Drain</title>
+            <link>https://news.bitcoin.com/security/coinbase-confirms-christmas-day-exploit-after-84-6m-drain/</link>
+            <description>Source: Bitcoin.com</description>
+            <pubDate>Fri, 25 Dec 2026 21:00:00 GMT</pubDate>
+            <guid isPermaLink="true">https://news.bitcoin.com/security/coinbase-confirms-christmas-day-exploit-after-84-6m-drain/</guid>
+        </item>
+    
         <item>
             <title>UAE investors give up 49% stake in Trump’s proposed crypto bank ahead of congressional probe</title>
             <link>https://crypto.news/uae-investors-exit-trump-crypto-bank/</link>
@@ -390,22 +406,6 @@
             <description>Source: CryptoSlate</description>
             <pubDate>Fri, 25 Dec 2026 13:30:13 GMT</pubDate>
             <guid isPermaLink="true">https://cryptoslate.com/michael-saylors-bitcoin-security-prediction-faces-a-billion-dollar-question-long-before-2140/</guid>
-        </item>
-    
-        <item>
-            <title>All I Want for Christmas Is a Bitcoin Bottom — Week in Review</title>
-            <link>https://news.bitcoin.com/opinion-and-analysis/all-i-want-for-christmas-is-a-bitcoin-bottom-week-in-review/</link>
-            <description>Source: Bitcoin.com</description>
-            <pubDate>Fri, 25 Dec 2026 13:27:46 GMT</pubDate>
-            <guid isPermaLink="true">https://news.bitcoin.com/opinion-and-analysis/all-i-want-for-christmas-is-a-bitcoin-bottom-week-in-review/</guid>
-        </item>
-    
-        <item>
-            <title>Coinbase confirms corporate funds stolen amid reports of $80M in crypto withdrawals</title>
-            <link>https://crypto.news/coinbase-confirms-corporate-funds-theft/</link>
-            <description>Source: BTCManager</description>
-            <pubDate>Fri, 25 Dec 2026 13:03:17 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/coinbase-confirms-corporate-funds-theft/</guid>
         </item>
     
     </channel>

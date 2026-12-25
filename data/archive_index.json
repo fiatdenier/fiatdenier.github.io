@@ -1062,7 +1062,7 @@
     "lastmod": "2026-12-23T23:00:58.000Z"
   },
   "2026-12-24": {
-    "count": 66,
+    "count": 64,
     "sources": 13,
     "topSources": [
       [
@@ -1079,7 +1079,7 @@
       ],
       [
         "Ambcrypto",
-        6
+        5
       ],
       [
         "NewsBTC",
@@ -1111,7 +1111,7 @@
     "lastmod": "2026-12-24T23:50:54.000Z"
   },
   "2026-12-25": {
-    "count": 108,
+    "count": 110,
     "sources": 11,
     "topSources": [
       [
@@ -1123,26 +1123,30 @@
         12
       ],
       [
+        "Ambcrypto",
+        11
+      ],
+      [
         "CryptoPotato",
         10
       ],
       [
-        "Ambcrypto",
-        10
-      ],
-      [
-        "CryptoSlate",
+        "Bitcoin.com",
         8
       ]
     ],
     "topics": [
       [
         "Price action",
-        11
+        12
       ],
       [
         "Hacks / scams",
-        11
+        12
+      ],
+      [
+        "Coinbase",
+        8
       ],
       [
         "Ethereum",
@@ -1151,12 +1155,8 @@
       [
         "XRP",
         7
-      ],
-      [
-        "Coinbase",
-        7
       ]
     ],
-    "lastmod": "2026-12-25T20:31:28.000Z"
+    "lastmod": "2026-12-25T21:00:06.000Z"
   }
 }
