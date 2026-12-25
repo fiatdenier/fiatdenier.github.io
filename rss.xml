@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Fri, 25 Dec 2026 01:49:00 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 25 Dec 2026 02:10:27 GMT</lastBuildDate>
         
+        <item>
+            <title>Closing crypto ETFs: your cash-out may differ from the last trading price</title>
+            <link>https://insidebitcoins.com/news/closing-crypto-etfs-nav-cash-out</link>
+            <description>Source: InsideBitcoin</description>
+            <pubDate>Fri, 25 Dec 2026 02:10:27 GMT</pubDate>
+            <guid isPermaLink="true">https://insidebitcoins.com/news/closing-crypto-etfs-nav-cash-out</guid>
+        </item>
+    
         <item>
             <title>6 of the biggest crypto security questions this year</title>
             <link>https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</link>
@@ -398,14 +406,6 @@
             <description>Source: CryptoSlate</description>
             <pubDate>Thu, 24 Dec 2026 17:00:00 GMT</pubDate>
             <guid isPermaLink="true">https://cryptoslate.com/evernode-plans-to-shut-down-after-hack-and-warns-against-buying-evr/</guid>
-        </item>
-    
-        <item>
-            <title>Coinbase CEO Brian Armstrong Says Decentralization Can Ease AI Fears</title>
-            <link>https://cryptopotato.com/coinbase-ceo-brian-armstrong-says-decentralization-can-ease-ai-fears/</link>
-            <description>Source: CryptoPotato</description>
-            <pubDate>Thu, 24 Dec 2026 16:58:07 GMT</pubDate>
-            <guid isPermaLink="true">https://cryptopotato.com/coinbase-ceo-brian-armstrong-says-decentralization-can-ease-ai-fears/</guid>
         </item>
     
     </channel>
