@@ -1,6 +1,54 @@
 {
   "articles": [
     {
+      "title": "Bitcoin Price Breaks $50,000. Why $48,440 Is the Bigger Test",
+      "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-50000-min-band/",
+      "source": "NewsBTC",
+      "published_at": "Fri, 25 Dec 2026 09:24:36 +0000"
+    },
+    {
+      "title": "35,864 Dormant Bitcoin Moved in 15 Days. Just 2.3% Hit Exchanges",
+      "url": "https://bitcoinist.com/dormant-bitcoin-exchange-deposits/",
+      "source": "Bitcoinist",
+      "published_at": "Fri, 25 Dec 2026 09:21:52 +0000"
+    },
+    {
+      "title": "Japan plans to extend margin interest tax exemption to crypto derivatives",
+      "url": "https://crypto.news/japan-crypto-derivatives-margin-interest-tax-exemption/",
+      "source": "BTCManager",
+      "published_at": "Fri, 25 Dec 2026 09:13:52 +0000"
+    },
+    {
+      "title": "Japan plans to extend margin interest tax exemption to crypto derivatives",
+      "url": "https://crypto.news/japan-crypto-derivatives-margin-interest-tax-exemption/",
+      "source": "CryptoNews",
+      "published_at": "Fri, 25 Dec 2026 09:13:52 +0000"
+    },
+    {
+      "title": "UE Crypto: Free mining, earn up to $3,000 per day",
+      "url": "https://crypto.news/ue-crypto-free-mining-earn-up-to-3000-per-day/",
+      "source": "BTCManager",
+      "published_at": "Fri, 25 Dec 2026 09:06:35 +0000"
+    },
+    {
+      "title": "UE Crypto: Free mining, earn up to $3,000 per day",
+      "url": "https://crypto.news/ue-crypto-free-mining-earn-up-to-3000-per-day/",
+      "source": "CryptoNews",
+      "published_at": "Fri, 25 Dec 2026 09:06:35 +0000"
+    },
+    {
+      "title": "From $1.8M to $27.1M in 3 months: Aave has its best December amid a bear market",
+      "url": "https://ambcrypto.com/from-1-8m-to-27-1m-in-3-months-aave-has-its-best-december-amid-a-bear-market/",
+      "source": "Ambcrypto",
+      "published_at": "Fri, 25 Dec 2026 09:00:52 +0000"
+    },
+    {
+      "title": "Who Is the Richest Person in Crypto? The Answer Depends on Who's Counting",
+      "url": "https://beincrypto.com/crypto-rich-list-binance-tether-owners/",
+      "source": "BeinCrypto",
+      "published_at": "Fri, 25 Dec 2026 09:00:00 +0000"
+    },
+    {
       "title": "Can Bitcoin price hold above $50,000 after an 11.6% Christmas rally?",
       "url": "https://crypto.news/can-bitcoin-price-hold-above-50000-after-an-11-6-christmas-rally/",
       "source": "BTCManager",
@@ -781,12 +829,6 @@
       "published_at": "Thu, 24 Dec 2026 13:53:29 +0000"
     },
     {
-      "title": "Bitcoin Could Hit $50,000 on Christmas and Still Leave 95% of Calls Worthless",
-      "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-options-christmas-expiry/",
-      "source": "NewsBTC",
-      "published_at": "Thu, 24 Dec 2026 13:50:31 +0000"
-    },
-    {
       "title": "Bitcoin Buyers Paid $2,200 Extra in South Korea While Coinbase Offered a Discount",
       "url": "https://bitcoinist.com/bitcoin-premium-korea-coinbase-discount/",
       "source": "Bitcoinist",
@@ -869,18 +911,6 @@
       "url": "https://crypto.news/blockworks-bitcoin-85000-2027-crypto-predictions/",
       "source": "CryptoNews",
       "published_at": "Thu, 24 Dec 2026 12:49:59 +0000"
-    },
-    {
-      "title": "Pokémon Card Thefts are Increasing Across the US and Japan",
-      "url": "https://beincrypto.com/pokemon-card-thefts-japan-us-collectible-boom/",
-      "source": "BeinCrypto",
-      "published_at": "Thu, 24 Dec 2026 12:49:11 +0000"
-    },
-    {
-      "title": "Chainlink Jumps 10.8% in a Week. Why Are Futures Traders Pulling Back?",
-      "url": "https://bitcoinist.com/chainlink-link-price-open-interest/",
-      "source": "Bitcoinist",
-      "published_at": "Thu, 24 Dec 2026 12:36:17 +0000"
     },
     {
       "title": "Russia’s largest bank Sberbank rolls out crypto trading",
@@ -1165,18 +1195,6 @@
       "published_at": "Thu, 24 Dec 2026 07:24:37 +0000"
     },
     {
-      "title": "SOL Strategies sells 35% of its Solana holdings as debt pressures mount",
-      "url": "https://crypto.news/sol-strategies-sells-solana-holdings-repay-debt/",
-      "source": "BTCManager",
-      "published_at": "Thu, 24 Dec 2026 07:19:57 +0000"
-    },
-    {
-      "title": "SOL Strategies sells 35% of its Solana holdings as debt pressures mount",
-      "url": "https://crypto.news/sol-strategies-sells-solana-holdings-repay-debt/",
-      "source": "CryptoNews",
-      "published_at": "Thu, 24 Dec 2026 07:19:57 +0000"
-    },
-    {
       "title": "Is a Mystery Whale Rotating From Bitcoin Into Ethereum? 4,408 BTC Swapped in a Month",
       "url": "https://cryptopotato.com/is-a-mystery-whale-rotating-from-bitcoin-into-ethereum-4408-btc-swapped-in-a-month/",
       "source": "CryptoPotato",
@@ -1187,18 +1205,6 @@
       "url": "https://news.bitcoin.com/featured/bitcoin-worst-trading-days-2026-quantum-panic-fed-fears-market-meltdowns/",
       "source": "Bitcoin.com",
       "published_at": "Thu, 24 Dec 2026 07:00:00 +0000"
-    },
-    {
-      "title": "Bitcoin whale pulls $87M from OKX in five days despite $128M paper loss",
-      "url": "https://crypto.news/bitcoin-whale-87m-okx-withdrawals-128m-loss/",
-      "source": "BTCManager",
-      "published_at": "Thu, 24 Dec 2026 06:56:48 +0000"
-    },
-    {
-      "title": "Bitcoin whale pulls $87M from OKX in five days despite $128M paper loss",
-      "url": "https://crypto.news/bitcoin-whale-87m-okx-withdrawals-128m-loss/",
-      "source": "CryptoNews",
-      "published_at": "Thu, 24 Dec 2026 06:56:48 +0000"
     },
     {
       "title": "Bitcoin Faces Volatility Risk Ahead of Nearly $10B Christmas Expiry",
@@ -1235,12 +1241,6 @@
       "url": "https://insidebitcoins.com/news/hong-kong-sfc-24-hour-crypto-withdrawal-wait",
       "source": "InsideBitcoin",
       "published_at": "Thu, 24 Dec 2026 02:05:33 +0000"
-    },
-    {
-      "title": "Trump Media’s 500 BTC move, PCE data, and more — Is Bitcoin’s recovery at risk?",
-      "url": "https://ambcrypto.com/trump-medias-500-btc-move-pce-data-and-more-is-bitcoins-recovery-at-risk/",
-      "source": "Ambcrypto",
-      "published_at": "Thu, 24 Dec 2026 02:00:21 +0000"
     },
     {
       "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
