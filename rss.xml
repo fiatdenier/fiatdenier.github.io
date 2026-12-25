@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Thu, 24 Dec 2026 23:50:54 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 25 Dec 2026 00:30:53 GMT</lastBuildDate>
         
+        <item>
+            <title>Bitcoin’s Worst Nightmare: Satoshi’s Return and a $52 Billion Paradox</title>
+            <link>https://beincrypto.com/satoshi-bitcoin-52-billion-paradox/</link>
+            <description>Source: BeinCrypto</description>
+            <pubDate>Fri, 25 Dec 2026 00:30:53 GMT</pubDate>
+            <guid isPermaLink="true">https://beincrypto.com/satoshi-bitcoin-52-billion-paradox/</guid>
+        </item>
+    
         <item>
             <title>Bitcoin’s $9.5 billion Christmas options expiry may be the wrong thing to worry about</title>
             <link>https://cryptoslate.com/bitcoins-christmas-options-expiry-tops-9-billion-but-history-challenges-fears-of-a-volatility-spike/</link>
@@ -396,14 +404,6 @@
             <title>Scroll DAO approves private AI network as DeFi phaseout nears</title>
             <link>https://crypto.news/scroll-dao-approves-private-ai-network-upgrade/</link>
             <description>Source: BTCManager</description>
-            <pubDate>Thu, 24 Dec 2026 16:30:00 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/scroll-dao-approves-private-ai-network-upgrade/</guid>
-        </item>
-    
-        <item>
-            <title>Scroll DAO approves private AI network as DeFi phaseout nears</title>
-            <link>https://crypto.news/scroll-dao-approves-private-ai-network-upgrade/</link>
-            <description>Source: CryptoNews</description>
             <pubDate>Thu, 24 Dec 2026 16:30:00 GMT</pubDate>
             <guid isPermaLink="true">https://crypto.news/scroll-dao-approves-private-ai-network-upgrade/</guid>
         </item>
