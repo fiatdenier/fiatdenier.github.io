@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Fri, 25 Dec 2026 00:30:53 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 25 Dec 2026 01:00:22 GMT</lastBuildDate>
         
+        <item>
+            <title>TRUMP expands to TRON – Can buyers turn the 2% rebound into a recovery?</title>
+            <link>https://ambcrypto.com/trump-expands-to-tron-can-buyers-turn-the-2-rebound-into-a-recovery/</link>
+            <description>Source: Ambcrypto</description>
+            <pubDate>Fri, 25 Dec 2026 01:00:22 GMT</pubDate>
+            <guid isPermaLink="true">https://ambcrypto.com/trump-expands-to-tron-can-buyers-turn-the-2-rebound-into-a-recovery/</guid>
+        </item>
+    
         <item>
             <title>Bitcoin’s Worst Nightmare: Satoshi’s Return and a $52 Billion Paradox</title>
             <link>https://beincrypto.com/satoshi-bitcoin-52-billion-paradox/</link>
@@ -398,14 +406,6 @@
             <description>Source: NewsBTC</description>
             <pubDate>Thu, 24 Dec 2026 16:38:28 GMT</pubDate>
             <guid isPermaLink="true">https://www.newsbtc.com/bitcoin-news/bitcoin-open-interest-gate-rally/</guid>
-        </item>
-    
-        <item>
-            <title>Scroll DAO approves private AI network as DeFi phaseout nears</title>
-            <link>https://crypto.news/scroll-dao-approves-private-ai-network-upgrade/</link>
-            <description>Source: BTCManager</description>
-            <pubDate>Thu, 24 Dec 2026 16:30:00 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/scroll-dao-approves-private-ai-network-upgrade/</guid>
         </item>
     
     </channel>
