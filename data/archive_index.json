@@ -1160,8 +1160,8 @@
     "lastmod": "2026-12-25T23:00:13.000Z"
   },
   "2026-12-26": {
-    "count": 6,
-    "sources": 3,
+    "count": 7,
+    "sources": 4,
     "topSources": [
       [
         "Ambcrypto",
@@ -1172,16 +1172,24 @@
         2
       ],
       [
+        "BTCManager",
+        1
+      ],
+      [
         "CryptoPotato",
         1
       ]
     ],
     "topics": [
       [
+        "Ethereum",
+        2
+      ],
+      [
         "Price action",
         2
       ]
     ],
-    "lastmod": "2026-12-26T05:40:14.000Z"
+    "lastmod": "2026-12-26T06:24:42.000Z"
   }
 }
