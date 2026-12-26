@@ -1160,12 +1160,12 @@
     "lastmod": "2026-12-25T23:00:13.000Z"
   },
   "2026-12-26": {
-    "count": 15,
-    "sources": 4,
+    "count": 18,
+    "sources": 5,
     "topSources": [
       [
         "BTCManager",
-        7
+        9
       ],
       [
         "Bitcoin.com",
@@ -1178,6 +1178,10 @@
       [
         "CryptoPotato",
         2
+      ],
+      [
+        "Blockonomi",
+        1
       ]
     ],
     "topics": [
@@ -1190,14 +1194,18 @@
         3
       ],
       [
+        "ETFs",
+        2
+      ],
+      [
         "XRP",
         2
       ],
       [
-        "Binance",
+        "Strategy / Saylor",
         2
       ]
     ],
-    "lastmod": "2026-12-26T08:22:10.000Z"
+    "lastmod": "2026-12-26T08:52:19.000Z"
   }
 }
