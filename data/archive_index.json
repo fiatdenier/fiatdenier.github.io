@@ -1160,12 +1160,16 @@
     "lastmod": "2026-12-25T23:00:13.000Z"
   },
   "2026-12-26": {
-    "count": 18,
+    "count": 19,
     "sources": 5,
     "topSources": [
       [
         "BTCManager",
         9
+      ],
+      [
+        "CryptoPotato",
+        3
       ],
       [
         "Bitcoin.com",
@@ -1174,10 +1178,6 @@
       [
         "Ambcrypto",
         3
-      ],
-      [
-        "CryptoPotato",
-        2
       ],
       [
         "Blockonomi",
@@ -1206,6 +1206,6 @@
         2
       ]
     ],
-    "lastmod": "2026-12-26T08:52:19.000Z"
+    "lastmod": "2026-12-26T09:13:02.000Z"
   }
 }
