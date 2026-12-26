@@ -1111,7 +1111,7 @@
     "lastmod": "2026-12-24T23:50:54.000Z"
   },
   "2026-12-25": {
-    "count": 96,
+    "count": 95,
     "sources": 11,
     "topSources": [
       [
@@ -1160,7 +1160,7 @@
     "lastmod": "2026-12-25T23:00:13.000Z"
   },
   "2026-12-26": {
-    "count": 47,
+    "count": 50,
     "sources": 12,
     "topSources": [
       [
@@ -1169,14 +1169,14 @@
       ],
       [
         "CryptoPotato",
+        8
+      ],
+      [
+        "Bitcoin.com",
         7
       ],
       [
         "CryptoSlate",
-        6
-      ],
-      [
-        "Bitcoin.com",
         6
       ],
       [
@@ -1187,10 +1187,14 @@
     "topics": [
       [
         "Price action",
-        8
+        9
       ],
       [
         "ETFs",
+        5
+      ],
+      [
+        "XRP",
         5
       ],
       [
@@ -1198,14 +1202,10 @@
         4
       ],
       [
-        "XRP",
-        4
-      ],
-      [
         "Binance",
         3
       ]
     ],
-    "lastmod": "2026-12-26T16:45:34.000Z"
+    "lastmod": "2026-12-26T17:01:03.000Z"
   }
 }
