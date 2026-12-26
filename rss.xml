@@ -6,8 +6,32 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Sat, 26 Dec 2026 12:00:31 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 26 Dec 2026 13:00:00 GMT</lastBuildDate>
         
+        <item>
+            <title>McGlone Warns Bitcoin Will Sink Below 10x Gold in 2027</title>
+            <link>https://news.bitcoin.com/price-predictions/mcglone-warns-bitcoin-will-sink-below-10x-gold-in-2027/</link>
+            <description>Source: Bitcoin.com</description>
+            <pubDate>Sat, 26 Dec 2026 13:00:00 GMT</pubDate>
+            <guid isPermaLink="true">https://news.bitcoin.com/price-predictions/mcglone-warns-bitcoin-will-sink-below-10x-gold-in-2027/</guid>
+        </item>
+    
+        <item>
+            <title>Bitcoin’s Quantum-Exposed Supply Hits Record Low: But There’s a Catch</title>
+            <link>https://cryptopotato.com/bitcoins-quantum-exposed-supply-hits-record-low-but-theres-a-catch/</link>
+            <description>Source: CryptoPotato</description>
+            <pubDate>Sat, 26 Dec 2026 12:45:10 GMT</pubDate>
+            <guid isPermaLink="true">https://cryptopotato.com/bitcoins-quantum-exposed-supply-hits-record-low-but-theres-a-catch/</guid>
+        </item>
+    
+        <item>
+            <title>Binance to Move User Accounts to Bhutan as License Questions Linger</title>
+            <link>https://beincrypto.com/binance-bhutan-users-contract-license-register/</link>
+            <description>Source: BeinCrypto</description>
+            <pubDate>Sat, 26 Dec 2026 12:36:59 GMT</pubDate>
+            <guid isPermaLink="true">https://beincrypto.com/binance-bhutan-users-contract-license-register/</guid>
+        </item>
+    
         <item>
             <title>Bitcoin ETF inflows return with record short interest hanging over BlackRock’s IBIT</title>
             <link>https://cryptoslate.com/bitcoin-etf-inflows-return-with-record-short-interest-hanging-over-blackrocks-ibit/</link>
@@ -382,30 +406,6 @@
             <description>Source: CryptoPotato</description>
             <pubDate>Fri, 25 Dec 2026 21:40:51 GMT</pubDate>
             <guid isPermaLink="true">https://cryptopotato.com/walletconnect-suffers-security-breach-what-happened-and-should-users-be-worried/</guid>
-        </item>
-    
-        <item>
-            <title>Why Wall Street Predicts a 56% Rally For SpaceX Stock in 2027</title>
-            <link>https://beincrypto.com/wall-street-spacex-stock-prediction-2027-starlink/</link>
-            <description>Source: BeinCrypto</description>
-            <pubDate>Fri, 25 Dec 2026 21:04:37 GMT</pubDate>
-            <guid isPermaLink="true">https://beincrypto.com/wall-street-spacex-stock-prediction-2027-starlink/</guid>
-        </item>
-    
-        <item>
-            <title>SOL’s price fell nearly 50% this year – While Solana’s transaction count grew 43%</title>
-            <link>https://ambcrypto.com/sols-price-fell-nearly-50-this-year-while-solanas-transaction-count-grew-43/</link>
-            <description>Source: Ambcrypto</description>
-            <pubDate>Fri, 25 Dec 2026 21:00:06 GMT</pubDate>
-            <guid isPermaLink="true">https://ambcrypto.com/sols-price-fell-nearly-50-this-year-while-solanas-transaction-count-grew-43/</guid>
-        </item>
-    
-        <item>
-            <title>Coinbase Confirms Christmas Day Exploit After $84.6M Drain</title>
-            <link>https://news.bitcoin.com/security/coinbase-confirms-christmas-day-exploit-after-84-6m-drain/</link>
-            <description>Source: Bitcoin.com</description>
-            <pubDate>Fri, 25 Dec 2026 21:00:00 GMT</pubDate>
-            <guid isPermaLink="true">https://news.bitcoin.com/security/coinbase-confirms-christmas-day-exploit-after-84-6m-drain/</guid>
         </item>
     
     </channel>
