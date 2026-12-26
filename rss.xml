@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Sat, 26 Dec 2026 20:20:12 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 26 Dec 2026 21:00:00 GMT</lastBuildDate>
         
+        <item>
+            <title>WSJ Uncovers Undisclosed Binance Breaches Before $6.3B Heist</title>
+            <link>https://news.bitcoin.com/security/wsj-uncovers-undisclosed-binance-breaches-before-6-3b-heist/</link>
+            <description>Source: Bitcoin.com</description>
+            <pubDate>Sat, 26 Dec 2026 21:00:00 GMT</pubDate>
+            <guid isPermaLink="true">https://news.bitcoin.com/security/wsj-uncovers-undisclosed-binance-breaches-before-6-3b-heist/</guid>
+        </item>
+    
         <item>
             <title>From Bitcoin’s Biggest Corporate Bull to Selling at a 50% Loss: The Rise and Fall of Bitmax</title>
             <link>https://cryptopotato.com/from-bitcoins-biggest-corporate-bull-to-selling-at-a-50-loss-the-rise-and-fall-of-bitmax/</link>
@@ -398,14 +406,6 @@
             <description>Source: CryptoNews</description>
             <pubDate>Sat, 26 Dec 2026 08:47:11 GMT</pubDate>
             <guid isPermaLink="true">https://crypto.news/crypto-etf-inflows-bitcoin-zcash-december-24-2026/</guid>
-        </item>
-    
-        <item>
-            <title>Bitcoin per share falls 8.7% at Strategy despite 182,500 BTC buying spree</title>
-            <link>https://crypto.news/bitcoin-per-share-strategy-drops-8-7/</link>
-            <description>Source: BTCManager</description>
-            <pubDate>Sat, 26 Dec 2026 08:35:58 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/bitcoin-per-share-strategy-drops-8-7/</guid>
         </item>
     
     </channel>
