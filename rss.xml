@@ -6,16 +6,8 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Sat, 26 Dec 2026 23:00:53 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 26 Dec 2026 23:00:08 GMT</lastBuildDate>
         
-        <item>
-            <title>Coinbase made $4.1B on the same tokens its CEO now calls ‘noise’ — Is the outrage justified?</title>
-            <link>https://ambcrypto.com/coinbase-made-4-1b-on-the-same-tokens-its-ceo-now-calls-noise-is-the-outrage-justified/</link>
-            <description>Source: Ambcrypto</description>
-            <pubDate>Sat, 26 Dec 2026 23:00:53 GMT</pubDate>
-            <guid isPermaLink="true">https://ambcrypto.com/coinbase-made-4-1b-on-the-same-tokens-its-ceo-now-calls-noise-is-the-outrage-justified/</guid>
-        </item>
-    
         <item>
             <title>American workers are producing more wealth while their pay buys less</title>
             <link>https://cryptoslate.com/the-american-economy-is-doing-better-than-most-americans/</link>
@@ -33,27 +25,11 @@
         </item>
     
         <item>
-            <title>El Salvador Adds 31 BTC to Bitcoin Reserves Worth $389 Million</title>
-            <link>https://blockonomi.com/el-salvador-adds-31-btc-to-bitcoin-reserves-worth-389-million/</link>
-            <description>Source: Blockonomi</description>
-            <pubDate>Sat, 26 Dec 2026 22:56:32 GMT</pubDate>
-            <guid isPermaLink="true">https://blockonomi.com/el-salvador-adds-31-btc-to-bitcoin-reserves-worth-389-million/</guid>
-        </item>
-    
-        <item>
             <title>Is China Coming for the Entire Bitcoin Mining Supply Chain?</title>
             <link>https://cryptopotato.com/is-china-coming-for-the-entire-bitcoin-mining-supply-chain/</link>
             <description>Source: CryptoPotato</description>
             <pubDate>Sat, 26 Dec 2026 22:39:35 GMT</pubDate>
             <guid isPermaLink="true">https://cryptopotato.com/is-china-coming-for-the-entire-bitcoin-mining-supply-chain/</guid>
-        </item>
-    
-        <item>
-            <title>Bitcoin’s $9.7B Christmas Options Expiry Wipes Out Bulls Above $50K</title>
-            <link>https://blockonomi.com/bitcoins-9-7b-christmas-options-expiry-wipes-out-bulls-above-50k/</link>
-            <description>Source: Blockonomi</description>
-            <pubDate>Sat, 26 Dec 2026 22:11:17 GMT</pubDate>
-            <guid isPermaLink="true">https://blockonomi.com/bitcoins-9-7b-christmas-options-expiry-wipes-out-bulls-above-50k/</guid>
         </item>
     
         <item>
@@ -102,14 +78,6 @@
             <description>Source: CryptoSlate</description>
             <pubDate>Sat, 26 Dec 2026 18:30:29 GMT</pubDate>
             <guid isPermaLink="true">https://cryptoslate.com/why-cashing-out-the-same-tether-stablecoin-could-pay-you-30000-more-if-you-bank-in-the-right-place/</guid>
-        </item>
-    
-        <item>
-            <title>Are crypto sponsorships worth the risk for England’s Premier League clubs?</title>
-            <link>https://ambcrypto.com/are-crypto-sponsorships-worth-the-risk-for-englands-premier-league-clubs/</link>
-            <description>Source: Ambcrypto</description>
-            <pubDate>Sat, 26 Dec 2026 18:30:04 GMT</pubDate>
-            <guid isPermaLink="true">https://ambcrypto.com/are-crypto-sponsorships-worth-the-risk-for-englands-premier-league-clubs/</guid>
         </item>
     
         <item>
@@ -406,6 +374,38 @@
             <description>Source: BTCManager</description>
             <pubDate>Sat, 26 Dec 2026 10:27:35 GMT</pubDate>
             <guid isPermaLink="true">https://crypto.news/tezos-vienna-upgrade-quantum-wallets-2027/</guid>
+        </item>
+    
+        <item>
+            <title>Tezos Vienna upgrade could bring quantum protection to wallets in February 2027</title>
+            <link>https://crypto.news/tezos-vienna-upgrade-quantum-wallets-2027/</link>
+            <description>Source: CryptoNews</description>
+            <pubDate>Sat, 26 Dec 2026 10:27:35 GMT</pubDate>
+            <guid isPermaLink="true">https://crypto.news/tezos-vienna-upgrade-quantum-wallets-2027/</guid>
+        </item>
+    
+        <item>
+            <title>Arthur Hayes Predicts Bitcoin Rally Before a 2008-Style Crash</title>
+            <link>https://beincrypto.com/arthur-hayes-ai-bubble-bitcoin-crash-prediction/</link>
+            <description>Source: BeinCrypto</description>
+            <pubDate>Sat, 26 Dec 2026 09:23:01 GMT</pubDate>
+            <guid isPermaLink="true">https://beincrypto.com/arthur-hayes-ai-bubble-bitcoin-crash-prediction/</guid>
+        </item>
+    
+        <item>
+            <title>Pi Network Launches 20 Million PI Rewards Initiative: Here’s How Pioneers Can Earn Free Tokens</title>
+            <link>https://cryptopotato.com/pi-network-launches-20-million-pi-rewards-initiative-heres-how-pioneers-can-earn-free-tokens/</link>
+            <description>Source: CryptoPotato</description>
+            <pubDate>Sat, 26 Dec 2026 09:13:02 GMT</pubDate>
+            <guid isPermaLink="true">https://cryptopotato.com/pi-network-launches-20-million-pi-rewards-initiative-heres-how-pioneers-can-earn-free-tokens/</guid>
+        </item>
+    
+        <item>
+            <title>Crypto ETFs draw $51M as Christmas Eve inflows rescue Bitcoin funds</title>
+            <link>https://crypto.news/crypto-etf-inflows-bitcoin-zcash-december-24-2026/</link>
+            <description>Source: BTCManager</description>
+            <pubDate>Sat, 26 Dec 2026 08:47:11 GMT</pubDate>
+            <guid isPermaLink="true">https://crypto.news/crypto-etf-inflows-bitcoin-zcash-december-24-2026/</guid>
         </item>
     
     </channel>
