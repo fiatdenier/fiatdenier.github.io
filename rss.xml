@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Sun, 27 Dec 2026 16:50:29 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 27 Dec 2026 17:00:00 GMT</lastBuildDate>
         
+        <item>
+            <title>WSJ Flags New Inflation Threat as Corporate Price Hikes Stick</title>
+            <link>https://news.bitcoin.com/finance/wsj-flags-new-inflation-threat-as-corporate-price-hikes-stick/</link>
+            <description>Source: Bitcoin.com</description>
+            <pubDate>Sun, 27 Dec 2026 17:00:00 GMT</pubDate>
+            <guid isPermaLink="true">https://news.bitcoin.com/finance/wsj-flags-new-inflation-threat-as-corporate-price-hikes-stick/</guid>
+        </item>
+    
         <item>
             <title>How Trump’s Crypto Venture Sent $366 Million to Family-Linked Wallets: Report</title>
             <link>https://cryptopotato.com/how-trumps-crypto-venture-sent-366-million-to-family-linked-wallets-report/</link>
@@ -398,14 +406,6 @@
             <description>Source: CryptoNews</description>
             <pubDate>Sun, 27 Dec 2026 09:47:52 GMT</pubDate>
             <guid isPermaLink="true">https://crypto.news/solana-co-founder-anatoly-yakovenko-2027-predictions/</guid>
-        </item>
-    
-        <item>
-            <title>One Platform Holds 98% of Hyperliquid’s $4.68 Billion in HIP-3 Bets</title>
-            <link>https://bitcoinist.com/hyperliquid-hip3-open-interest-trade-xyz/</link>
-            <description>Source: Bitcoinist</description>
-            <pubDate>Sun, 27 Dec 2026 09:32:38 GMT</pubDate>
-            <guid isPermaLink="true">https://bitcoinist.com/hyperliquid-hip3-open-interest-trade-xyz/</guid>
         </item>
     
     </channel>
