@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Sun, 27 Dec 2026 05:41:53 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 27 Dec 2026 05:58:28 GMT</lastBuildDate>
         
+        <item>
+            <title>Bitcoin Realized Price Hits 363 Day Low. Even $49,528 Is Too Much for BTC</title>
+            <link>https://bitcoinist.com/bitcoin-realized-price-49528/</link>
+            <description>Source: Bitcoinist</description>
+            <pubDate>Sun, 27 Dec 2026 05:58:28 GMT</pubDate>
+            <guid isPermaLink="true">https://bitcoinist.com/bitcoin-realized-price-49528/</guid>
+        </item>
+    
         <item>
             <title>Bitcoin Futures Outtrade Spot 11 to 1 on Binance, the Widest Gap in 14 Months</title>
             <link>https://www.newsbtc.com/bitcoin-news/bitcoin-spot-volume-binance-futures/</link>
@@ -398,14 +406,6 @@
             <description>Source: Bitcoin.com</description>
             <pubDate>Sat, 26 Dec 2026 11:00:00 GMT</pubDate>
             <guid isPermaLink="true">https://news.bitcoin.com/bitcoin-etf/bitcoin-etfs-2026-record-outflows-first-losing-year/</guid>
-        </item>
-    
-        <item>
-            <title>BlackRock controls nearly nine out of every ten dollars traded in Bitcoin ETFs overnight</title>
-            <link>https://cryptoslate.com/blackrock-controls-nearly-nine-out-of-every-ten-dollars-traded-in-bitcoin-etfs-overnight/</link>
-            <description>Source: CryptoSlate</description>
-            <pubDate>Sat, 26 Dec 2026 10:45:38 GMT</pubDate>
-            <guid isPermaLink="true">https://cryptoslate.com/blackrock-controls-nearly-nine-out-of-every-ten-dollars-traded-in-bitcoin-etfs-overnight/</guid>
         </item>
     
     </channel>
