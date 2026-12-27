@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Sun, 27 Dec 2026 07:04:16 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 27 Dec 2026 07:25:22 GMT</lastBuildDate>
         
+        <item>
+            <title>Ethereum Staking Exit Queue Falls 17%. Validators Still Face a 22 Day Wait</title>
+            <link>https://bitcoinist.com/ethereum-staking-exit-queue-shrinks/</link>
+            <description>Source: Bitcoinist</description>
+            <pubDate>Sun, 27 Dec 2026 07:25:22 GMT</pubDate>
+            <guid isPermaLink="true">https://bitcoinist.com/ethereum-staking-exit-queue-shrinks/</guid>
+        </item>
+    
         <item>
             <title>Zcash Foundation urges immediate FROST withdrawals as quantum upgrade threatens access to ZEC</title>
             <link>https://crypto.news/zcash-foundation-frost-wallets-post-quantum-upgrade/</link>
@@ -398,14 +406,6 @@
             <description>Source: BeinCrypto</description>
             <pubDate>Sat, 26 Dec 2026 12:36:59 GMT</pubDate>
             <guid isPermaLink="true">https://beincrypto.com/binance-bhutan-users-contract-license-register/</guid>
-        </item>
-    
-        <item>
-            <title>Bitcoin ETF inflows return with record short interest hanging over BlackRock’s IBIT</title>
-            <link>https://cryptoslate.com/bitcoin-etf-inflows-return-with-record-short-interest-hanging-over-blackrocks-ibit/</link>
-            <description>Source: CryptoSlate</description>
-            <pubDate>Sat, 26 Dec 2026 12:00:31 GMT</pubDate>
-            <guid isPermaLink="true">https://cryptoslate.com/bitcoin-etf-inflows-return-with-record-short-interest-hanging-over-blackrocks-ibit/</guid>
         </item>
     
     </channel>
