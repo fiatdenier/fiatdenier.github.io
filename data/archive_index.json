@@ -1160,7 +1160,7 @@
     "lastmod": "2026-12-25T23:00:13.000Z"
   },
   "2026-12-26": {
-    "count": 67,
+    "count": 66,
     "sources": 12,
     "topSources": [
       [
@@ -1172,11 +1172,11 @@
         11
       ],
       [
-        "Bitcoin.com",
-        10
+        "CryptoSlate",
+        9
       ],
       [
-        "CryptoSlate",
+        "Bitcoin.com",
         9
       ],
       [
@@ -1209,9 +1209,13 @@
     "lastmod": "2026-12-26T23:00:53.000Z"
   },
   "2026-12-27": {
-    "count": 7,
-    "sources": 5,
+    "count": 9,
+    "sources": 6,
     "topSources": [
+      [
+        "BTCManager",
+        2
+      ],
       [
         "NewsBTC",
         2
@@ -1221,19 +1225,24 @@
         2
       ],
       [
-        "BTCManager",
+        "Bitcoin.com",
         1
       ],
       [
         "Bitcoinist",
         1
-      ],
-      [
-        "Ambcrypto",
-        1
       ]
     ],
-    "topics": [],
-    "lastmod": "2026-12-27T06:58:19.000Z"
+    "topics": [
+      [
+        "Quantum",
+        3
+      ],
+      [
+        "XRP",
+        2
+      ]
+    ],
+    "lastmod": "2026-12-27T07:04:16.000Z"
   }
 }
