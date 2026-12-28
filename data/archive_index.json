@@ -1209,7 +1209,7 @@
     "lastmod": "2026-12-26T23:00:53.000Z"
   },
   "2026-12-27": {
-    "count": 83,
+    "count": 81,
     "sources": 12,
     "topSources": [
       [
@@ -1229,14 +1229,14 @@
         10
       ],
       [
-        "NewsBTC",
-        10
+        "Bitcoin.com",
+        9
       ]
     ],
     "topics": [
       [
         "Price action",
-        17
+        16
       ],
       [
         "Ethereum",
@@ -1256,5 +1256,46 @@
       ]
     ],
     "lastmod": "2026-12-27T23:30:00.000Z"
+  },
+  "2026-12-28": {
+    "count": 8,
+    "sources": 6,
+    "topSources": [
+      [
+        "Cointelegraph",
+        3
+      ],
+      [
+        "Bitcoinist",
+        1
+      ],
+      [
+        "NewsBTC",
+        1
+      ],
+      [
+        "BeinCrypto",
+        1
+      ],
+      [
+        "InsideBitcoin",
+        1
+      ]
+    ],
+    "topics": [
+      [
+        "Price action",
+        3
+      ],
+      [
+        "Coinbase",
+        2
+      ],
+      [
+        "Hacks / scams",
+        2
+      ]
+    ],
+    "lastmod": "2026-12-28T04:50:19.000Z"
   }
 }
