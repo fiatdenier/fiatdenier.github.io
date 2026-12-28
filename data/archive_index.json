@@ -1209,7 +1209,7 @@
     "lastmod": "2026-12-26T23:00:53.000Z"
   },
   "2026-12-27": {
-    "count": 62,
+    "count": 60,
     "sources": 12,
     "topSources": [
       [
@@ -1258,34 +1258,34 @@
     "lastmod": "2026-12-27T23:30:00.000Z"
   },
   "2026-12-28": {
-    "count": 63,
-    "sources": 12,
+    "count": 70,
+    "sources": 13,
     "topSources": [
       [
         "BTCManager",
-        24
+        26
       ],
       [
-        "BeinCrypto",
+        "Cointelegraph",
+        7
+      ],
+      [
+        "NewsBTC",
         7
       ],
       [
         "Bitcoinist",
-        6
+        7
       ],
       [
-        "NewsBTC",
-        6
-      ],
-      [
-        "Cointelegraph",
-        6
+        "BeinCrypto",
+        7
       ]
     ],
     "topics": [
       [
         "Price action",
-        9
+        11
       ],
       [
         "Mining",
@@ -1301,9 +1301,9 @@
       ],
       [
         "XRP",
-        3
+        4
       ]
     ],
-    "lastmod": "2026-12-28T10:21:39.000Z"
+    "lastmod": "2026-12-28T10:51:50.000Z"
   }
 }
