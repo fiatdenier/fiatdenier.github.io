@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Sun, 27 Dec 2026 23:00:34 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 27 Dec 2026 23:30:00 GMT</lastBuildDate>
         
+        <item>
+            <title>One Nvidia Supplier Just Made a Move That Could Boost NVDA Stock in 2027</title>
+            <link>https://beincrypto.com/nvidia-stock-2027-sk-hynix-memory/</link>
+            <description>Source: BeinCrypto</description>
+            <pubDate>Sun, 27 Dec 2026 23:30:00 GMT</pubDate>
+            <guid isPermaLink="true">https://beincrypto.com/nvidia-stock-2027-sk-hynix-memory/</guid>
+        </item>
+    
         <item>
             <title>Is Bitcoin’s 1.48M BTC ‘sell-off’ actually just a massive security upgrade?</title>
             <link>https://ambcrypto.com/is-bitcoins-1-48m-btc-sell-off-actually-just-a-massive-security-upgrade/</link>
@@ -398,14 +406,6 @@
             <description>Source: CryptoNews</description>
             <pubDate>Sun, 27 Dec 2026 14:54:24 GMT</pubDate>
             <guid isPermaLink="true">https://crypto.news/ethereum-price-in-2027-and-how-much-ground-eth-could-realistically-recover/</guid>
-        </item>
-    
-        <item>
-            <title>Cardano’s proposed 7% staking margin could cut one pool’s fees and raise another’s</title>
-            <link>https://cryptoslate.com/cardanos-proposed-7-staking-margin-could-cut-one-pools-fees-and-raise-anothers/</link>
-            <description>Source: CryptoSlate</description>
-            <pubDate>Sun, 27 Dec 2026 14:04:42 GMT</pubDate>
-            <guid isPermaLink="true">https://cryptoslate.com/cardanos-proposed-7-staking-margin-could-cut-one-pools-fees-and-raise-anothers/</guid>
         </item>
     
     </channel>
