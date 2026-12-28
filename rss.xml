@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Mon, 28 Dec 2026 01:41:23 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 28 Dec 2026 03:28:24 GMT</lastBuildDate>
         
+        <item>
+            <title>Bitcoin slips to $48.5K as Christmas rally loses steam again</title>
+            <link>https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</link>
+            <description>Source: Cointelegraph</description>
+            <pubDate>Mon, 28 Dec 2026 03:28:24 GMT</pubDate>
+            <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</guid>
+        </item>
+    
         <item>
             <title>Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest</title>
             <link>https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</link>
@@ -398,14 +406,6 @@
             <description>Source: NewsBTC</description>
             <pubDate>Sun, 27 Dec 2026 14:57:38 GMT</pubDate>
             <guid isPermaLink="true">https://www.newsbtc.com/news/ethereum/ethereum-price-bitcoin-eth-supply/</guid>
-        </item>
-    
-        <item>
-            <title>TRON’s Daily USDT Volume Plunges $5 Billion. TRX Barely Flinches</title>
-            <link>https://bitcoinist.com/tron-usdt-transfers-trx-energy-burn/</link>
-            <description>Source: Bitcoinist</description>
-            <pubDate>Sun, 27 Dec 2026 14:55:55 GMT</pubDate>
-            <guid isPermaLink="true">https://bitcoinist.com/tron-usdt-transfers-trx-energy-burn/</guid>
         </item>
     
     </channel>
