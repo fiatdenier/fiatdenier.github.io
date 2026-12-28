@@ -1209,7 +1209,7 @@
     "lastmod": "2026-12-26T23:00:53.000Z"
   },
   "2026-12-27": {
-    "count": 81,
+    "count": 80,
     "sources": 12,
     "topSources": [
       [
@@ -1218,7 +1218,7 @@
       ],
       [
         "BeinCrypto",
-        11
+        10
       ],
       [
         "CryptoSlate",
@@ -1258,16 +1258,20 @@
     "lastmod": "2026-12-27T23:30:00.000Z"
   },
   "2026-12-28": {
-    "count": 9,
+    "count": 12,
     "sources": 7,
     "topSources": [
+      [
+        "BTCManager",
+        3
+      ],
       [
         "Cointelegraph",
         3
       ],
       [
-        "BTCManager",
-        1
+        "BeinCrypto",
+        2
       ],
       [
         "Bitcoinist",
@@ -1275,10 +1279,6 @@
       ],
       [
         "NewsBTC",
-        1
-      ],
-      [
-        "BeinCrypto",
         1
       ]
     ],
@@ -1296,6 +1296,6 @@
         2
       ]
     ],
-    "lastmod": "2026-12-28T05:26:57.000Z"
+    "lastmod": "2026-12-28T05:59:02.000Z"
   }
 }
