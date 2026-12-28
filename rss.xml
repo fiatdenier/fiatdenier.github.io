@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Mon, 28 Dec 2026 03:28:24 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 28 Dec 2026 04:06:01 GMT</lastBuildDate>
         
+        <item>
+            <title>Is Satoshi&apos;s Name Hidden in the Bitcoin Whitepaper? A Coinbase Director Checked</title>
+            <link>https://beincrypto.com/coinbase-satoshi-whitepaper-pdf-discovery/</link>
+            <description>Source: BeinCrypto</description>
+            <pubDate>Mon, 28 Dec 2026 04:06:01 GMT</pubDate>
+            <guid isPermaLink="true">https://beincrypto.com/coinbase-satoshi-whitepaper-pdf-discovery/</guid>
+        </item>
+    
         <item>
             <title>Bitcoin slips to $48.5K as Christmas rally loses steam again</title>
             <link>https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</link>
@@ -398,14 +406,6 @@
             <description>Source: Bitcoin.com</description>
             <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
             <guid isPermaLink="true">https://news.bitcoin.com/featured/narrative-of-the-year-2026-crypto-ideas-grabbed-investors-markets/</guid>
-        </item>
-    
-        <item>
-            <title>Bitcoin Made $482 on $10,000 in a Week. Ethereum Made Just $99</title>
-            <link>https://www.newsbtc.com/news/ethereum/ethereum-price-bitcoin-eth-supply/</link>
-            <description>Source: NewsBTC</description>
-            <pubDate>Sun, 27 Dec 2026 14:57:38 GMT</pubDate>
-            <guid isPermaLink="true">https://www.newsbtc.com/news/ethereum/ethereum-price-bitcoin-eth-supply/</guid>
         </item>
     
     </channel>
