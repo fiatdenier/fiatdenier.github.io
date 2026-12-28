@@ -1209,7 +1209,7 @@
     "lastmod": "2026-12-26T23:00:53.000Z"
   },
   "2026-12-27": {
-    "count": 74,
+    "count": 73,
     "sources": 12,
     "topSources": [
       [
@@ -1258,15 +1258,19 @@
     "lastmod": "2026-12-27T23:30:00.000Z"
   },
   "2026-12-28": {
-    "count": 29,
+    "count": 32,
     "sources": 9,
     "topSources": [
       [
         "BTCManager",
-        9
+        11
       ],
       [
         "NewsBTC",
+        4
+      ],
+      [
+        "Bitcoinist",
         4
       ],
       [
@@ -1275,10 +1279,6 @@
       ],
       [
         "CryptoPotato",
-        3
-      ],
-      [
-        "Bitcoinist",
         3
       ]
     ],
@@ -1304,6 +1304,6 @@
         2
       ]
     ],
-    "lastmod": "2026-12-28T07:26:39.000Z"
+    "lastmod": "2026-12-28T07:43:53.000Z"
   }
 }
