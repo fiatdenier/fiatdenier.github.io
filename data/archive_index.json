@@ -1258,12 +1258,12 @@
     "lastmod": "2026-12-27T23:00:34.000Z"
   },
   "2026-12-28": {
-    "count": 115,
+    "count": 114,
     "sources": 15,
     "topSources": [
       [
         "BTCManager",
-        26
+        25
       ],
       [
         "Cointelegraph",
@@ -1307,27 +1307,27 @@
     "lastmod": "2026-12-28T23:11:33.000Z"
   },
   "2026-12-29": {
-    "count": 64,
+    "count": 69,
     "sources": 11,
     "topSources": [
       [
         "BTCManager",
-        24
+        25
       ],
       [
         "CryptoSlate",
         9
       ],
       [
-        "CryptoPotato",
-        5
-      ],
-      [
         "Cointelegraph",
+        7
+      ],
+      [
+        "Ambcrypto",
         5
       ],
       [
-        "BeinCrypto",
+        "CryptoPotato",
         5
       ]
     ],
@@ -1342,7 +1342,7 @@
       ],
       [
         "Quantum",
-        5
+        6
       ],
       [
         "Stablecoins",
@@ -1353,6 +1353,6 @@
         3
       ]
     ],
-    "lastmod": "2026-12-29T10:54:12.000Z"
+    "lastmod": "2026-12-29T11:16:05.000Z"
   }
 }
