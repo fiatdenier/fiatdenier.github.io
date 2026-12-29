@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Tue, 29 Dec 2026 00:20:45 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 29 Dec 2026 00:30:31 GMT</lastBuildDate>
         
+        <item>
+            <title>Bitcoin holders could pay twice to solve a problem they never face</title>
+            <link>https://cryptoslate.com/bitcoin-holders-could-pay-twice-to-solve-a-problem-they-never-face/</link>
+            <description>Source: CryptoSlate</description>
+            <pubDate>Tue, 29 Dec 2026 00:30:31 GMT</pubDate>
+            <guid isPermaLink="true">https://cryptoslate.com/bitcoin-holders-could-pay-twice-to-solve-a-problem-they-never-face/</guid>
+        </item>
+    
         <item>
             <title>Aave proposal seeks to accelerate $477M leveraged ETH unwind</title>
             <link>https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</link>
@@ -398,14 +406,6 @@
             <description>Source: CryptoNews</description>
             <pubDate>Mon, 28 Dec 2026 17:54:07 GMT</pubDate>
             <guid isPermaLink="true">https://crypto.news/xrp-ledger-privacy-upgrade-7-votes-short/</guid>
-        </item>
-    
-        <item>
-            <title>Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000</title>
-            <link>https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below</link>
-            <description>Source: Decrypt</description>
-            <pubDate>Mon, 28 Dec 2026 17:50:47 GMT</pubDate>
-            <guid isPermaLink="true">https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below</guid>
         </item>
     
     </channel>
