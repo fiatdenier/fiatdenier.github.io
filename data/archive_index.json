@@ -1258,7 +1258,7 @@
     "lastmod": "2026-12-27T23:00:34.000Z"
   },
   "2026-12-28": {
-    "count": 84,
+    "count": 82,
     "sources": 13,
     "topSources": [
       [
@@ -1274,12 +1274,12 @@
         14
       ],
       [
-        "Ambcrypto",
+        "Decrypt",
         8
       ],
       [
-        "Decrypt",
-        8
+        "Ambcrypto",
+        7
       ]
     ],
     "topics": [
@@ -1292,12 +1292,12 @@
         6
       ],
       [
-        "Ethereum",
+        "XRP",
         5
       ],
       [
-        "XRP",
-        5
+        "Ethereum",
+        4
       ],
       [
         "Stablecoins",
@@ -1307,7 +1307,7 @@
     "lastmod": "2026-12-28T23:11:33.000Z"
   },
   "2026-12-29": {
-    "count": 116,
+    "count": 120,
     "sources": 14,
     "topSources": [
       [
@@ -1319,26 +1319,26 @@
         13
       ],
       [
+        "CryptoPotato",
+        11
+      ],
+      [
         "CryptoSlate",
         10
       ],
       [
         "BeinCrypto",
         10
-      ],
-      [
-        "NewsBTC",
-        9
       ]
     ],
     "topics": [
       [
         "Price action",
-        18
+        21
       ],
       [
         "Ethereum",
-        10
+        11
       ],
       [
         "Quantum",
@@ -1346,13 +1346,13 @@
       ],
       [
         "Stablecoins",
-        7
+        8
       ],
       [
-        "ETFs",
-        6
+        "Solana",
+        7
       ]
     ],
-    "lastmod": "2026-12-29T16:52:57.000Z"
+    "lastmod": "2026-12-29T17:25:18.000Z"
   }
 }
