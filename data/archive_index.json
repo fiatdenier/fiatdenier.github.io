@@ -1258,7 +1258,7 @@
     "lastmod": "2026-12-27T23:00:34.000Z"
   },
   "2026-12-28": {
-    "count": 157,
+    "count": 156,
     "sources": 15,
     "topSources": [
       [
@@ -1289,7 +1289,7 @@
       ],
       [
         "Ethereum",
-        12
+        11
       ],
       [
         "Strategy / Saylor",
@@ -1301,9 +1301,34 @@
       ],
       [
         "Solana",
-        8
+        7
       ]
     ],
     "lastmod": "2026-12-28T23:11:33.000Z"
+  },
+  "2026-12-29": {
+    "count": 5,
+    "sources": 3,
+    "topSources": [
+      [
+        "CryptoSlate",
+        3
+      ],
+      [
+        "Ambcrypto",
+        1
+      ],
+      [
+        "Cointelegraph",
+        1
+      ]
+    ],
+    "topics": [
+      [
+        "Price action",
+        2
+      ]
+    ],
+    "lastmod": "2026-12-29T01:50:01.000Z"
   }
 }
