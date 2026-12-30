@@ -6,8 +6,24 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Wed, 30 Dec 2026 22:50:11 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 30 Dec 2026 23:00:11 GMT</lastBuildDate>
         
+        <item>
+            <title>Bittensor halts block production after suspected security breach — How far will TAO fall?</title>
+            <link>https://ambcrypto.com/bittensor-halts-block-production-after-suspected-security-breach-how-far-will-tao-fall/</link>
+            <description>Source: Ambcrypto</description>
+            <pubDate>Wed, 30 Dec 2026 23:00:11 GMT</pubDate>
+            <guid isPermaLink="true">https://ambcrypto.com/bittensor-halts-block-production-after-suspected-security-breach-how-far-will-tao-fall/</guid>
+        </item>
+    
+        <item>
+            <title>Coinbase’s 2026 Highlights: Stock Trading, 700 Job Cuts, and a $719M Profit Rebound</title>
+            <link>https://news.bitcoin.com/exchanges/coinbase-2026-highlights-stock-trading-700-job-cuts-719m-profit-rebound/</link>
+            <description>Source: Bitcoin.com</description>
+            <pubDate>Wed, 30 Dec 2026 23:00:00 GMT</pubDate>
+            <guid isPermaLink="true">https://news.bitcoin.com/exchanges/coinbase-2026-highlights-stock-trading-700-job-cuts-719m-profit-rebound/</guid>
+        </item>
+    
         <item>
             <title>Ethereum ETF outflows fell 85% in December but BlackRock accounted for the entire improvement</title>
             <link>https://cryptoslate.com/ethereum-etf-outflows-fell-85-in-december-but-blackrock-accounted-for-the-entire-improvement/</link>
@@ -390,22 +406,6 @@
             <description>Source: CryptoSlate</description>
             <pubDate>Wed, 30 Dec 2026 17:00:50 GMT</pubDate>
             <guid isPermaLink="true">https://cryptoslate.com/why-a-bitcoin-block-with-10-fewer-transactions-took-up-over-twice-the-space/</guid>
-        </item>
-    
-        <item>
-            <title>Bitcoin’s 55-day capitulation shows first cracks as short-term holder stress eases</title>
-            <link>https://ambcrypto.com/bitcoins-55-day-capitulation-shows-first-cracks-as-short-term-holder-stress-eases/</link>
-            <description>Source: Ambcrypto</description>
-            <pubDate>Wed, 30 Dec 2026 17:00:21 GMT</pubDate>
-            <guid isPermaLink="true">https://ambcrypto.com/bitcoins-55-day-capitulation-shows-first-cracks-as-short-term-holder-stress-eases/</guid>
-        </item>
-    
-        <item>
-            <title>Federal Judge Blocks CFTC Single-Stock Perpetuals Approvals</title>
-            <link>https://news.bitcoin.com/regulation-and-legal/federal-judge-blocks-cftc-single-stock-perpetuals-approvals/</link>
-            <description>Source: Bitcoin.com</description>
-            <pubDate>Wed, 30 Dec 2026 17:00:00 GMT</pubDate>
-            <guid isPermaLink="true">https://news.bitcoin.com/regulation-and-legal/federal-judge-blocks-cftc-single-stock-perpetuals-approvals/</guid>
         </item>
     
     </channel>
