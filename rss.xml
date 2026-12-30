@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Wed, 30 Dec 2026 01:54:41 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 30 Dec 2026 03:00:00 GMT</lastBuildDate>
         
+        <item>
+            <title>Solana ETFs in 2026: From $1.91 Billion Peak to Year-End Slump</title>
+            <link>https://news.bitcoin.com/featured/solana-etfs-2026-1-91-billion-peak-year-end-slump/</link>
+            <description>Source: Bitcoin.com</description>
+            <pubDate>Wed, 30 Dec 2026 03:00:00 GMT</pubDate>
+            <guid isPermaLink="true">https://news.bitcoin.com/featured/solana-etfs-2026-1-91-billion-peak-year-end-slump/</guid>
+        </item>
+    
         <item>
             <title>Arthur Hayes Calls Anthropic and OpenAI “Bad Businesses,” But Won’t Bet Against Them</title>
             <link>https://beincrypto.com/arthur-hayes-short-anthropic-openai/</link>
@@ -398,14 +406,6 @@
             <description>Source: NewsBTC</description>
             <pubDate>Tue, 29 Dec 2026 19:11:39 GMT</pubDate>
             <guid isPermaLink="true">https://www.newsbtc.com/news/binance-340-million-users/</guid>
-        </item>
-    
-        <item>
-            <title>Argentina rules out crypto payments for citizenship amid economic recession</title>
-            <link>https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</link>
-            <description>Source: Cointelegraph</description>
-            <pubDate>Tue, 29 Dec 2026 19:07:10 GMT</pubDate>
-            <guid isPermaLink="true">https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</guid>
         </item>
     
     </channel>
