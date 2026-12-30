@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Wed, 30 Dec 2026 17:27:24 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 30 Dec 2026 17:46:32 GMT</lastBuildDate>
         
+        <item>
+            <title>SpaceX Stock Sinks After Musk’s Engineers Get Caught Secretly Using Claude to Train Grok</title>
+            <link>https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok</link>
+            <description>Source: Decrypt</description>
+            <pubDate>Wed, 30 Dec 2026 17:46:32 GMT</pubDate>
+            <guid isPermaLink="true">https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok</guid>
+        </item>
+    
         <item>
             <title>Gram Hit $2.91 in May. A Dollar Would Be a Win in 2027</title>
             <link>https://bitcoinist.com/gram-price-prediction-2027-toncoin-dollar/</link>
@@ -398,14 +406,6 @@
             <description>Source: CCN</description>
             <pubDate>Wed, 30 Dec 2026 13:07:16 GMT</pubDate>
             <guid isPermaLink="true">https://www.ccn.com/news/crypto/satoshi-nakamotos-bitcoin-1-billion-single-coin-moving/</guid>
-        </item>
-    
-        <item>
-            <title>Would Bitcoin survive a zombie apocalypse? Big Questions</title>
-            <link>https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</link>
-            <description>Source: Cointelegraph</description>
-            <pubDate>Wed, 30 Dec 2026 13:03:00 GMT</pubDate>
-            <guid isPermaLink="true">https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</guid>
         </item>
     
     </channel>
