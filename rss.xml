@@ -6,8 +6,24 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Wed, 30 Dec 2026 03:46:08 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 30 Dec 2026 04:22:24 GMT</lastBuildDate>
         
+        <item>
+            <title>Which US Crypto Rules Can the New Congress Undo in 2027?</title>
+            <link>https://bitcoinist.com/us-crypto-rules-2027/</link>
+            <description>Source: Bitcoinist</description>
+            <pubDate>Wed, 30 Dec 2026 04:22:24 GMT</pubDate>
+            <guid isPermaLink="true">https://bitcoinist.com/us-crypto-rules-2027/</guid>
+        </item>
+    
+        <item>
+            <title>Coinbase confirms $87.5M loss from Christmas Day exploit</title>
+            <link>https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</link>
+            <description>Source: Cointelegraph</description>
+            <pubDate>Wed, 30 Dec 2026 03:58:16 GMT</pubDate>
+            <guid isPermaLink="true">https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</guid>
+        </item>
+    
         <item>
             <title>The $87.5 Million Coinbase Hack and the 26 Minutes After the Alarm</title>
             <link>https://bitcoinist.com/coinbase-hack-solana-deposits/</link>
@@ -390,22 +406,6 @@
             <description>Source: BTCManager</description>
             <pubDate>Tue, 29 Dec 2026 19:39:28 GMT</pubDate>
             <guid isPermaLink="true">https://crypto.news/single-stock-perpetuals-cftc-approval-halted/</guid>
-        </item>
-    
-        <item>
-            <title>Single-stock perpetuals face US court setback as judge halts CFTC approvals</title>
-            <link>https://crypto.news/single-stock-perpetuals-cftc-approval-halted/</link>
-            <description>Source: CryptoNews</description>
-            <pubDate>Tue, 29 Dec 2026 19:39:28 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/single-stock-perpetuals-cftc-approval-halted/</guid>
-        </item>
-    
-        <item>
-            <title>STRC vs. Credit ETFs: Michael Saylor Shares One-Year Performance Data</title>
-            <link>https://cryptopotato.com/strc-vs-credit-etfs-michael-saylor-shares-one-year-performance-data/</link>
-            <description>Source: CryptoPotato</description>
-            <pubDate>Tue, 29 Dec 2026 19:28:57 GMT</pubDate>
-            <guid isPermaLink="true">https://cryptopotato.com/strc-vs-credit-etfs-michael-saylor-shares-one-year-performance-data/</guid>
         </item>
     
     </channel>
