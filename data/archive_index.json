@@ -1307,7 +1307,7 @@
     "lastmod": "2026-12-28T23:00:53.000Z"
   },
   "2026-12-29": {
-    "count": 156,
+    "count": 155,
     "sources": 14,
     "topSources": [
       [
@@ -1345,20 +1345,28 @@
         11
       ],
       [
-        "ETFs",
+        "Stablecoins",
         9
       ],
       [
-        "Stablecoins",
+        "Hacks / scams",
         9
       ]
     ],
     "lastmod": "2026-12-29T23:02:40.000Z"
   },
   "2026-12-30": {
-    "count": 8,
+    "count": 10,
     "sources": 5,
     "topSources": [
+      [
+        "CryptoSlate",
+        3
+      ],
+      [
+        "Ambcrypto",
+        2
+      ],
       [
         "Bitcoin.com",
         2
@@ -1368,19 +1376,11 @@
         2
       ],
       [
-        "CryptoSlate",
-        2
-      ],
-      [
         "Cointelegraph",
-        1
-      ],
-      [
-        "Ambcrypto",
         1
       ]
     ],
     "topics": [],
-    "lastmod": "2026-12-30T03:00:00.000Z"
+    "lastmod": "2026-12-30T03:10:35.000Z"
   }
 }
