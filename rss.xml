@@ -6,8 +6,24 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Wed, 30 Dec 2026 03:10:35 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 30 Dec 2026 03:46:08 GMT</lastBuildDate>
         
+        <item>
+            <title>The $87.5 Million Coinbase Hack and the 26 Minutes After the Alarm</title>
+            <link>https://bitcoinist.com/coinbase-hack-solana-deposits/</link>
+            <description>Source: Bitcoinist</description>
+            <pubDate>Wed, 30 Dec 2026 03:46:08 GMT</pubDate>
+            <guid isPermaLink="true">https://bitcoinist.com/coinbase-hack-solana-deposits/</guid>
+        </item>
+    
+        <item>
+            <title>Why South Korea Blocked Naver’s $11 Billion Upbit Deal</title>
+            <link>https://www.newsbtc.com/crypto-news/naver-upbit-deal-blocked/</link>
+            <description>Source: NewsBTC</description>
+            <pubDate>Wed, 30 Dec 2026 03:44:29 GMT</pubDate>
+            <guid isPermaLink="true">https://www.newsbtc.com/crypto-news/naver-upbit-deal-blocked/</guid>
+        </item>
+    
         <item>
             <title>Aave restricts Chainlink deposits while expanding capacity for Coinbase’s wrapped Bitcoin</title>
             <link>https://cryptoslate.com/aave-restricts-chainlink-deposits-while-expanding-capacity-for-coinbases-wrapped-bitcoin/</link>
@@ -390,22 +406,6 @@
             <description>Source: CryptoPotato</description>
             <pubDate>Tue, 29 Dec 2026 19:28:57 GMT</pubDate>
             <guid isPermaLink="true">https://cryptopotato.com/strc-vs-credit-etfs-michael-saylor-shares-one-year-performance-data/</guid>
-        </item>
-    
-        <item>
-            <title>One of the World&apos;s Top Bitcoin Mining Nations Is Now Mining for the State</title>
-            <link>https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve</link>
-            <description>Source: Decrypt</description>
-            <pubDate>Tue, 29 Dec 2026 19:16:03 GMT</pubDate>
-            <guid isPermaLink="true">https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve</guid>
-        </item>
-    
-        <item>
-            <title>One French bank breach accounts for 92% of $254 million in tracked bank thefts</title>
-            <link>https://cryptoslate.com/one-french-bank-accounts-for-92-of-batcoinzs-254-1-million-breach-tally/</link>
-            <description>Source: CryptoSlate</description>
-            <pubDate>Tue, 29 Dec 2026 19:15:39 GMT</pubDate>
-            <guid isPermaLink="true">https://cryptoslate.com/one-french-bank-accounts-for-92-of-batcoinzs-254-1-million-breach-tally/</guid>
         </item>
     
     </channel>
