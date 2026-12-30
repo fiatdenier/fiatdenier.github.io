@@ -6,8 +6,32 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Wed, 30 Dec 2026 14:45:33 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 30 Dec 2026 15:00:00 GMT</lastBuildDate>
         
+        <item>
+            <title>Blackrock 2026 Crypto Recap: ETF Losses vs Tokenization Growth</title>
+            <link>https://news.bitcoin.com/featured/blackrocks-2026-crypto-review-etf-losses-tokenization-growth/</link>
+            <description>Source: Bitcoin.com</description>
+            <pubDate>Wed, 30 Dec 2026 15:00:00 GMT</pubDate>
+            <guid isPermaLink="true">https://news.bitcoin.com/featured/blackrocks-2026-crypto-review-etf-losses-tokenization-growth/</guid>
+        </item>
+    
+        <item>
+            <title>Viral Post Claims Satoshi Mined Bitcoin With a PlayStation 3. Is It True?</title>
+            <link>https://beincrypto.com/satoshi-bitcoin-mining-playstation-3/</link>
+            <description>Source: BeinCrypto</description>
+            <pubDate>Wed, 30 Dec 2026 15:00:00 GMT</pubDate>
+            <guid isPermaLink="true">https://beincrypto.com/satoshi-bitcoin-mining-playstation-3/</guid>
+        </item>
+    
+        <item>
+            <title>Kraken struggles to restore bank transfers across Brazil, Mexico and Argentina</title>
+            <link>https://cryptoslate.com/kraken-struggles-to-restore-bank-transfers-across-brazil-mexico-and-argentina/</link>
+            <description>Source: CryptoSlate</description>
+            <pubDate>Wed, 30 Dec 2026 15:00:00 GMT</pubDate>
+            <guid isPermaLink="true">https://cryptoslate.com/kraken-struggles-to-restore-bank-transfers-across-brazil-mexico-and-argentina/</guid>
+        </item>
+    
         <item>
             <title>QNT Quadrupled in a Week. A Return to $155 May Hang on How Banks Pay</title>
             <link>https://bitcoinist.com/quant-qnt-2027-bank-payments/</link>
@@ -382,30 +406,6 @@
             <description>Source: BTCManager</description>
             <pubDate>Wed, 30 Dec 2026 10:35:38 GMT</pubDate>
             <guid isPermaLink="true">https://crypto.news/binance-hot-wallet-migration-six-networks-after-hack/</guid>
-        </item>
-    
-        <item>
-            <title>Binance to move funds from nine hot wallets across six networks after $6.34B hack</title>
-            <link>https://crypto.news/binance-hot-wallet-migration-six-networks-after-hack/</link>
-            <description>Source: CryptoNews</description>
-            <pubDate>Wed, 30 Dec 2026 10:35:38 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/binance-hot-wallet-migration-six-networks-after-hack/</guid>
-        </item>
-    
-        <item>
-            <title>US judge freezes stock perpetuals approvals but leaves Kalshi’s Bitcoin contract untouched</title>
-            <link>https://cryptoslate.com/us-judge-freezes-stock-perpetuals-approvals-but-leaves-kalshis-bitcoin-contract-untouched/</link>
-            <description>Source: CryptoSlate</description>
-            <pubDate>Wed, 30 Dec 2026 10:31:01 GMT</pubDate>
-            <guid isPermaLink="true">https://cryptoslate.com/us-judge-freezes-stock-perpetuals-approvals-but-leaves-kalshis-bitcoin-contract-untouched/</guid>
-        </item>
-    
-        <item>
-            <title>Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play</title>
-            <link>https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</link>
-            <description>Source: Cointelegraph</description>
-            <pubDate>Wed, 30 Dec 2026 10:25:56 GMT</pubDate>
-            <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</guid>
         </item>
     
     </channel>
