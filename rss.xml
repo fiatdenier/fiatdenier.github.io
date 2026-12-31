@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Thu, 31 Dec 2026 20:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 31 Dec 2026 20:50:03 GMT</lastBuildDate>
         
+        <item>
+            <title>Coinbase can put Bitcoin purchase costs on your tax form without reporting them to the IRS</title>
+            <link>https://cryptoslate.com/coinbase-can-put-bitcoin-purchase-costs-on-your-tax-form-without-reporting-them-to-the-irs/</link>
+            <description>Source: CryptoSlate</description>
+            <pubDate>Thu, 31 Dec 2026 20:50:03 GMT</pubDate>
+            <guid isPermaLink="true">https://cryptoslate.com/coinbase-can-put-bitcoin-purchase-costs-on-your-tax-form-without-reporting-them-to-the-irs/</guid>
+        </item>
+    
         <item>
             <title>Russia’s crypto tax law puts exchanges in charge of collecting taxes from 2028</title>
             <link>https://crypto.news/russias-crypto-tax-law-exchanges-2028/</link>
@@ -398,14 +406,6 @@
             <description>Source: CryptoNews</description>
             <pubDate>Thu, 31 Dec 2026 14:38:15 GMT</pubDate>
             <guid isPermaLink="true">https://crypto.news/megaeth-acquisition-defi-team-hrt-2027/</guid>
-        </item>
-    
-        <item>
-            <title>Bittensor hack puts missed RISC Zero patch under scrutiny after $37m theft</title>
-            <link>https://crypto.news/bittensor-hack-risc-zero-missed-security-patch/</link>
-            <description>Source: BTCManager</description>
-            <pubDate>Thu, 31 Dec 2026 14:22:15 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/bittensor-hack-risc-zero-missed-security-patch/</guid>
         </item>
     
     </channel>
