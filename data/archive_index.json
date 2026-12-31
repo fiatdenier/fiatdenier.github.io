@@ -1356,7 +1356,7 @@
     "lastmod": "2026-12-29T23:02:40.000Z"
   },
   "2026-12-30": {
-    "count": 150,
+    "count": 149,
     "sources": 16,
     "topSources": [
       [
@@ -1405,11 +1405,15 @@
     "lastmod": "2026-12-30T23:31:41.000Z"
   },
   "2026-12-31": {
-    "count": 17,
+    "count": 23,
     "sources": 7,
     "topSources": [
       [
         "BeinCrypto",
+        6
+      ],
+      [
+        "BTCManager",
         5
       ],
       [
@@ -1417,16 +1421,12 @@
         4
       ],
       [
-        "Ambcrypto",
+        "Cointelegraph",
         3
       ],
       [
-        "Cointelegraph",
-        2
-      ],
-      [
-        "BTCManager",
-        1
+        "Ambcrypto",
+        3
       ]
     ],
     "topics": [
@@ -1435,10 +1435,18 @@
         3
       ],
       [
+        "ETFs",
+        2
+      ],
+      [
+        "Ethereum",
+        2
+      ],
+      [
         "XRP",
         2
       ]
     ],
-    "lastmod": "2026-12-31T05:40:29.000Z"
+    "lastmod": "2026-12-31T06:29:32.000Z"
   }
 }
