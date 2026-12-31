@@ -1356,12 +1356,12 @@
     "lastmod": "2026-12-29T23:02:40.000Z"
   },
   "2026-12-30": {
-    "count": 125,
+    "count": 124,
     "sources": 16,
     "topSources": [
       [
         "BTCManager",
-        29
+        28
       ],
       [
         "Cointelegraph",
@@ -1405,16 +1405,20 @@
     "lastmod": "2026-12-30T23:31:41.000Z"
   },
   "2026-12-31": {
-    "count": 53,
+    "count": 55,
     "sources": 10,
     "topSources": [
       [
         "BTCManager",
-        21
+        22
       ],
       [
         "BeinCrypto",
         10
+      ],
+      [
+        "Cointelegraph",
+        5
       ],
       [
         "CryptoSlate",
@@ -1423,16 +1427,12 @@
       [
         "CryptoPotato",
         4
-      ],
-      [
-        "Cointelegraph",
-        4
       ]
     ],
     "topics": [
       [
         "Price action",
-        9
+        10
       ],
       [
         "ETFs",
@@ -1451,6 +1451,6 @@
         2
       ]
     ],
-    "lastmod": "2026-12-31T09:58:26.000Z"
+    "lastmod": "2026-12-31T10:25:50.000Z"
   }
 }
