@@ -6,8 +6,24 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Thu, 31 Dec 2026 05:09:07 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 31 Dec 2026 05:40:29 GMT</lastBuildDate>
         
+        <item>
+            <title>Why is Bitcoin price rallying, December 31?</title>
+            <link>https://crypto.news/bitcoin-price-rally-quantum-upgrade-short-liquidations/</link>
+            <description>Source: BTCManager</description>
+            <pubDate>Thu, 31 Dec 2026 05:40:29 GMT</pubDate>
+            <guid isPermaLink="true">https://crypto.news/bitcoin-price-rally-quantum-upgrade-short-liquidations/</guid>
+        </item>
+    
+        <item>
+            <title>Why is Bitcoin price rallying, December 31?</title>
+            <link>https://crypto.news/bitcoin-price-rally-quantum-upgrade-short-liquidations/</link>
+            <description>Source: CryptoNews</description>
+            <pubDate>Thu, 31 Dec 2026 05:40:29 GMT</pubDate>
+            <guid isPermaLink="true">https://crypto.news/bitcoin-price-rally-quantum-upgrade-short-liquidations/</guid>
+        </item>
+    
         <item>
             <title>Bitcoin dev stands by Waystone compromise despite NSA warning</title>
             <link>https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</link>
@@ -390,22 +406,6 @@
             <description>Source: Ambcrypto</description>
             <pubDate>Wed, 30 Dec 2026 19:00:40 GMT</pubDate>
             <guid isPermaLink="true">https://ambcrypto.com/identifying-cantons-short-term-price-targets-after-ccs-latest-5-7-hike/</guid>
-        </item>
-    
-        <item>
-            <title>Ledger CTO calls out AI researchers for “never showing the evidence” behind cryptography claims</title>
-            <link>https://cryptoslate.com/ledger-cto-calls-out-ai-researchers-for-never-showing-the-evidence-behind-cryptography-claims/</link>
-            <description>Source: CryptoSlate</description>
-            <pubDate>Wed, 30 Dec 2026 19:00:36 GMT</pubDate>
-            <guid isPermaLink="true">https://cryptoslate.com/ledger-cto-calls-out-ai-researchers-for-never-showing-the-evidence-behind-cryptography-claims/</guid>
-        </item>
-    
-        <item>
-            <title>Ethereum in 2026: A Brutal Market, Quantum Reckoning and Return to Mainnet</title>
-            <link>https://news.bitcoin.com/featured/ethereum-2026-brutal-market-quantum-reckoning-return-mainnet/</link>
-            <description>Source: Bitcoin.com</description>
-            <pubDate>Wed, 30 Dec 2026 19:00:00 GMT</pubDate>
-            <guid isPermaLink="true">https://news.bitcoin.com/featured/ethereum-2026-brutal-market-quantum-reckoning-return-mainnet/</guid>
         </item>
     
     </channel>
