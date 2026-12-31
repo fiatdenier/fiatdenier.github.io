@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Thu, 31 Dec 2026 00:00:44 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 31 Dec 2026 00:30:58 GMT</lastBuildDate>
         
+        <item>
+            <title>Cardano’s Mithril budget drops tools that could turn an hour of operator setup into five minutes</title>
+            <link>https://cryptoslate.com/cardanos-mithril-budget-drops-tools-that-could-turn-an-hour-of-operator-setup-into-five-minutes/</link>
+            <description>Source: CryptoSlate</description>
+            <pubDate>Thu, 31 Dec 2026 00:30:58 GMT</pubDate>
+            <guid isPermaLink="true">https://cryptoslate.com/cardanos-mithril-budget-drops-tools-that-could-turn-an-hour-of-operator-setup-into-five-minutes/</guid>
+        </item>
+    
         <item>
             <title>Bitcoin’s 1M transactions milestone — Stronger network activity, but is demand missing?</title>
             <link>https://ambcrypto.com/bitcoins-1m-transactions-milestone-stronger-network-activity-but-is-demand-missing/</link>
@@ -398,14 +406,6 @@
             <description>Source: NewsBTC</description>
             <pubDate>Wed, 30 Dec 2026 17:22:52 GMT</pubDate>
             <guid isPermaLink="true">https://www.newsbtc.com/altcoin-news/sui-price-prediction-2027-token-supply/</guid>
-        </item>
-    
-        <item>
-            <title>Satoshi May Be $1 Billion Richer in Bitcoin Than Anyone Had Counted</title>
-            <link>https://cryptocoin.news/news/bitcoin/satoshi-may-be-1-billion-richer-in-bitcoin-than-anyone-had-counted-226680/</link>
-            <description>Source: CryptoCoinNews</description>
-            <pubDate>Wed, 30 Dec 2026 17:08:03 GMT</pubDate>
-            <guid isPermaLink="true">https://cryptocoin.news/news/bitcoin/satoshi-may-be-1-billion-richer-in-bitcoin-than-anyone-had-counted-226680/</guid>
         </item>
     
     </channel>
