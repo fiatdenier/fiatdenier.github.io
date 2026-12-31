@@ -1356,7 +1356,7 @@
     "lastmod": "2026-12-29T23:02:40.000Z"
   },
   "2026-12-30": {
-    "count": 158,
+    "count": 156,
     "sources": 16,
     "topSources": [
       [
@@ -1372,11 +1372,11 @@
         13
       ],
       [
-        "BeinCrypto",
-        12
+        "Bitcoin.com",
+        10
       ],
       [
-        "Bitcoin.com",
+        "BeinCrypto",
         10
       ]
     ],
@@ -1405,12 +1405,16 @@
     "lastmod": "2026-12-30T23:31:41.000Z"
   },
   "2026-12-31": {
-    "count": 6,
-    "sources": 3,
+    "count": 8,
+    "sources": 4,
     "topSources": [
       [
         "CryptoSlate",
         3
+      ],
+      [
+        "BeinCrypto",
+        2
       ],
       [
         "Ambcrypto",
@@ -1422,6 +1426,6 @@
       ]
     ],
     "topics": [],
-    "lastmod": "2026-12-31T02:40:28.000Z"
+    "lastmod": "2026-12-31T03:16:09.000Z"
   }
 }
