@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Fri, 01 Jan 2027 17:33:46 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 01 Jan 2027 18:01:03 GMT</lastBuildDate>
         
+        <item>
+            <title>Satoshi-Era Wallets Keep Waking Up. Here&apos;s Who Moved Their Bitcoin in 2026</title>
+            <link>https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026</link>
+            <description>Source: Decrypt</description>
+            <pubDate>Fri, 01 Jan 2027 18:01:03 GMT</pubDate>
+            <guid isPermaLink="true">https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026</guid>
+        </item>
+    
         <item>
             <title>Bitcoin’s Brutal 2026: A Year of Heavy Losses, Capital Flight and Mining Pressure</title>
             <link>https://cryptopotato.com/bitcoins-brutal-2026-a-year-of-heavy-losses-capital-flight-and-mining-pressure/</link>
@@ -398,14 +406,6 @@
             <description>Source: CryptoNews</description>
             <pubDate>Fri, 01 Jan 2027 11:47:20 GMT</pubDate>
             <guid isPermaLink="true">https://crypto.news/starknet-l1-quantum-ai-security-measures/</guid>
-        </item>
-    
-        <item>
-            <title>Relay halts services as 2027 kicks off with suspected $11M exploit</title>
-            <link>https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</link>
-            <description>Source: Cointelegraph</description>
-            <pubDate>Fri, 01 Jan 2027 11:43:13 GMT</pubDate>
-            <guid isPermaLink="true">https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound</guid>
         </item>
     
     </channel>
