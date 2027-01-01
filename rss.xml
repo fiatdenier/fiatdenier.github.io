@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Fri, 01 Jan 2027 21:16:35 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 01 Jan 2027 21:52:52 GMT</lastBuildDate>
         
+        <item>
+            <title>Bitcoin Crashes Below $48K, Wiping Out $150M in Longs as US-Iran Tensions Escalate</title>
+            <link>https://cryptopotato.com/bitcoin-crashes-below-48k-wiping-out-150m-in-longs-as-us-iran-tensions-escalate/</link>
+            <description>Source: CryptoPotato</description>
+            <pubDate>Fri, 01 Jan 2027 21:52:52 GMT</pubDate>
+            <guid isPermaLink="true">https://cryptopotato.com/bitcoin-crashes-below-48k-wiping-out-150m-in-longs-as-us-iran-tensions-escalate/</guid>
+        </item>
+    
         <item>
             <title>Polymarket warns users against resending funds as deposits stall across three networks</title>
             <link>https://crypto.news/polymarket-deposit-withdrawal-disruption-solana-tron/</link>
@@ -398,14 +406,6 @@
             <description>Source: CryptoSlate</description>
             <pubDate>Fri, 01 Jan 2027 14:30:06 GMT</pubDate>
             <guid isPermaLink="true">https://cryptoslate.com/the-feature-that-helped-tornado-cash-users-beat-us-sanctions-now-leaves-them-to-move-their-own-money/</guid>
-        </item>
-    
-        <item>
-            <title>From $35B in Inflows to $7.3B in Outflows: Bitcoin ETFs’ First Negative Year</title>
-            <link>https://cryptopotato.com/from-35b-in-inflows-to-7-3b-in-outflows-bitcoin-etfs-first-negative-year/</link>
-            <description>Source: CryptoPotato</description>
-            <pubDate>Fri, 01 Jan 2027 14:25:42 GMT</pubDate>
-            <guid isPermaLink="true">https://cryptopotato.com/from-35b-in-inflows-to-7-3b-in-outflows-bitcoin-etfs-first-negative-year/</guid>
         </item>
     
     </channel>
