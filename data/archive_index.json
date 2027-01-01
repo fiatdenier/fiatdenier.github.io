@@ -1405,12 +1405,12 @@
     "lastmod": "2026-12-30T23:31:41.000Z"
   },
   "2026-12-31": {
-    "count": 86,
+    "count": 85,
     "sources": 14,
     "topSources": [
       [
         "BTCManager",
-        22
+        21
       ],
       [
         "CryptoPotato",
@@ -1454,12 +1454,12 @@
     "lastmod": "2026-12-31T23:30:02.000Z"
   },
   "2027-01-01": {
-    "count": 63,
-    "sources": 8,
+    "count": 66,
+    "sources": 9,
     "topSources": [
       [
         "BTCManager",
-        28
+        29
       ],
       [
         "BeinCrypto",
@@ -1467,7 +1467,7 @@
       ],
       [
         "CryptoPotato",
-        7
+        8
       ],
       [
         "CryptoSlate",
@@ -1481,15 +1481,15 @@
     "topics": [
       [
         "Price action",
-        18
+        19
+      ],
+      [
+        "ETFs",
+        6
       ],
       [
         "Ethereum",
         6
-      ],
-      [
-        "ETFs",
-        5
       ],
       [
         "XRP",
@@ -1500,6 +1500,6 @@
         4
       ]
     ],
-    "lastmod": "2027-01-01T13:49:09.000Z"
+    "lastmod": "2027-01-01T14:25:42.000Z"
   }
 }
