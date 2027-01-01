@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Fri, 01 Jan 2027 12:53:18 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 01 Jan 2027 13:00:36 GMT</lastBuildDate>
         
+        <item>
+            <title>Bitcoin lost 46% in 2026, but is the market missing its biggest bullish signal?</title>
+            <link>https://ambcrypto.com/bitcoin-lost-46-in-2026-but-is-the-market-missing-its-biggest-bullish-signal/</link>
+            <description>Source: Ambcrypto</description>
+            <pubDate>Fri, 01 Jan 2027 13:00:36 GMT</pubDate>
+            <guid isPermaLink="true">https://ambcrypto.com/bitcoin-lost-46-in-2026-but-is-the-market-missing-its-biggest-bullish-signal/</guid>
+        </item>
+    
         <item>
             <title>XRP Ledger enters 2027 with security boost after final 2026 amendment</title>
             <link>https://crypto.news/xrp-ledger-security-upgrade-2027/</link>
@@ -398,14 +406,6 @@
             <description>Source: CryptoNews</description>
             <pubDate>Fri, 01 Jan 2027 07:32:57 GMT</pubDate>
             <guid isPermaLink="true">https://crypto.news/bitcoin-short-liquidations-20b-2026/</guid>
-        </item>
-    
-        <item>
-            <title>Adam Back criticizes altcoins over security risks following NSA quantum warning</title>
-            <link>https://crypto.news/adam-back-altcoin-security-risks-nsa-quantum-warning/</link>
-            <description>Source: BTCManager</description>
-            <pubDate>Fri, 01 Jan 2027 07:31:40 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/adam-back-altcoin-security-risks-nsa-quantum-warning/</guid>
         </item>
     
     </channel>
