@@ -1405,7 +1405,7 @@
     "lastmod": "2026-12-30T23:31:41.000Z"
   },
   "2026-12-31": {
-    "count": 61,
+    "count": 60,
     "sources": 13,
     "topSources": [
       [
@@ -1421,12 +1421,12 @@
         8
       ],
       [
-        "Bitcoin.com",
+        "BTCManager",
         7
       ],
       [
-        "BTCManager",
-        7
+        "Bitcoin.com",
+        6
       ]
     ],
     "topics": [
@@ -1454,7 +1454,7 @@
     "lastmod": "2026-12-31T23:00:53.000Z"
   },
   "2027-01-01": {
-    "count": 101,
+    "count": 102,
     "sources": 10,
     "topSources": [
       [
@@ -1500,6 +1500,6 @@
         7
       ]
     ],
-    "lastmod": "2027-01-01T22:23:11.000Z"
+    "lastmod": "2027-01-01T23:00:00.000Z"
   }
 }
