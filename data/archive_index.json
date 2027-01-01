@@ -1405,12 +1405,12 @@
     "lastmod": "2026-12-30T23:31:41.000Z"
   },
   "2026-12-31": {
-    "count": 106,
+    "count": 104,
     "sources": 15,
     "topSources": [
       [
         "BTCManager",
-        35
+        33
       ],
       [
         "CryptoPotato",
@@ -1454,16 +1454,20 @@
     "lastmod": "2026-12-31T23:30:02.000Z"
   },
   "2027-01-01": {
-    "count": 33,
+    "count": 36,
     "sources": 6,
     "topSources": [
       [
         "BTCManager",
-        15
+        17
       ],
       [
         "BeinCrypto",
         8
+      ],
+      [
+        "Ambcrypto",
+        4
       ],
       [
         "CryptoPotato",
@@ -1472,16 +1476,12 @@
       [
         "CryptoSlate",
         3
-      ],
-      [
-        "Ambcrypto",
-        3
       ]
     ],
     "topics": [
       [
         "Price action",
-        10
+        11
       ],
       [
         "Ethereum",
@@ -1500,6 +1500,6 @@
         2
       ]
     ],
-    "lastmod": "2027-01-01T08:50:07.000Z"
+    "lastmod": "2027-01-01T09:23:28.000Z"
   }
 }
