@@ -1454,16 +1454,16 @@
     "lastmod": "2026-12-31T23:30:02.000Z"
   },
   "2027-01-01": {
-    "count": 15,
+    "count": 19,
     "sources": 6,
     "topSources": [
       [
-        "BeinCrypto",
-        5
+        "BTCManager",
+        7
       ],
       [
-        "BTCManager",
-        3
+        "BeinCrypto",
+        5
       ],
       [
         "Ambcrypto",
@@ -1486,8 +1486,12 @@
       [
         "Ethereum",
         3
+      ],
+      [
+        "Whales",
+        2
       ]
     ],
-    "lastmod": "2027-01-01T06:14:52.000Z"
+    "lastmod": "2027-01-01T06:54:37.000Z"
   }
 }
