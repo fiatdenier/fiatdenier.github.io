@@ -1405,12 +1405,12 @@
     "lastmod": "2026-12-30T23:31:41.000Z"
   },
   "2026-12-31": {
-    "count": 104,
+    "count": 101,
     "sources": 15,
     "topSources": [
       [
         "BTCManager",
-        33
+        31
       ],
       [
         "CryptoPotato",
@@ -1432,11 +1432,11 @@
     "topics": [
       [
         "Price action",
-        19
+        18
       ],
       [
         "Quantum",
-        11
+        10
       ],
       [
         "Hacks / scams",
@@ -1454,16 +1454,16 @@
     "lastmod": "2026-12-31T23:30:02.000Z"
   },
   "2027-01-01": {
-    "count": 36,
+    "count": 39,
     "sources": 6,
     "topSources": [
       [
         "BTCManager",
-        17
+        19
       ],
       [
         "BeinCrypto",
-        8
+        9
       ],
       [
         "Ambcrypto",
@@ -1481,25 +1481,25 @@
     "topics": [
       [
         "Price action",
-        11
+        12
       ],
       [
         "Ethereum",
         6
       ],
       [
-        "Whales",
+        "ETFs",
         3
       ],
       [
-        "ETFs",
-        2
+        "Whales",
+        3
       ],
       [
         "Quantum",
         2
       ]
     ],
-    "lastmod": "2027-01-01T09:23:28.000Z"
+    "lastmod": "2027-01-01T09:40:07.000Z"
   }
 }
