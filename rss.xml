@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Fri, 01 Jan 2027 00:50:20 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 01 Jan 2027 01:25:52 GMT</lastBuildDate>
         
+        <item>
+            <title>MicroStrategy&apos;s New Financial Experiment Puts MSTR Stock on the Line</title>
+            <link>https://beincrypto.com/microstrategy-daily-dividends-2027-mstr-stock/</link>
+            <description>Source: BeinCrypto</description>
+            <pubDate>Fri, 01 Jan 2027 01:25:52 GMT</pubDate>
+            <guid isPermaLink="true">https://beincrypto.com/microstrategy-daily-dividends-2027-mstr-stock/</guid>
+        </item>
+    
         <item>
             <title>Bitcoin is moving almost perfectly against a liquidity signal traders use to predict rallies</title>
             <link>https://cryptoslate.com/bitcoin-is-moving-almost-perfectly-against-a-liquidity-signal-traders-use-to-predict-rallies/</link>
@@ -398,14 +406,6 @@
             <description>Source: Decrypt</description>
             <pubDate>Thu, 31 Dec 2026 16:01:03 GMT</pubDate>
             <guid isPermaLink="true">https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026</guid>
-        </item>
-    
-        <item>
-            <title>Crypto hacks nearly triple in 2026 as losses hit $8.93 billion</title>
-            <link>https://crypto.news/crypto-hacks-2026-losses-8-93-billion/</link>
-            <description>Source: BTCManager</description>
-            <pubDate>Thu, 31 Dec 2026 15:30:00 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/crypto-hacks-2026-losses-8-93-billion/</guid>
         </item>
     
     </channel>
