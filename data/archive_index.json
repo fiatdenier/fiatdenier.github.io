@@ -1405,7 +1405,7 @@
     "lastmod": "2026-12-30T23:31:41.000Z"
   },
   "2026-12-31": {
-    "count": 122,
+    "count": 121,
     "sources": 15,
     "topSources": [
       [
@@ -1452,5 +1452,34 @@
       ]
     ],
     "lastmod": "2026-12-31T23:30:02.000Z"
+  },
+  "2027-01-01": {
+    "count": 6,
+    "sources": 4,
+    "topSources": [
+      [
+        "CryptoSlate",
+        2
+      ],
+      [
+        "Ambcrypto",
+        2
+      ],
+      [
+        "InsideBitcoin",
+        1
+      ],
+      [
+        "BeinCrypto",
+        1
+      ]
+    ],
+    "topics": [
+      [
+        "Price action",
+        3
+      ]
+    ],
+    "lastmod": "2027-01-01T02:10:42.000Z"
   }
 }
