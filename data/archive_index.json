@@ -1405,8 +1405,8 @@
     "lastmod": "2026-12-30T23:31:41.000Z"
   },
   "2026-12-31": {
-    "count": 121,
-    "sources": 15,
+    "count": 114,
+    "sources": 14,
     "topSources": [
       [
         "BTCManager",
@@ -1422,7 +1422,7 @@
       ],
       [
         "BeinCrypto",
-        11
+        10
       ],
       [
         "Cointelegraph",
@@ -1436,7 +1436,7 @@
       ],
       [
         "Quantum",
-        12
+        11
       ],
       [
         "Hacks / scams",
@@ -1454,9 +1454,13 @@
     "lastmod": "2026-12-31T23:30:02.000Z"
   },
   "2027-01-01": {
-    "count": 6,
+    "count": 7,
     "sources": 4,
     "topSources": [
+      [
+        "BeinCrypto",
+        2
+      ],
       [
         "CryptoSlate",
         2
@@ -1468,10 +1472,6 @@
       [
         "InsideBitcoin",
         1
-      ],
-      [
-        "BeinCrypto",
-        1
       ]
     ],
     "topics": [
@@ -1480,6 +1480,6 @@
         3
       ]
     ],
-    "lastmod": "2027-01-01T02:10:42.000Z"
+    "lastmod": "2027-01-01T03:00:00.000Z"
   }
 }

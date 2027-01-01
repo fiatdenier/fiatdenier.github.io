@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Fri, 01 Jan 2027 02:10:42 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 01 Jan 2027 03:00:00 GMT</lastBuildDate>
         
+        <item>
+            <title>Peter Schiff Tells Bitcoin Holders to Stop Hoping but His Own Pick Fell Just as Far</title>
+            <link>https://beincrypto.com/peter-schiff-bitcoin-silver-crash/</link>
+            <description>Source: BeinCrypto</description>
+            <pubDate>Fri, 01 Jan 2027 03:00:00 GMT</pubDate>
+            <guid isPermaLink="true">https://beincrypto.com/peter-schiff-bitcoin-silver-crash/</guid>
+        </item>
+    
         <item>
             <title>Trump signs DEATH BETS Act, the first limit on CFTC’s prediction market discretion</title>
             <link>https://insidebitcoins.com/news/trump-signs-death-bets-act-cftc-discretion</link>
@@ -398,14 +406,6 @@
             <description>Source: CryptoNews</description>
             <pubDate>Thu, 31 Dec 2026 16:30:00 GMT</pubDate>
             <guid isPermaLink="true">https://crypto.news/lido-pqkeygen-ethereum-post-quantum-security/</guid>
-        </item>
-    
-        <item>
-            <title>The Stock Nobody Expected Just Delivered Wall Street&apos;s Biggest 2026 Rally</title>
-            <link>https://beincrypto.com/moderna-stock-best-sp-500-winner/</link>
-            <description>Source: BeinCrypto</description>
-            <pubDate>Thu, 31 Dec 2026 16:10:27 GMT</pubDate>
-            <guid isPermaLink="true">https://beincrypto.com/moderna-stock-best-sp-500-winner/</guid>
         </item>
     
     </channel>
