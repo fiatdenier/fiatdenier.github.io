@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Sat, 02 Jan 2027 15:30:00 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 02 Jan 2027 15:43:04 GMT</lastBuildDate>
         
+        <item>
+            <title>Could gravitational waves finish an infinite calculation in two seconds?</title>
+            <link>https://cryptoslate.com/could-gravitational-waves-finish-an-infinite-calculation-in-two-seconds/</link>
+            <description>Source: CryptoSlate</description>
+            <pubDate>Sat, 02 Jan 2027 15:43:04 GMT</pubDate>
+            <guid isPermaLink="true">https://cryptoslate.com/could-gravitational-waves-finish-an-infinite-calculation-in-two-seconds/</guid>
+        </item>
+    
         <item>
             <title>What happens to Bitcoin’s price when spot ETFs are closed?</title>
             <link>https://crypto.news/bitcoin-etf-weekend/</link>
@@ -398,14 +406,6 @@
             <description>Source: CryptoNews</description>
             <pubDate>Sat, 02 Jan 2027 07:09:03 GMT</pubDate>
             <guid isPermaLink="true">https://crypto.news/bitdeer-sells-280-bitcoin-reserves-empty/</guid>
-        </item>
-    
-        <item>
-            <title>Arthur Hayes dumps entire portfolio weeks after doubling down on crypto</title>
-            <link>https://crypto.news/arthur-hayes-dumps-entire-portfolio-iran-war/</link>
-            <description>Source: BTCManager</description>
-            <pubDate>Sat, 02 Jan 2027 06:59:13 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/arthur-hayes-dumps-entire-portfolio-iran-war/</guid>
         </item>
     
     </channel>
