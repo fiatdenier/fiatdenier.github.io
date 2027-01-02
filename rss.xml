@@ -6,8 +6,32 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Sat, 02 Jan 2027 10:56:30 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 02 Jan 2027 11:30:00 GMT</lastBuildDate>
         
+        <item>
+            <title>AML Crypto helps freeze $170K after $1.6M exchange hack</title>
+            <link>https://crypto.news/aml-crypto-freezes-170k-exchange-hack/</link>
+            <description>Source: CryptoNews</description>
+            <pubDate>Sat, 02 Jan 2027 11:30:00 GMT</pubDate>
+            <guid isPermaLink="true">https://crypto.news/aml-crypto-freezes-170k-exchange-hack/</guid>
+        </item>
+    
+        <item>
+            <title>Bitcoin fell nearly 4% as Israel announced a joint operation with the US in Iran</title>
+            <link>https://cryptoslate.com/bitcoin-fell-nearly-4-as-israel-announced-a-joint-operation-with-the-us-in-iran/</link>
+            <description>Source: CryptoSlate</description>
+            <pubDate>Sat, 02 Jan 2027 11:15:59 GMT</pubDate>
+            <guid isPermaLink="true">https://cryptoslate.com/bitcoin-fell-nearly-4-as-israel-announced-a-joint-operation-with-the-us-in-iran/</guid>
+        </item>
+    
+        <item>
+            <title>What to Expect From US Crypto Regulation in 2027 as Democrats Take Over Congress</title>
+            <link>https://news.bitcoin.com/featured/what-expect-us-crypto-regulation-2027-democrats-congress/</link>
+            <description>Source: Bitcoin.com</description>
+            <pubDate>Sat, 02 Jan 2027 11:00:00 GMT</pubDate>
+            <guid isPermaLink="true">https://news.bitcoin.com/featured/what-expect-us-crypto-regulation-2027-democrats-congress/</guid>
+        </item>
+    
         <item>
             <title>Warden warns users to delete old deposit addresses after $12M Relay hack</title>
             <link>https://crypto.news/warden-relay-hack-deposit-addresses-warning/</link>
@@ -382,30 +406,6 @@
             <description>Source: BTCManager</description>
             <pubDate>Fri, 01 Jan 2027 22:06:19 GMT</pubDate>
             <guid isPermaLink="true">https://crypto.news/crypto-market-outlook-january-2027-bitcoin-fed-altcoins/</guid>
-        </item>
-    
-        <item>
-            <title>Crypto market outlook: 5 things that could shape Bitcoin’s January</title>
-            <link>https://crypto.news/crypto-market-outlook-january-2027-bitcoin-fed-altcoins/</link>
-            <description>Source: CryptoNews</description>
-            <pubDate>Fri, 01 Jan 2027 22:06:19 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/crypto-market-outlook-january-2027-bitcoin-fed-altcoins/</guid>
-        </item>
-    
-        <item>
-            <title>Bitcoin Crashes Below $48K, Wiping Out $150M in Longs as US-Iran Tensions Escalate</title>
-            <link>https://cryptopotato.com/bitcoin-crashes-below-48k-wiping-out-150m-in-longs-as-us-iran-tensions-escalate/</link>
-            <description>Source: CryptoPotato</description>
-            <pubDate>Fri, 01 Jan 2027 21:52:52 GMT</pubDate>
-            <guid isPermaLink="true">https://cryptopotato.com/bitcoin-crashes-below-48k-wiping-out-150m-in-longs-as-us-iran-tensions-escalate/</guid>
-        </item>
-    
-        <item>
-            <title>Polymarket warns users against resending funds as deposits stall across three networks</title>
-            <link>https://crypto.news/polymarket-deposit-withdrawal-disruption-solana-tron/</link>
-            <description>Source: BTCManager</description>
-            <pubDate>Fri, 01 Jan 2027 21:16:35 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/polymarket-deposit-withdrawal-disruption-solana-tron/</guid>
         </item>
     
     </channel>

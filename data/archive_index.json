@@ -1454,7 +1454,7 @@
     "lastmod": "2026-12-31T23:00:53.000Z"
   },
   "2027-01-01": {
-    "count": 94,
+    "count": 93,
     "sources": 10,
     "topSources": [
       [
@@ -1475,7 +1475,7 @@
       ],
       [
         "CryptoSlate",
-        8
+        7
       ]
     ],
     "topics": [
@@ -1503,28 +1503,28 @@
     "lastmod": "2027-01-01T23:36:23.000Z"
   },
   "2027-01-02": {
-    "count": 28,
-    "sources": 8,
+    "count": 31,
+    "sources": 9,
     "topSources": [
       [
         "BTCManager",
         12
       ],
       [
+        "Bitcoin.com",
+        4
+      ],
+      [
         "CryptoPotato",
         4
       ],
       [
-        "Bitcoin.com",
+        "CryptoSlate",
         3
       ],
       [
         "Ambcrypto",
         3
-      ],
-      [
-        "CryptoSlate",
-        2
       ]
     ],
     "topics": [
@@ -1534,13 +1534,13 @@
       ],
       [
         "Hacks / scams",
-        3
+        4
       ],
       [
         "XRP",
         2
       ]
     ],
-    "lastmod": "2027-01-02T10:56:30.000Z"
+    "lastmod": "2027-01-02T11:30:00.000Z"
   }
 }
