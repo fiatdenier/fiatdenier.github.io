@@ -1454,8 +1454,8 @@
     "lastmod": "2026-12-31T23:00:53.000Z"
   },
   "2027-01-01": {
-    "count": 84,
-    "sources": 10,
+    "count": 79,
+    "sources": 9,
     "topSources": [
       [
         "BTCManager",
@@ -1467,7 +1467,7 @@
       ],
       [
         "BeinCrypto",
-        10
+        9
       ],
       [
         "Ambcrypto",
@@ -1488,31 +1488,27 @@
         8
       ],
       [
-        "Ethereum",
-        7
-      ],
-      [
         "Quantum",
         6
       ],
       [
-        "ETFs",
+        "Ethereum",
+        5
+      ],
+      [
+        "Hacks / scams",
         5
       ]
     ],
     "lastmod": "2027-01-01T23:36:23.000Z"
   },
   "2027-01-02": {
-    "count": 44,
-    "sources": 10,
+    "count": 39,
+    "sources": 9,
     "topSources": [
       [
         "BTCManager",
         16
-      ],
-      [
-        "CryptoSlate",
-        6
       ],
       [
         "Bitcoin.com",
@@ -1525,6 +1521,10 @@
       [
         "Cointelegraph",
         4
+      ],
+      [
+        "BeinCrypto",
+        3
       ]
     ],
     "topics": [
@@ -1545,6 +1545,6 @@
         2
       ]
     ],
-    "lastmod": "2027-01-02T14:01:03.000Z"
+    "lastmod": "2027-01-02T14:30:00.000Z"
   }
 }
