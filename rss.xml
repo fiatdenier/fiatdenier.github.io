@@ -6,8 +6,16 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Sat, 02 Jan 2027 01:00:37 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 02 Jan 2027 01:30:00 GMT</lastBuildDate>
         
+        <item>
+            <title>Ripple Accelerates XRP Quantum Defense as US Deadline Moves Up 8 Years</title>
+            <link>https://news.bitcoin.com/featured/ripple-accelerates-xrp-quantum-defense-as-us-deadline-moves-up-8-years/</link>
+            <description>Source: Bitcoin.com</description>
+            <pubDate>Sat, 02 Jan 2027 01:30:00 GMT</pubDate>
+            <guid isPermaLink="true">https://news.bitcoin.com/featured/ripple-accelerates-xrp-quantum-defense-as-us-deadline-moves-up-8-years/</guid>
+        </item>
+    
         <item>
             <title>Does Solana’s RWA adoption success mean well for SOL’s price in 2027?</title>
             <link>https://ambcrypto.com/does-solanas-rwa-adoption-success-mean-well-for-sols-price-in-2027/</link>
@@ -398,14 +406,6 @@
             <description>Source: Ambcrypto</description>
             <pubDate>Fri, 01 Jan 2027 16:00:30 GMT</pubDate>
             <guid isPermaLink="true">https://ambcrypto.com/ex-employee-accuses-wazirx-of-using-dark-patterns-to-milk-users-what-happened/</guid>
-        </item>
-    
-        <item>
-            <title>DOJ seeks $8 million in stolen crypto nearly three years after massive XRP hack</title>
-            <link>https://crypto.news/doj-8-million-crypto-forfeiture-2024-xrp-theft/</link>
-            <description>Source: BTCManager</description>
-            <pubDate>Fri, 01 Jan 2027 16:00:00 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/doj-8-million-crypto-forfeiture-2024-xrp-theft/</guid>
         </item>
     
     </channel>
