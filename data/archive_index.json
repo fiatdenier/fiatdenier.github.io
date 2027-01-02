@@ -1454,7 +1454,7 @@
     "lastmod": "2026-12-31T23:00:53.000Z"
   },
   "2027-01-01": {
-    "count": 80,
+    "count": 77,
     "sources": 10,
     "topSources": [
       [
@@ -1466,12 +1466,12 @@
         14
       ],
       [
-        "BeinCrypto",
-        9
-      ],
-      [
         "Ambcrypto",
         8
+      ],
+      [
+        "BeinCrypto",
+        7
       ],
       [
         "Cointelegraph",
@@ -1503,7 +1503,7 @@
     "lastmod": "2027-01-01T23:36:23.000Z"
   },
   "2027-01-02": {
-    "count": 50,
+    "count": 54,
     "sources": 10,
     "topSources": [
       [
@@ -1515,16 +1515,16 @@
         8
       ],
       [
+        "Bitcoin.com",
+        7
+      ],
+      [
         "CryptoPotato",
         6
       ],
       [
-        "Bitcoin.com",
-        6
-      ],
-      [
-        "Cointelegraph",
-        4
+        "BeinCrypto",
+        5
       ]
     ],
     "topics": [
@@ -1549,6 +1549,6 @@
         2
       ]
     ],
-    "lastmod": "2027-01-02T15:43:04.000Z"
+    "lastmod": "2027-01-02T16:01:04.000Z"
   }
 }
