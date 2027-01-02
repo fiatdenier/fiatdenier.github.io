@@ -1454,7 +1454,7 @@
     "lastmod": "2026-12-31T23:00:53.000Z"
   },
   "2027-01-01": {
-    "count": 102,
+    "count": 101,
     "sources": 10,
     "topSources": [
       [
@@ -1467,7 +1467,7 @@
       ],
       [
         "BeinCrypto",
-        12
+        11
       ],
       [
         "CryptoSlate",
@@ -1503,8 +1503,8 @@
     "lastmod": "2027-01-01T23:36:23.000Z"
   },
   "2027-01-02": {
-    "count": 6,
-    "sources": 3,
+    "count": 7,
+    "sources": 4,
     "topSources": [
       [
         "Ambcrypto",
@@ -1515,11 +1515,15 @@
         2
       ],
       [
+        "BeinCrypto",
+        1
+      ],
+      [
         "BTCManager",
         1
       ]
     ],
     "topics": [],
-    "lastmod": "2027-01-02T04:30:00.000Z"
+    "lastmod": "2027-01-02T04:32:42.000Z"
   }
 }
