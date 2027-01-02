@@ -1454,12 +1454,12 @@
     "lastmod": "2026-12-31T23:00:53.000Z"
   },
   "2027-01-01": {
-    "count": 100,
+    "count": 99,
     "sources": 10,
     "topSources": [
       [
         "BTCManager",
-        42
+        41
       ],
       [
         "CryptoPotato",
@@ -1484,12 +1484,12 @@
         22
       ],
       [
-        "Ethereum",
+        "XRP",
         9
       ],
       [
-        "XRP",
-        9
+        "Ethereum",
+        8
       ],
       [
         "Quantum",
@@ -1503,12 +1503,16 @@
     "lastmod": "2027-01-01T23:36:23.000Z"
   },
   "2027-01-02": {
-    "count": 17,
+    "count": 19,
     "sources": 6,
     "topSources": [
       [
         "BTCManager",
-        8
+        9
+      ],
+      [
+        "Bitcoin.com",
+        3
       ],
       [
         "Ambcrypto",
@@ -1516,10 +1520,6 @@
       ],
       [
         "CryptoPotato",
-        2
-      ],
-      [
-        "Bitcoin.com",
         2
       ],
       [
@@ -1537,6 +1537,6 @@
         2
       ]
     ],
-    "lastmod": "2027-01-02T08:00:25.000Z"
+    "lastmod": "2027-01-02T08:28:23.000Z"
   }
 }
