@@ -6,8 +6,24 @@
         <atom:link href="https://fiatdenier.com/rss.xml" rel="self" type="application/rss+xml"/>
         <description>A live feed of the last 24 hours of Bitcoin news from 20 publishers.</description>
         <language>en-us</language>
-        <lastBuildDate>Sat, 02 Jan 2027 09:28:41 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 02 Jan 2027 09:43:56 GMT</lastBuildDate>
         
+        <item>
+            <title>Why two Bitcoin buyers at the same Swiss exchange can face different tax checks</title>
+            <link>https://cryptoslate.com/why-two-bitcoin-buyers-at-the-same-swiss-exchange-can-face-different-tax-checks/</link>
+            <description>Source: CryptoSlate</description>
+            <pubDate>Sat, 02 Jan 2027 09:43:56 GMT</pubDate>
+            <guid isPermaLink="true">https://cryptoslate.com/why-two-bitcoin-buyers-at-the-same-swiss-exchange-can-face-different-tax-checks/</guid>
+        </item>
+    
+        <item>
+            <title>Bitcoin (BTC) Plunges by $5K in 2 Days, Zcash (ZEC) Tanks by Double Digits: Weekend Watch</title>
+            <link>https://cryptopotato.com/bitcoin-btc-plunges-by-5k-in-2-days-zcash-zec-tanks-by-double-digits-weekend-watch/</link>
+            <description>Source: CryptoPotato</description>
+            <pubDate>Sat, 02 Jan 2027 09:37:02 GMT</pubDate>
+            <guid isPermaLink="true">https://cryptopotato.com/bitcoin-btc-plunges-by-5k-in-2-days-zcash-zec-tanks-by-double-digits-weekend-watch/</guid>
+        </item>
+    
         <item>
             <title>Former Binance Labs partner faces kickback claims ahead of Moonshot AI IPO</title>
             <link>https://crypto.news/former-binance-labs-moonshot-ai-kickback-claims/</link>
@@ -257,6 +273,14 @@
         </item>
     
         <item>
+            <title>Crypto.com Says Vendor ScyllaDB Breach May Have Exposed Exchange Transaction Data</title>
+            <link>https://insidebitcoins.com/news/crypto-com-scylladb-transaction-data-exposure</link>
+            <description>Source: InsideBitcoin</description>
+            <pubDate>Sat, 02 Jan 2027 02:40:38 GMT</pubDate>
+            <guid isPermaLink="true">https://insidebitcoins.com/news/crypto-com-scylladb-transaction-data-exposure</guid>
+        </item>
+    
+        <item>
             <title>Ripple Accelerates XRP Quantum Defense as US Deadline Moves Up 8 Years</title>
             <link>https://news.bitcoin.com/featured/ripple-accelerates-xrp-quantum-defense-as-us-deadline-moves-up-8-years/</link>
             <description>Source: Bitcoin.com</description>
@@ -382,30 +406,6 @@
             <description>Source: CryptoPotato</description>
             <pubDate>Fri, 01 Jan 2027 20:48:11 GMT</pubDate>
             <guid isPermaLink="true">https://cryptopotato.com/xrp-ledger-gets-busier-but-the-market-is-not-showing-the-same-enthusiasm/</guid>
-        </item>
-    
-        <item>
-            <title>China’s new gambling rules put crypto transfers under scrutiny, give banks power to suspend services</title>
-            <link>https://crypto.news/china-crypto-transfers-cross-border-gambling-rules/</link>
-            <description>Source: BTCManager</description>
-            <pubDate>Fri, 01 Jan 2027 20:40:57 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/china-crypto-transfers-cross-border-gambling-rules/</guid>
-        </item>
-    
-        <item>
-            <title>China’s new gambling rules put crypto transfers under scrutiny, give banks power to suspend services</title>
-            <link>https://crypto.news/china-crypto-transfers-cross-border-gambling-rules/</link>
-            <description>Source: CryptoNews</description>
-            <pubDate>Fri, 01 Jan 2027 20:40:57 GMT</pubDate>
-            <guid isPermaLink="true">https://crypto.news/china-crypto-transfers-cross-border-gambling-rules/</guid>
-        </item>
-    
-        <item>
-            <title>Why an old Ethereum deposit file could cost a new validator its entire stake</title>
-            <link>https://cryptoslate.com/why-an-old-ethereum-deposit-file-could-cost-a-new-validator-its-entire-stake/</link>
-            <description>Source: CryptoSlate</description>
-            <pubDate>Fri, 01 Jan 2027 20:30:32 GMT</pubDate>
-            <guid isPermaLink="true">https://cryptoslate.com/why-an-old-ethereum-deposit-file-could-cost-a-new-validator-its-entire-stake/</guid>
         </item>
     
     </channel>
