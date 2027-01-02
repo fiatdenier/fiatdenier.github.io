@@ -1503,12 +1503,16 @@
     "lastmod": "2027-01-01T23:36:23.000Z"
   },
   "2027-01-02": {
-    "count": 19,
+    "count": 20,
     "sources": 6,
     "topSources": [
       [
         "BTCManager",
         9
+      ],
+      [
+        "CryptoPotato",
+        3
       ],
       [
         "Bitcoin.com",
@@ -1519,10 +1523,6 @@
         3
       ],
       [
-        "CryptoPotato",
-        2
-      ],
-      [
         "Cointelegraph",
         1
       ]
@@ -1530,13 +1530,13 @@
     "topics": [
       [
         "Price action",
-        3
+        4
       ],
       [
         "XRP",
         2
       ]
     ],
-    "lastmod": "2027-01-02T08:28:23.000Z"
+    "lastmod": "2027-01-02T08:48:58.000Z"
   }
 }
