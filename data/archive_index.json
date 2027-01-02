@@ -1454,12 +1454,12 @@
     "lastmod": "2026-12-31T23:00:53.000Z"
   },
   "2027-01-01": {
-    "count": 99,
+    "count": 97,
     "sources": 10,
     "topSources": [
       [
         "BTCManager",
-        41
+        39
       ],
       [
         "CryptoPotato",
@@ -1481,7 +1481,7 @@
     "topics": [
       [
         "Price action",
-        22
+        21
       ],
       [
         "XRP",
@@ -1503,12 +1503,12 @@
     "lastmod": "2027-01-01T23:36:23.000Z"
   },
   "2027-01-02": {
-    "count": 20,
+    "count": 23,
     "sources": 6,
     "topSources": [
       [
         "BTCManager",
-        9
+        11
       ],
       [
         "CryptoPotato",
@@ -1524,7 +1524,7 @@
       ],
       [
         "Cointelegraph",
-        1
+        2
       ]
     ],
     "topics": [
@@ -1535,8 +1535,12 @@
       [
         "XRP",
         2
+      ],
+      [
+        "Hacks / scams",
+        2
       ]
     ],
-    "lastmod": "2027-01-02T08:48:58.000Z"
+    "lastmod": "2027-01-02T09:28:41.000Z"
   }
 }
