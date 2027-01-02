@@ -1503,12 +1503,16 @@
     "lastmod": "2027-01-01T23:36:23.000Z"
   },
   "2027-01-02": {
-    "count": 7,
+    "count": 8,
     "sources": 4,
     "topSources": [
       [
         "Ambcrypto",
         3
+      ],
+      [
+        "BTCManager",
+        2
       ],
       [
         "Bitcoin.com",
@@ -1517,13 +1521,9 @@
       [
         "BeinCrypto",
         1
-      ],
-      [
-        "BTCManager",
-        1
       ]
     ],
     "topics": [],
-    "lastmod": "2027-01-02T04:32:42.000Z"
+    "lastmod": "2027-01-02T05:50:44.000Z"
   }
 }
