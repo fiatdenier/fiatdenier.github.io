@@ -1454,8 +1454,8 @@
     "lastmod": "2026-12-31T23:00:53.000Z"
   },
   "2027-01-01": {
-    "count": 93,
-    "sources": 8,
+    "count": 102,
+    "sources": 10,
     "topSources": [
       [
         "BTCManager",
@@ -1474,22 +1474,22 @@
         10
       ],
       [
-        "Cointelegraph",
-        6
+        "Ambcrypto",
+        8
       ]
     ],
     "topics": [
       [
         "Price action",
-        21
+        23
+      ],
+      [
+        "Ethereum",
+        9
       ],
       [
         "XRP",
         9
-      ],
-      [
-        "Ethereum",
-        8
       ],
       [
         "Quantum",
